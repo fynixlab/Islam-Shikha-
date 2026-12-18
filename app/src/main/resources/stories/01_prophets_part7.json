@@ -1,0 +1,934 @@
+{
+  "packId": "01_prophets_part7",
+  "extraStories": [
+    {
+      "storyId": "prophet_musa_khidr",
+      "categoryCode": "prophets",
+      "storyNumber": 13,
+      "titleBn": "মূসা (আ.) ও খিজির (আ.)-এর জ্ঞানসফর ও তিনটি রহস্য",
+      "titleEn": "Prophet Musa (AS) & Al-Khidr: Three Mysteries of Divine Wisdom",
+      "descriptionBn": "দুই সমুদ্রের সংগমস্থলে মূসা (আ.)-এর বিনয়ী সফর, জীবন্ত মাছ, নৌকা ছিদ্র, বালক ও দেয়ালের রহস্য।",
+      "descriptionEn": "Musa's humble journey to the junction of two seas, the living fish, the boat, the boy, and the crumbling wall.",
+      "introBn": "নবুয়তের উচ্চ আসনে থেকেও জ্ঞান অর্জনের জন্য একজন ছাত্র হয়ে মূসা (আ.)-এর সফর কুরআনের সূরা আল-কাহফ ও সহিহ বুখারিতে চিরস্মরণীয়।",
+      "introEn": "Even as Kalimullah, Musa (AS) traveled humbly as a student to learn hidden divine wisdom from Al-Khidr (Quran 18:60-82; Bukhari 122).",
+      "fullStoryBn": "জ্ঞান নিয়ে প্রশ্নের পর আল্লাহ মূসা (আ.)-কে দুই সমুদ্রের মিলনস্থলে খিজির (আ.)-এর কাছে পাঠান। সফরে তিনটি আপাত-অদ্ভুত ঘটনার শেষে খিজির (আ.) সেগুলোর গভীর রহমত ও হিকমত ব্যাখ্যা করে দেন।",
+      "fullStoryEn": "Guided to Al-Khidr at the meeting of two seas, Musa (AS) witnessed three puzzling deeds whose hidden mercy Al-Khidr explained at parting.",
+      "lengthType": "long",
+      "arabicOriginalText": "وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا",
+      "translationBn": "এবং তোমাদেরকে জ্ঞান থেকে অতি সামান্যই দেওয়া হয়েছে।",
+      "translationEn": "And you have been given of knowledge only a little.",
+      "narratorName": "উবাই ইবনে কা‘ব ও ইবনে আব্বাস (রা.)",
+      "referenceBook": "আল-কুরআন (সূরা আল-কাহফ) ও সহিহ আল-বুখারি",
+      "hadithNumber": "সহিহ বুখারি ১২২, ৩৪০১, ৪৭২৫; মুসলিম ২৩৮০",
+      "hadithAuthenticity": "আল-কুরআন (অকাট্য) ও মুত্তাফাকুন আলাইহি",
+      "quranSurah": "সূরা আল-কাহফ (১৮:৬০-৮২)",
+      "quranAyahReference": "১৮:৬০-৮২",
+      "lessonsBn": [
+        "জ্ঞানের অহংকার কখনো না করে সব জ্ঞানের উৎস আল্লাহকে মানা।",
+        "বাহ্যিক দৃষ্টিতে যা ক্ষতি মনে হয়, আল্লাহর হিকমতে তা-ই বড় কল্যাণ হতে পারে।",
+        "জ্ঞানীর প্রতি শিষ্যের বিনয় ও তাড়াহুড়ো না করে ধৈর্য ধারণ।"
+      ],
+      "lessonsEn": [
+        "Never boast of knowledge; all wisdom belongs to Allah.",
+        "What looks like hardship externally may shield against a far greater harm.",
+        "Approach teachers with humility and patience."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 18:60-82; Sahih al-Bukhari 122, 4725; Muslim 2380",
+      "pages": [
+        {
+          "pageTitleBn": "১. বক্তৃতা মঞ্চের প্রশ্ন: 'পৃথিবীতে সবচেয়ে জ্ঞানী কে?'",
+          "pageTitleEn": "1. The Assembly Question: 'Who Is Most Knowledgeable?'",
+          "continuityBn": "সূচনা: সহিহ বুখারিতে বর্ণিত এই সফরের মূল প্রেক্ষাপট",
+          "continuityEn": "Opening: Context preserved in Sahih al-Bukhari (122)",
+          "contentBn": "সহিহ বুখারিতে (১২২, ৪৭২৫) উবাই ইবনে কা‘ব (রা.) বর্ণনা করেছেন, একদিন নবী হযরত মূসা (আ.) বনি ইসরাঈলের এক বিশাল সমাবেশে দাঁড়িয়ে হৃদয়গ্রাহী খুতবা দিচ্ছিলেন। তাঁর জ্ঞানের গভীরতায় মুগ্ধ হয়ে উপস্থিত এক ব্যক্তি দাঁড়িয়ে জিজ্ঞেস করল: 'হে আল্লাহর নবী! এই মুহূর্তে পৃথিবীতে মানুষের মধ্যে সবচেয়ে বেশি জ্ঞানী কে?'\n\nমূসা (আ.) যেহেতু স্বয়ং আল্লাহর সাথে সরাসরি কথা বলা নবী ছিলেন এবং নিজের সময়ে আর কোনো বড় জ্ঞানীকে চিনতেন না, তাই তিনি সরল মনে জবাব দিলেন: 'আমিই!' (হাদিসে এসেছে—তিনি বিষয়টি 'আল্লাহু আ‘লাম' অর্থাৎ আল্লাহই ভালো জানেন বলে আল্লাহর দিকে সোপর্দ করেননি)।",
+          "contentEn": "Ubayy ibn Ka'b (RA) reported in Sahih al-Bukhari (122, 4725) that once Prophet Musa (AS) addressed Bani Israel so eloquently that a listener asked: 'Who among the people is most knowledgeable?' Not attributing ultimate knowledge back to Allah with 'Allahu A'lam,' Musa answered sincerely: 'I am.'"
+        },
+        {
+          "pageTitleBn": "২. আল্লাহর সতর্কতা ও 'দুই সমুদ্রের সংগমস্থল'-এর ঠিকানা",
+          "pageTitleEn": "2. Divine Reminder & News of Al-Khidr at Two Seas",
+          "continuityBn": "পৃষ্ঠা ১-এর উত্তরের পর আল্লাহর পক্ষ থেকে বিনয়ী শিক্ষার ওহি",
+          "continuityEn": "Continuing from Page 1: Discovering another servant with unique knowledge",
+          "contentBn": "সাথে সাথে আল্লাহ তাআলা মূসা (আ.)-কে সতর্ক করে ওহি পাঠালেন: তিনি যেহেতু জ্ঞানকে আল্লাহর দিকে ফেরাননি, তাই আল্লাহ তাঁকে জানালেন—'দুই সমুদ্রের মিলনস্থলে ('মাজমা‘আল বাহরাইন') আমার এমন একজন নেককার বান্দা (খিজির আ.) আছেন, যিনি তোমার চেয়েও ভিন্ন এক বিশেষ ইলম রাখেন!'\n\nবিন্দুমাত্র ঈর্ষা বা অহংকার নয়—নবী মূসা (আ.) উৎসাহ ও বিনয়ের সাথে সাথেই আরজ করলেন: 'হে রব! আমি কীভাবে তাঁর দেখা পাব?' আল্লাহ তাঁকে একটি অদ্ভুত নিদর্শন বলে দিলেন: 'একটি ঝুড়িতে একটি ভাজা বা লবণাক্ত মাছ সাথে নাও—যে স্থানে গিয়ে মাছটি অদৃশ্য হয়ে (জীবিত হয়ে সাগরে চলে) যাবে, ঠিক সেখানেই আমার সেই বান্দাকে পাবে!' (সহিহ বুখারি ১২২, ৪৭২৫)।",
+          "contentEn": "Allah gently corrected His beloved Messenger—informing him of a righteous servant (Al-Khidr) at the junction of the two seas possessing knowledge Musa did not have! Rather than feeling slighted, Musa eagerly asked how to meet him. Allah gave a clear sign: carry a dried fish in a basket; wherever it disappears into the sea, there awaits Al-Khidr (Bukhari 122, 4725)."
+        },
+        {
+          "pageTitleBn": "৩. যুবক ইউশা ইবনে নূনকে সাথে নিয়ে দুর্গম পথে যাত্রা",
+          "pageTitleEn": "3. Setting Out With Young Companion Yusha ibn Nun",
+          "continuityBn": "পৃষ্ঠা ২-এ নিদর্শন পাওয়ার পর সফরের দৃঢ় সংকল্প",
+          "continuityEn": "Continuing from Page 2: 'I will not give up until I reach it!'",
+          "contentBn": "নবুয়তি মর্যাদা ও রাজকীয় নেতৃত্ব থাকা সত্ত্বেও জ্ঞান লাভের জন্য সামান্য ছাত্রের মতো পায়ে হেঁটে বেরিয়ে পড়লেন হযরত মূসা (আ.)! সাথে নিলেন তাঁর বিশ্বস্ত তরুণ সেবক ও শিষ্য ইউশা ইবনে নূন (আ.)-কে এবং থলিতে সেই ভাজা/শুকনো মাছটি!\n\nসফরের শুরুতেই তিনি সূরা আল-কাহফে (১৮:৬০) বর্ণিত অদম্য প্রতিজ্ঞা ঘোষণা করলেন: 'আমি কিছুতেই ক্ষান্ত হব না যতক্ষণ না দুই সমুদ্রের সংগমস্থলে পৌঁছাই—চাই আমাকে বছরের পর বছর ('হুকুবান') চলতে হোক!'",
+          "contentEn": "Setting status aside, Musa (AS) departed modestly on foot with his young attendant Yusha ibn Nun carrying the fish in a basket—declaring the immortal student's resolve in Quran 18:60: 'I will not cease until I reach the junction of the two seas, or else continue for a long period!'"
+        },
+        {
+          "pageTitleBn": "৪. পাথরের ওপর ঘুম ও মাছের জীবিত হয়ে সমুদ্রে পলায়ন!",
+          "pageTitleEn": "4. Resting by the Rock & The Fish Slips Alive Into the Sea",
+          "continuityBn": "পৃষ্ঠা ৩-এর দীর্ঘ পথ চলার পর দুই সমুদ্রের মিলনস্থলে বিশ্রাম",
+          "continuityEn": "Continuing from Page 3: Reaching the rock near the two seas",
+          "contentBn": "দীর্ঘ ক্লান্তিকর পথ পেরিয়ে দুজন দুই সমুদ্রের মিলনস্থলে ('মাজমা‘আ বাইনাহিমা') পৌঁছে একটি বিশাল পাথরের ছায়ায় মাথা রেখে বিশ্রাম নিলেন (১৮:৬১)। সহিহ বুখারিতে (৪৭২৫) এসেছে—সেখানে ছিল এক অলৌকিক 'আইনুল হায়াত' (জীবন-ঝরনা)! সেই পানির সামান্য ছিটা থলিতে থাকা মৃত মাছটির গায়ে লাগতেই মাছটি তড়াক করে জীবিত হয়ে লাফ দিয়ে সমুদ্রের ভেতর ঢুকে পড়ল এবং সুরঙ্গের মতো ('সারাবান') পথ তৈরি করে সাঁতরে চলে গেল!\n\nইউশা ইবনে নূন বিস্মিত চোখে দৃশ্যটি দেখলেও তখন মূসা (আ.) ঘুমিয়ে থাকায় জাগাতে দ্বিধা করলেন—আর ঘুম ভাঙার পর শয়তানের ভুলে দেওয়ায় তিনি তা বলতে ভুলে গেলেন (১৮:৬৩)!",
+          "contentEn": "Reaching the rocky coast where the two seas met, both lay down to rest (Quran 18:61). As Bukhari (4725) relates, drops from a nearby spring of life splashed onto the dead fish—instantly reviving it to leap straight into the sea, carving a clean tunnel-like wake through the waves! Awake at the moment, Yusha hesitated to disturb sleeping Musa—and by the time they resumed walking, Shaytan made him forget to mention it!"
+        },
+        {
+          "pageTitleBn": "৫. দুপুরের ক্লান্তি, 'নাশতা আনো' এবং হারানো নিদর্শনের স্মরণ!",
+          "pageTitleEn": "5. 'Bring Our Lunch!' — Remembering the Vanished Fish",
+          "continuityBn": "পৃষ্ঠা ৪-এর পাথর পেরিয়ে আরও অনেক দূর এগিয়ে যাওয়ার পর ক্লান্তি",
+          "continuityEn": "Continuing from Page 4: Realizing they walked right past the sign",
+          "contentBn": "পাথর ছেড়ে তাঁরা সারা রাত ও পরদিন দুপুর পর্যন্ত অনেক দূর হেঁটে গেলেন। এবার মূসা (আ.) প্রচণ্ড ক্ষুধা ও ক্লান্তি অনুভব করে শিষ্যকে বললেন: 'আতিনা গাদা'আনা—আমাদের দুপুরের খাবার নিয়ে এসো; এই সফরে তো আমরা ভীষণ ক্লান্ত হয়ে পড়েছি!' (সূরা আল-কাহফ ১৮:৬২)। সহিহ বুখারিতে আছে—যতক্ষণ নির্ধারিত স্থান পার হননি ততক্ষণ তিনি ক্লান্তি অনুভব করেননি, পার হতেই ক্লান্তি চেপে ধরেছিল!\n\nখাবার খুঁজতে গিয়েই হঠাৎ ইউশা-র মনে পড়ে গেল ও জিহ্বা দিয়ে স্বীকার করলেন: 'আপনি কি দেখেছেন—আমরা যখন সেই পাথরের কাছে আশ্রয় নিয়েছিলাম, তখন আমি মাছটির কথা বলতে ভুলে গিয়েছিলাম! শয়তানই আমাকে ভুলিয়ে দিয়েছিল—মাছটি আশ্চর্যজনকভাবে সমুদ্রে নিজের পথ করে চলে গেছে!' (১৮:৬৩)।",
+          "contentEn": "Walking far past the designated point—and suddenly feeling heavy fatigue only after overshooting it—Musa said: 'Bring us our morning meal; we have certainly suffered fatigue in this journey of ours!' (Quran 18:62). Startled, Yusha remembered at once: 'Do you see—when we sheltered at the rock, indeed I forgot the fish! None made me forget except Shaytan—it took its course into the sea amazingly!' (18:63)."
+        },
+        {
+          "pageTitleBn": "৬. 'ঐ স্থানটিই তো আমাদের গন্তব্য!'—পায়ের ছাপ ধরে ফিরে আসা",
+          "pageTitleEn": "6. 'That Is What We Were Seeking!' — Retracing Their Footsteps",
+          "continuityBn": "পৃষ্ঠা ৫-এর তথ্য শুনে এক মুহূর্তও বিরক্ত না হয়ে আনন্দিত হওয়া",
+          "continuityEn": "Continuing from Page 5: Returning joyfully to the rock",
+          "contentBn": "সারা দিন ভুল পথে হেঁটে ফেলায় শিষ্য ইউশাকে মোটেও বকাঝকা করলেন না নবী মূসা (আ.); বরং উৎসাহে ঝলমল করে বলে উঠলেন: 'যালিকা মা কুন্না নাবগি—আরে, ঐ স্থানটিই তো আমরা খুঁজছিলাম!' (সূরা আল-কাহফ ১৮:৬৪)।\n\nতৎক্ষণাৎ দুজন নিজেদের বালুময় পায়ের ছাপ অনুসরণ করে উল্টো পথে সেই পাথরের কাছে ফিরে এলেন (১৮:৬৪)!",
+          "contentEn": "Far from scolding his young companion for an extra day's walk, Musa lit up with joy: 'That is the very sign we were seeking!' (Quran 18:64). Immediately they turned around and followed their own footprints straight back to the rock."
+        },
+        {
+          "pageTitleBn": "৭. পাথরের পাশে চাদরমোড়া খিজির (আ.)-এর সাক্ষাৎ ও সালাম",
+          "pageTitleEn": "7. Finding Al-Khidr Wrapped in His Cloak by the Shore",
+          "continuityBn": "পৃষ্ঠা ৬-এ পাথরের কাছে ফিরে আসার পর কাঙ্ক্ষিত মানুষটির দেখা পাওয়া",
+          "continuityEn": "Continuing from Page 6: The historic meeting begins",
+          "contentBn": "পাথরের কাছে ফিরে এসেই তাঁরা দেখলেন—একজন নেককার বান্দা চাদর মুড়ি দিয়ে বসে আছেন; যাঁকে আল্লাহ তাঁর বিশেষ রহমত ও নিজের পক্ষ থেকে এক অনন্য ইলম ('ইলমান লাদুন্না') দান করেছেন (সূরা আল-কাহফ ১৮:৬৫)! সহিহ বুখারিতে (৩৪০২) এসেছে—তিনি যে শুকনো স্থানে বসতেন, তাঁর নিচে সবুজ ঘাস গজে উঠত বলেই তাঁর নাম হয়েছিল 'আল-খাদির/খিজির'!\n\nমূসা (আ.) অত্যন্ত আদবের সাথে এগিয়ে গিয়ে সালাম দিলেন: 'আসসালামু আলাইকুম।' চাদর সরিয়ে খিজির (আ.) অবাক হয়ে বললেন: 'এই জনশূন্য ভূমিতে সালাম কোথা থেকে এলো?' মূসা (আ.) পরিচয় দিলেন: 'আমি বনি ইসরাঈলের নবী মূসা—আপনার কাছে জ্ঞান শিখতে এসেছি!'",
+          "contentEn": "Back at the rock, they found a serene servant of Allah wrapped in a cloak—described in Quran 18:65 as endowed with divine mercy and special knowledge from Him! Prophet Muhammad ﷺ explained in Bukhari (3402) he was called Al-Khidr ('The Green One') because barren white earth turned lush green wherever he sat. Greeting him with 'As-salamu alaykum,' Musa introduced himself humbly as a seeker of knowledge."
+        },
+        {
+          "pageTitleBn": "৮. বিনয়ী ছাত্রের আবেদন ও কঠিন শর্ত: 'ধৈর্য ধরতে পারবেন না'",
+          "pageTitleEn": "8. Humble Request & Warning: 'You Cannot Have Patience'",
+          "continuityBn": "পৃষ্ঠা ৭-এ পরিচয়ের পর শিষ্য হিসেবে সাথে থাকার অনুমতি চাওয়া",
+          "continuityEn": "Continuing from Page 7: Setting terms of companionship",
+          "contentBn": "নবী মূসা (আ.) ছাত্রের বিনয়ে বললেন: 'হাল আত্তাবি‘উকা আলা আন তু‘আল্লিমানি মিম্মা উল্লিমতা রুশদা—আমি কি আপনাকে অনুসরণ করতে পারি, যাতে আপনাকে যে সঠিক পথের জ্ঞান শেখানো হয়েছে তা থেকে আমাকে কিছু শেখাবেন?' (সূরা আল-কাহফ ১৮:৬৬)।\n\nখিজির (আ.) জানতেন মূসা (আ.) প্রকাশ্য শরীয়তের নবী—অন্যায় দেখলে চুপ থাকা তাঁর স্বভাব নয়; অথচ খিজিরের কাজগুলো ছিল অদৃশ্যের ওহি-ভিত্তিক! তাই তিনি বললেন: 'নিশ্চয়ই আপনি আমার সাথে ধৈর্য ধারণ করতে পারবেন না! যে বিষয়ে আপনার পূর্ণ জ্ঞান নেই সে বিষয়ে ধৈর্য ধরবেন কেমন করে?' (১৮:৬৭-৬৮)।",
+          "contentEn": "Musa asked respectfully: 'May I follow you on condition that you teach me some of the sound knowledge you have been taught?' (Quran 18:66). Knowing Musa was a prophet bound to uphold visible law whenever injustice appeared, Al-Khidr cautioned plainly: 'Indeed, you will never be able to have patience with me! How can you remain patient over what your knowledge does not encompass?' (18:67-68)."
+        },
+        {
+          "pageTitleBn": "৯. 'ইনশাআল্লাহ ধৈর্য ধরব'—একটি শর্তসাপেক্ষ যাত্রার সূচনা",
+          "pageTitleEn": "9. 'If Allah Wills, You Will Find Me Patient'",
+          "continuityBn": "পৃষ্ঠা ৮-এর সতর্কতার পর মূসা (আ.)-এর প্রতিশ্রুতি ও চূড়ান্ত শর্ত",
+          "continuityEn": "Continuing from Page 8: Agreeing never to question prematurely",
+          "contentBn": "মূসা (আ.) দৃঢ় অঙ্গীকার করলেন: 'সাতাজিদুনি ইনশাআল্লাহু সাবিরাও ওয়া লা আ‘সি লাকা আমরান—ইনশাআল্লাহ আপনি আমাকে ধৈর্যশীল পাবেন এবং আমি আপনার কোনো আদেশ অমান্য করব না!' (১৮:৬৯)।\n\nখিজির (আ.) তখন স্পষ্ট শর্ত বেঁধে দিলেন: 'তাহলে যদি আমার সাথে চলতেই চান, আমি নিজে থেকে ব্যাখ্যা না দেওয়া পর্যন্ত কোনো বিষয়েই আমাকে কোনো প্রশ্ন করবেন না!' (১৮:৭০)।",
+          "contentEn": "Musa promised earnestly: 'You will find me, if Allah wills, patient, and I will not disobey you in any order' (Quran 18:69). Agreeing to take him along, Al-Khidr set one strict condition: 'If you follow me, do not ask me about anything until I myself make mention of it to you!' (18:70)."
+        },
+        {
+          "pageTitleBn": "১০. নদীর তীরে দরিদ্র মাঝিদের নৌকা ও চড়ুই পাখির উপমা!",
+          "pageTitleEn": "10. Boarding Poor Fishermen's Boat & The Sparrow Metaphor",
+          "continuityBn": "পৃষ্ঠা ৯-এ চুক্তির পর সমুদ্রের তীর ধরে হাঁটা ও নৌকায় ওঠা",
+          "continuityEn": "Continuing from Page 9: Walking the coast and sailing for free",
+          "contentBn": "অতঃপর দুজন সমুদ্রতীর ধরে হাঁটতে লাগলেন (১৮:৭১)। একটি সাধারণ যাত্রীবাহী নৌকা পেয়ে অনুরোধ করলে মাঝিরা সৎ ও সৌম্য চেহারার খিজির (আ.)-কে চিনে বিনা ভাড়াতেই তাঁদের নৌকায় তুলে নিল! নৌকায় বসে থাকার সময় সহিহ বুখারির (১২২, ৪৭২৫) চমৎকার দৃশ্য ঘটল: একটি ছোট্ট চড়ুই পাখি এসে নৌকার কিনারায় বসে সমুদ্রের পানি থেকে ঠোঁটে এক-আধ ফোঁটা পানি তুলল!\n\nখিজির (আ.) তখন মূসা (আ.)-কে বললেন: 'হে মূসা! আমার জ্ঞান আর আপনার জ্ঞান মিলে আল্লাহর মহাজ্ঞানের তুলনায় অতটুকুও কমায়নি, যতটুকু এই চড়ুই পাখিটি ঠোঁটে করে সমুদ্র থেকে কমাল!'",
+          "contentEn": "Walking along the shoreline until finding a modest ferry, the crew recognized pious Al-Khidr and carried both across free of fare (Quran 18:71). While sailing, Sahih al-Bukhari (122, 4725) records a tiny sparrow alighting on the gunwale to dip its beak once into the ocean. Watching it, Al-Khidr remarked softly: 'My knowledge and your knowledge do not decrease from Allah's knowledge even as much as this sparrow took from the sea!'"
+        },
+        {
+          "pageTitleBn": "১১. প্রথম রহস্য: খিজির (আ.) নিজের হাতে নৌকাটির তক্তা ছিদ্র করে দিলেন!",
+          "pageTitleEn": "11. First Mystery: Deliberately Damaging the Ferry Boat",
+          "continuityBn": "পৃষ্ঠা ১০-এ উপকারকারী মাঝিদের নৌকায় থাকা অবস্থায় অবিশ্বাস্য কাজ",
+          "continuityEn": "Continuing from Page 10: Harming the very people who showed kindness",
+          "contentBn": "মাঝিরা বিনা ভাড়ায় উপকার করল—অথচ ঠিক মাঝদরিয়ায় পৌঁছেই খিজির (আ.) একটি কুড়াল/খোঁটা দিয়ে সেই উপকারী গরিব মাঝিদের নৌকার নিচের একটি তক্তা উপড়ে ছিদ্র করে দিলেন (সূরা আল-কাহফ ১৮:৭১)!\n\nদৃশ্য দেখে ন্যায়নিষ্ঠ মূসা (আ.) আর থাকতে পারলেন না; নিজের ওয়াদা মুহূর্তের জন্য ভুলে গিয়ে বলে উঠলেন: 'আখারাকতাহা লিতুগরিকা আহলাহা—আপনি কি আরোহীদের ডুবিয়ে দেওয়ার জন্য নৌকাটি ছিদ্র করে দিলেন?! আপনি তো একটি ভয়াবহ অন্যায় কাজ করলেন!' (১৮:৭১)।",
+          "contentEn": "Without warning, right aboard the boat whose poor crew refused any fare, Al-Khidr pried out a wooden plank! Horrified at apparent ingratitude and danger, Musa forgot his pledge at once: 'Have you scuttled it to drown its people?! Certainly you have done a grave thing!' (Quran 18:71)."
+        },
+        {
+          "pageTitleBn": "১২. 'আমি কি বলিনি ধৈর্য ধরতে পারবেন না?'—প্রথম ক্ষমা প্রার্থনা",
+          "pageTitleEn": "12. 'Did I Not Tell You?' — Remembering the Promise",
+          "continuityBn": "পৃষ্ঠা ১১-তে প্রশ্ন করে ফেলার পর খিজির (আ.)-এর স্মরণ করানো",
+          "continuityEn": "Continuing from Page 11: First lapse gently forgiven",
+          "contentBn": "খিজির (আ.) শান্তভাবে তাকিয়ে কেবল মনে করিয়ে দিলেন: 'আমি কি আপনাকে আগেই বলিনি যে আপনি আমার সাথে ধৈর্য ধারণ করতে পারবেন না?' (১৮:৭২)।\n\nতখনই ওয়াদার কথা মনে পড়ে যাওয়ায় মূসা (আ.) বিনয়ের সাথে ক্ষমা চাইলেন: 'লা তু'আখিজনি বিমা নাসিতু—আমি ভুলে যাওয়ার কারণে আমাকে পাকড়াও করবেন না এবং আমার ব্যাপারে কঠোরতা আরোপ করবেন না!' (১৮:৭৩)। সহিহ বুখারিতে নবীজি ﷺ বলেছেন—প্রথমবার হয়েছিল কেবল ভুলে যাওয়ার কারণে!",
+          "contentEn": "Al-Khidr answered quietly: 'Did I not tell you that with me you would never be able to have patience?' Instantly catching himself, Musa apologized humbly: 'Do not blame me for what I forgot, and do not make my task unduly difficult!' (Quran 18:72-73)."
+        },
+        {
+          "pageTitleBn": "১৩. দ্বিতীয় রহস্য: তীরে নেমে খেলারত এক বালককে হত্যা!",
+          "pageTitleEn": "13. Second Mystery: Taking the Life of a Young Boy",
+          "continuityBn": "পৃষ্ঠা ১২-এ ক্ষমা নিয়ে নৌকা থেকে নেমে জনপদের দিকে যাত্রা",
+          "continuityEn": "Continuing from Page 12: Walking ashore into an even harder shock",
+          "contentBn": "তীরে নেমে তাঁরা আবার হাঁটতে লাগলেন (১৮:৭৪)। কিছুদূর গিয়ে দেখেন কতগুলো শিশু-বালক একসাথে খেলাধুলা করছে। হঠাৎ খিজির (আ.) এগিয়ে গিয়ে সুন্দরতম এক বালককে ধরে আল্লাহর অদৃশ্য হুকুমে তার প্রাণ সংহার করে ফেললেন!\n\nনির্দোষ শিশুহত্যা দেখে মূসা (আ.)-এর নবুয়তি রক্ত টগবগ করে উঠল! সব শর্ত ভুলে গিয়ে জোরালো প্রতিবাদে বললেন: 'আকাতালতা নাফসান যাকিয়্যাতান বিগাইরি নাফস—কোনো প্রাণের বদলা ছাড়াই আপনি একটি নিষ্পাপ প্রাণ হত্যা করলেন?! নিশ্চয়ই আপনি এক চরম গর্হিত কাজ করেছেন!' (১৮:৭৪)।",
+          "contentEn": "Continuing ashore, they passed boys playing together—until Al-Khidr stepped forward and took the life of one of them (Quran 18:74)! Outraged to his core at apparent murder of an innocent child, Musa protested forcefully: 'Have you killed a pure soul for other than a soul?! Truly you have done an awful, unheard-of thing!'"
+        },
+        {
+          "pageTitleBn": "১৪. 'এরপর আর প্রশ্ন করলে আমাকে ছাড়তে হবে'—চূড়ান্ত সতর্কতা",
+          "pageTitleEn": "14. Final Warning: 'One More Question and We Part'",
+          "continuityBn": "পৃষ্ঠা ১৩-এর তীব্র প্রতিবাদের পর মূসা (আ.)-এর নিজস্ব শেষ শর্ত",
+          "continuityEn": "Continuing from Page 13: Last chance remaining",
+          "contentBn": "খিজির (আ.) এবার আরও জোর দিয়ে বললেন: 'আমি কি আপনাকে বলিনি যে নিশ্চয়ই আপনি আমার সাথে ধৈর্য ধারণ করতে পারবেন না?' (১৮:৭৫)।\n\nমূসা (আ.) লজ্জিত হয়ে কিন্তু ন্যায়ের অস্থিরতায় চূড়ান্ত অঙ্গীকার দিলেন: 'এর পরও যদি আপনাকে আর কোনো বিষয়ে প্রশ্ন করি, তবে আর আমাকে সাথে রাখবেন না; আমার পক্ষ থেকে আপনি ওজর পেয়ে যাবেন (আর কোনো অভিযোগ থাকবে না)!' (১৮:৭৬)।",
+          "contentEn": "Reminding him once more—'Did I not tell you that you could never bear patience with me?' (18:75)—Musa gave his own binding ultimatum: 'If I ask you about anything after this, do not keep me as a companion! You will have received a full excuse from me!' (18:76)."
+        },
+        {
+          "pageTitleBn": "১৫. তৃতীয় রহস্য: কৃপণ জনপদে বিনা মজুরিতে ভাঙা দেয়াল মেরামত!",
+          "pageTitleEn": "15. Third Mystery: Rebuilding a Leaning Wall for Inhospitable Folk",
+          "continuityBn": "পৃষ্ঠা ১৪-এর শেষ শর্তের পর ক্ষুধার্ত অবস্থায় এক অকৃতজ্ঞ গ্রামে প্রবেশ",
+          "continuityEn": "Continuing from Page 14: Hungry guests rejected, yet met with silent service",
+          "contentBn": "অতঃপর দুজন চলতে চলতে ক্ষুধার্ত অবস্থায় এক জনপদে পৌঁছে সেখানকার বাসিন্দাদের কাছে সামান্য খাবার আতিথেয়তা চাইলেন—কিন্তু সেই শহরের কৃপণ লোকেরা তাঁদের মেহমানদারি করতে সরাসরি অস্বীকার করল (১৮:৭৭)!\n\nসেই গ্রামের মধ্য দিয়ে যাওয়ার সময় খিজির (আ.) একটি জরাজীর্ণ, ভেঙে-পড়ার উপক্রম হওয়া দেয়াল দেখতে পেয়ে হাত দিয়ে সোজা করে ভালোভাবে গাঁথুনি মেরামত করে দাঁড় করিয়ে দিলেন! খালি পেটে ক্লান্ত মূসা (আ.) তা দেখে এবার আর সরাসরি প্রশ্ন না করে বিনয়ের সুরে বলে ফেললেন: 'আপনি ইচ্ছা করলে তো এর বিনিময়ে অন্তত কিছু পারিশ্রমিক (খাবার কেনার মতো) নিতে পারতেন!' (১৮:৭৭)।",
+          "contentEn": "Arriving hungry in a town that flatly refused them hospitality (Quran 18:77), they spotted a crooked wall about to collapse—and Al-Khidr calmly set to work repairing and straightening it cleanly! Starving beside him, Musa couldn't resist remarking gently: 'If you wished, you could certainly have taken a wage for this!'"
+        },
+        {
+          "pageTitleBn": "১৬. 'হাযা ফিরাকু বাইনি ওয়া বাইনিকা'—বিচ্ছেদ ও সব রহস্য উন্মোচন!",
+          "pageTitleEn": "16. 'This Is Our Parting!' — Unveiling Every Hidden Reason",
+          "continuityBn": "পৃষ্ঠা ১৫-তে তৃতীয়বার মন্তব্য করার পর বিদায়ের ঘোষণা ও তাফসির",
+          "continuityEn": "Continuing from Page 15: Promise reaches its end, answers begin",
+          "contentBn": "মূসা (আ.) নিজের দেওয়া শেষ শর্ত অনুযায়ী তৃতীয়বার আপত্তি তুলে ফেলেছেন! তাই খিজির (আ.) শান্তভাবে বললেন: 'হাযা ফিরাকু বাইনি ওয়া বাইনিকা—এখনই আপনার ও আমার মাঝে বিচ্ছেদের সময়! তবে যাওয়ার আগে যেসব বিষয়ে আপনি ধৈর্য ধরতে পারেননি, এখন আমি সবগুলোর আসল তাৎপর্য ('তা‘উইল') আপনাকে বলে দিচ্ছি!' (সূরা আল-কাহফ ১৮:৭৮)।\n\nমূসা (আ.) রুদ্ধশ্বাসে প্রতিটি রহস্যের উত্তর শুনতে অপেক্ষা করতে লাগলেন।",
+          "contentEn": "Having reached the third question, Al-Khidr smiled calmly: 'This is parting between you and me! Yet I will inform you first of the true interpretation of all you could not bear in patience!' (Quran 18:78). At last, every puzzle was about to unlock."
+        },
+        {
+          "pageTitleBn": "১৭. প্রথম উত্তর: কেন গরিব মাঝির নৌকা ছিদ্র করা হয়েছিল!",
+          "pageTitleEn": "17. Answer 1: Why Scuttling the Boat Saved Their Livelihood",
+          "continuityBn": "পৃষ্ঠা ১৬-এর ঘোষণার পর প্রথম ঘটনার চমকপ্রদ রহমত প্রকাশ",
+          "continuityEn": "Continuing from Page 16: First secret revealed",
+          "contentBn": "খিজির (আ.) জানালেন: 'নৌকাটি ছিল কতিপয় নিঃস্ব ও গরিব মানুষের, যারা সাগরে পরিশ্রম করে জীবিকা নির্বাহ করত! আমি ইচ্ছে করে নৌকাটিকে সামান্য ত্রুটিযুক্ত (ছিদ্র) করে দিয়েছিলাম—কারণ তাদের সামনেই ওঁৎ পেতে ছিল এক জালিম রাজা, যে প্রতিটি সুস্থ ও নিখুঁত নৌকা জোর করে কেড়ে নিচ্ছিল!' (সূরা আল-কাহফ ১৮:৭৯)।\n\nজালিমের গুপ্তচররা ভাঙা নৌকা দেখে 'এ অকেজো' বলে ছেড়ে দিল—আর মাঝিরা পরে সহজেই একটি তক্তা লাগিয়ে সারাজীবন নৌকাটি বাঁচিয়ে রাখতে পারল! ছোট্ট এক ক্ষতি দিয়ে আল্লাহ তাদের পুরো জীবিকা বাঁচিয়ে দিলেন!",
+          "contentEn": "First, Al-Khidr explained: 'As for the ship, it belonged to poor people working at sea! I intended to cause a small defect in it because right ahead of them was a tyrant king seizing every sound ship by force!' (Quran 18:79). A tiny repairable flaw saved the fishermen's entire livelihood from royal confiscation!"
+        },
+        {
+          "pageTitleBn": "১৮. দ্বিতীয় উত্তর: কেন পিতামাতার জন্য সেই বালক ওহির বিধান",
+          "pageTitleEn": "18. Answer 2: Shielding Pious Parents From Future Ruin",
+          "continuityBn": "পৃষ্ঠা ১৭-এর পর দ্বিতীয় সবচেয়ে কঠিন প্রশ্নের উত্তর",
+          "continuityEn": "Continuing from Page 17: Unseen mercy behind heartbreak",
+          "contentBn": "অতঃপর দ্বিতীয় ঘটনার রহস্য বললেন: 'আর ওই বালকটির পিতা-মাতা ছিলেন খাঁটি ঈমানদার! আমরা আল্লাহর অদৃশ্য জ্ঞানে জানতে পেরেছিলাম যে এই ছেলেটি বড় হয়ে চরম অবাধ্যতা ও কুফরিতে তাঁদের জীবন বিষিয়ে তুলবে এবং অন্ধ স্নেহে সে তাঁদেরকেও ঈমান থেকে বিচ্যুত করে ফেলবে! তাই আমরা চাইলাম—তাদের রব যেন এর বদলে তাদেরকে এর চেয়েও পবিত্র ও দয়ার্দ্র আরও উত্তম সন্তান দান করেন!' (সূরা আল-কাহফ ১৮:৮০-৮১)।\n\n(আর আল্লাহ তাআলা সত্যিই পরে সেই নেককার পিতামাতাকে এক উত্তম সন্তান দান করেছিলেন—যাঁর মাধ্যমে পিতামাতার দুনিয়া ও আখিরাত ধন্য হয়।) তবে এটি ছিল একান্তই আল্লাহর সরাসরি গায়েবি ওহি—কোনো সাধারণ মানুষ 'ভবিষ্যৎ অনুমান করে' কখনো কারো ক্ষতি করতে পারবে না!",
+          "contentEn": "Next, the harder second secret: 'As for the boy, his parents were true believers, and we feared he would overwhelm them by transgression and disbelief—so we intended that their Lord substitute for them one better in purity and nearer to mercy!' (Quran 18:80-81). Crucially, this acted purely upon explicit divine revelation—never permitting ordinary humans to guess or harm anyone!"
+        },
+        {
+          "pageTitleBn": "১৯. তৃতীয় উত্তর: কৃপণ শহরে দুই এতিমের গুপ্তধন ও পিতার তাকওয়া!",
+          "pageTitleEn": "19. Answer 3: Protecting Two Orphans' Hidden Treasure",
+          "continuityBn": "পৃষ্ঠা ১৮-এর পর তৃতীয় অর্থাৎ ভাঙা দেয়াল মেরামতের মধুর রহস্য",
+          "continuityEn": "Continuing from Page 18: How a righteous father's piety protected his orphans",
+          "contentBn": "শেষে তৃতীয় উত্তর শুনে মূসা (আ.) বিস্ময়ে অভিভূত হলেন: 'আর ওই দেয়ালটি ছিল শহরেরই দুটি অসহায় এতিম বালকের! দেয়ালের ঠিক নিচেই ছিল তাদের জন্য সঞ্চিত গুপ্তধন—আর তাদের পিতা ছিলেন এক অত্যন্ত সৎ ও নেককার মানুষ ('ওয়া কানা আবূহুমা সালিহান')! তোমার রব চাইলেন—এই এতিম দুটি প্রাপ্তবয়স্ক ও শক্তিশালী হওয়া পর্যন্ত দেয়ালটি টিকে থাকুক, যাতে কৃপণ প্রতিবেশীরা দেয়াল ভেঙে তাদের সম্পদ লুটে নিতে না পারে এবং বড় হয়ে তারা নিজেদের রবের রহমতে ধনভাণ্ডার বের করে নিতে পারে!' (সূরা আল-কাহফ ১৮:৮২)।\n\nশেষে খিজির (আ.) স্পষ্ট করলেন: 'ওয়া মা ফা‘আলতুহু আন আমরি—আমি নিজের খেয়াল-খুশিতে এর একটি কাজও করিনি; সবই ছিল আল্লাহর সরাসরি ওহি! আর এ-ই হলো আপনার প্রশ্নগুলোর প্রকৃত ব্যাখ্যা!'",
+          "contentEn": "Finally came the third answer: 'As for the wall, it belonged to two orphan boys in the city, and beneath it lay a treasure belonging to them—and their father had been a righteous man! So your Lord willed that they reach maturity and extract their treasure, as a mercy from your Lord!' Closing clearly, Al-Khidr declared: 'And I did it not of my own accord—that is the interpretation of what you could not bear in patience!' (Quran 18:82)."
+        },
+        {
+          "pageTitleBn": "২০. বিদায় ও প্রিয় নবী ﷺ-এর আফসোস-ভালোবাসা: 'আরও কিছু জানতাম!'",
+          "pageTitleEn": "20. Prophet Muhammad ﷺ Wished Musa Had Stayed Longer",
+          "continuityBn": "পৃষ্ঠা ১৯-এ বিচ্ছেদের পর সহিহ বুখারিতে নবী করীম ﷺ-এর মধুর মন্তব্য",
+          "continuityEn": "Continuing from Page 19: Our Prophet's loving reflection",
+          "contentBn": "এতগুলো গভীর হিকমত শুনে মূসা (আ.) নীরবে মাথা নত করে রবের মহাপ্রজ্ঞার সামনে আত্মসমর্পণ করলেন। আর আমাদের প্রিয় নবী মুহাম্মাদ ﷺ এই ঘটনা শুনিয়ে সহিহ বুখারিতে (১২২, ৩৪০০, ৪৭২৫) মমতাভরে বলেছিলেন:\n\n'আল্লাহ আমাদের এবং মূসা (আ.)-এর ওপর রহম করুন! আমরা মনেপ্রাণে কামনা করতাম—মূসা যদি আরও কিছুক্ষণ ধৈর্য ধরতেন, তবে আল্লাহ তাঁদের মধ্যকার আরও কত বিস্ময়কর ঘটনা আমাদের সামনে বর্ণনা করতেন!'",
+          "contentEn": "Listening to all three explanations, Musa bowed in awe before Allah's infinite wisdom. Sharing this story in Sahih al-Bukhari (122, 3400, 4725), Prophet Muhammad ﷺ smiled tenderly: 'May Allah have mercy on Musa! Truly we wish he had stayed patient longer so Allah would have told us even more of their wonders!'"
+        },
+        {
+          "pageTitleBn": "২১-৩০. দশ পাতার জীবন-শিক্ষা: প্রজ্ঞা, সবর, ও পিতার আমলের বরকত",
+          "pageTitleEn": "21-30. Ten Connected Lessons From Musa & Al-Khidr",
+          "continuityBn": "পৃষ্ঠা ২০-এর সমাপ্তির পর এই সূরা কাহফের গল্প থেকে ১০টি বাস্তব দিকনির্দেশনা",
+          "continuityEn": "Continuing from Page 20: Applying these secrets to real life",
+          "contentBn": "মূসা ও খিজির (আ.)-এর এই সফর কেবল ঐতিহাসিক কাহিনী নয়—প্রতিটি বিপদ, অপ্রাপ্তি এবং সন্তানের ভবিষ্যতের সাথে জড়িত গভীর আধ্যাত্মিক বিজ্ঞান।",
+          "contentEn": "Every mystery on that coastline speaks directly to modern anxiety—broken plans, painful losses, and parents worrying over children's futures."
+        },
+        {
+          "pageTitleBn": "২২. 'আল্লাহু আ‘লাম'—জ্ঞানীর সবচেয়ে বড় অলংকার বিনয়",
+          "pageTitleEn": "22. 'Allahu A'lam' — True Scholarship Begins With Humility",
+          "continuityBn": "পৃষ্ঠা ২১-এর পর পৃষ্ঠা ১-এর ঘটনা থেকে প্রথম মূলনীতি",
+          "continuityEn": "Continuing from Page 21: Never claim complete knowledge",
+          "contentBn": "প্রশ্ন করা হলে না-জানা বা পূর্ণ সত্য আল্লাহর দিকে ফিরিয়ে 'আল্লাহু আ‘লাম' বলাই সুন্নাত। কুরআন স্মরণ করায়: 'ফাওকা কুল্লি যী ইলমিন আলিম—প্রত্যেক জ্ঞানীর ওপরেই একজন মহাজ্ঞানী রয়েছেন!' (সূরা ইউসুফ ১২:৭৬)।",
+          "contentEn": "Saying 'Allah knows best' honors truth—for above every human expert stands One All-Knowing (Quran 12:76)."
+        },
+        {
+          "pageTitleBn": "২৩. জ্ঞান অর্জনের কষ্ট ও ভ্রমণ ('লা আবরাহু হাত্তা আবলুগা')",
+          "pageTitleEn": "23. Traveling Far & Enduring Fatigue for Authentic Knowledge",
+          "continuityBn": "পৃষ্ঠা ২২-এর পর ছাত্রদের জন্য অনুপ্রেরণা",
+          "continuityEn": "Continuing from Page 22: Effort required to seek truth",
+          "contentBn": "কালিমুল্লাহ হয়েও মূসা (আ.) পায়ে হেঁটে, ক্ষুধার্ত হয়ে ছাত্র সেজে সফর করেছেন—যা প্রমাণ করে দ্বীনি বা উপকারী জ্ঞান ঘরে বসে অলসতায় আসে না, এর জন্য বিনয় ও শ্রম লাগে।",
+          "contentEn": "Seeing a major prophet walk until footsore to learn from another servant crushes arrogance in every student of knowledge."
+        },
+        {
+          "pageTitleBn": "২৪. ছোট্ট ক্ষতি যখন বিশাল বিপদ ঠেকায় (নৌকা ছিদ্র)",
+          "pageTitleEn": "24. Hidden Mercy When Plans Break Like the Damaged Boat",
+          "continuityBn": "পৃষ্ঠা ২৩-এর পর দৈনন্দিন জীবনের ব্যর্থতা ও বাধার অর্থ",
+          "continuityEn": "Continuing from Page 23: Why missed trains or delayed deals may be rescue",
+          "contentBn": "হঠাৎ গাড়ি নষ্ট হওয়া, ভিসা বা চাকরি মিস হওয়া বা ছোট কোনো আর্থিক ক্ষতিতে আমরা অস্থির হই—অথচ কে জানে সামনের মোড়ে কোন 'জালিম বাদশাহ' বা ভয়ংকর দুর্ঘটনা থেকে ওই ছোট ক্ষতির মাধ্যমে আল্লাহ আমাদের বাঁচিয়ে দিয়েছেন!",
+          "contentEn": "When a sudden setback punctures your boat, remember Al-Khidr: that small delay may have spared you from losing everything to an unseen danger ahead."
+        },
+        {
+          "pageTitleBn": "২৫. পিতার তাকওয়া এতিম সন্তানদের রক্ষা করে ('কানা আবূহুমা সালিহান')",
+          "pageTitleEn": "25. A Parent's Righteousness Guards Children Long After Death",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর দেয়াল মেরামতের সবচেয়ে হৃদয়স্পর্শী পাঠ",
+          "continuityEn": "Continuing from Page 24: Leaving spiritual protection behind",
+          "contentBn": "সন্তানদের জন্য কেবল ব্যাংক ব্যালেন্স বা ফ্ল্যাট রেখে যাওয়ার চিন্তায় হালাল-হারাম ভুলে যাওয়া মূর্খতা! দেয়ালের নিচে এতিম দুই শিশুর গুপ্তধন আল্লাহ রক্ষা করেছিলেন কেবল 'তাঁদের পিতা নেককার ছিলেন' বলে—তাও পরোক্ষভাবে সপ্তম প্রজন্ম পর্যন্ত বরকত থাকে (ইবনে কাসির)!",
+          "contentEn": "Halal integrity protects orphans far better than ill-gotten fortune! Those two orphans' treasure stayed untouched in a hostile town solely because 'their father had been a righteous man' (Quran 18:82)."
+        },
+        {
+          "pageTitleBn": "২৬. অকৃতজ্ঞ মানুষের মাঝেও নিঃস্বার্থ কল্যাণ করে যাওয়া",
+          "pageTitleEn": "26. Doing Good Without Expecting Gratitude From People",
+          "continuityBn": "পৃষ্ঠা ২৫-এর পর কৃপণ শহরের ঘটনা থেকে শিক্ষা",
+          "continuityEn": "Continuing from Page 25: Serving for Allah alone, not applause",
+          "contentBn": "শহরের লোকেরা এক গ্লাস পানি বা খাবার না দিলেও খিজির (আ.) সেই শহরের এতিমদের দেয়াল বিনাপয়সায় গড়ে দিয়েছিলেন—কারণ মুমিন মানুষের প্রশংসা বা প্রতিদানের আশায় ভালো কাজ করে না, করে আল্লাহর জন্য!",
+          "contentEn": "Even after townsfolk shut their doors on hungry travelers, Al-Khidr rebuilt the orphans' wall quietly without pay—because true service looks to Allah, not human applause."
+        },
+        {
+          "pageTitleBn": "২৭. অদৃশ্যের ওহি বনাম আজকের শরীয়তের বিধান",
+          "pageTitleEn": "27. Why Everyday Muslims Follow Visible Shariah, Never Conjecture",
+          "continuityBn": "পৃষ্ঠা ২৬-এর পর একটি অত্যন্ত জরুরি আকিদাগত সতর্কতা",
+          "continuityEn": "Continuing from Page 26: Guarding against superstition",
+          "contentBn": "খিজির (আ.) স্পষ্ট জানিয়ে দিয়েছেন 'আমি নিজের পক্ষ থেকে করিনি'—অর্থাৎ সেটি ছিল একান্ত নবুয়তি ওহি! আজকের যুগে কেউ 'গোপন ইলহাম বা স্বপ্নের' দোহাই দিয়ে ইসলামের প্রকাশ্য হারাম-হালাল বা কারো প্রাণ/সম্পদে হাত দিতে পারবে না; সাধারণ উম্মত মূসা (আ.)-এর প্রকাশ্য শরীয়ত তথা কুরআন ও সুন্নাহ মানতে বাধ্য!",
+          "contentEn": "Because Al-Khidr acted strictly upon direct revelation ('not of my own accord'), no one today may ever invoke 'secret intuition' to bypass Quran and Sunnah—all believers stand bound by clear divine law."
+        },
+        {
+          "pageTitleBn": "২৮. বিদায় ও সুন্দর শিষ্টাচার ('মা‘আস সালাম')",
+          "pageTitleEn": "28. Parting With Respect Even When Paths Diverge",
+          "continuityBn": "পৃষ্ঠা ২৭-এর পর শিক্ষক-ছাত্রের সুন্দর সমাপ্তি",
+          "continuityEn": "Continuing from Page 27: Disagreeing or parting with dignity",
+          "contentBn": "শর্ত ভঙ্গ হওয়ার কারণে আলাদা হয়ে গেলেও মূসা (আ.) ও খিজির (আ.)-এর বিচ্ছেদে কোনো ক্রোধ বা তিক্ততা ছিল না; বরং একে অপরের মর্যাদা রক্ষা করেই তাঁরা প্রজ্ঞা বিনিময় করেছিলেন।",
+          "contentEn": "Even when parting over broken terms, Musa and Al-Khidr exchanged wisdom cleanly without bitterness or pride."
+        },
+        {
+          "pageTitleBn": "২৯. চড়ুই পাখি ও সমুদ্র: স্রষ্টার জ্ঞানের সামনে মানুষের বিনয়",
+          "pageTitleEn": "29. One Drop vs. The Ocean: Putting Human Science in Perspective",
+          "continuityBn": "পৃষ্ঠা ২৮-এর পর সহিহ বুখারির সেই চড়ুই পাখির শিক্ষা",
+          "continuityEn": "Continuing from Page 28: Remember the sparrow on the boat",
+          "contentBn": "বিজ্ঞান, প্রযুক্তি ও মানুষের সমস্ত মেধা মিলিয়েও আমরা সমুদ্রের পাশে ওই চড়ুই পাখির ঠোঁটের বিন্দুসম—অথচ যিনি সমুদ্রের মালিক, তিনি জানেন অতীত, বর্তমান ও ভবিষ্যতের সবকিছু!",
+          "contentEn": "Humanity's collective genius still equals one drop upon a sparrow's beak beside the Ocean of Allah's knowledge—inviting awe rather than arrogance."
+        },
+        {
+          "pageTitleBn": "৩০. সমাপনী শিক্ষা: গায়েবের মালিক আল্লাহর ওপর পূর্ণ আস্থা",
+          "pageTitleEn": "30. Closing Reflection: Trusting Allah's Unseen Mercy",
+          "continuityBn": "পৃষ্ঠা ১ থেকে ২৯ পর্যন্ত মূসা ও খিজির (আ.)-এর ৩০ পাতার চূড়ান্ত উপসংহার",
+          "continuityEn": "Final reflection uniting all 30 chapters",
+          "contentBn": "বক্তৃতার প্রশ্ন থেকে দুই সমুদ্রের পাথর, জীবন্ত মাছ, চড়ুই পাখির উপমা, নৌকা ছিদ্র, বালকের বিদায়, এতিমের দেয়াল এবং তিনটি মর্মস্পর্শী ব্যাখ্যা—এই ৩০ পাতার সফর মুমিনকে জীবনের সবচেয়ে শান্তিদায়ক সূত্রটি শিখিয়ে দেয়: চোখের সামনে সব ভেঙে পড়তে দেখলেও বিশ্বাস রাখো—তোমার রব অদৃশ্যের পর্দার আড়ালে তোমার জন্যই রহমতের দেয়াল গেঁথে দিচ্ছেন!",
+          "contentEn": "From a live fish leaping off a rocky shore to a sparrow's sip, a scuttled ferry, a heartbreaking loss, and an orphan's repaired wall—all 30 seamless chapters anchor one soothing conviction: even when things break visibly, Allah may be quietly shielding your future behind unseen mercy."
+        }
+      ]
+    },
+    {
+      "storyId": "prophet_hud",
+      "categoryCode": "prophets",
+      "storyNumber": 14,
+      "titleBn": "হযরত হুদ (আ.) ও মহাশক্তিশালী আদ জাতির পতন",
+      "titleEn": "Prophet Hud (AS) & The Fall of Mighty 'Ad",
+      "descriptionBn": "প্রাচীন আরবের অহংকারী 'আদ জাতি, সুউচ্চ প্রাসাদ এবং ৭ রাত ৮ দিনের প্রলয়ংকরী ঝড়ের কুরআনিক বিবরণ।",
+      "descriptionEn": "The Quranic account of ancient 'Ad's soaring monuments, arrogance, and the devastating wind.",
+      "introBn": "নূহ (আ.)-এর জাতির পর পৃথিবীতে সবচেয়ে শক্তিশালী ও সুউচ্চ স্থাপত্য নির্মাতা ছিল 'আদ জাতি। তাদের দম্ভ ভাঙতে আসেন নবী হুদ (আ.)।",
+      "introEn": "Following Nuh's era, mighty 'Ad built unmatched monuments yet fell to arrogance against Prophet Hud (AS).",
+      "fullStoryBn": "ইয়েমেনের আহকাফ অঞ্চলের বিশালদেহী আদ জাতি 'আমাদের চেয়ে শক্তিশালী আর কে আছে?' বলে অহংকার করলে হুদ (আ.) তাদের তাওহীদে ডাকেন। অস্বীকার করলে ৭ রাত ও ৮ দিন অবিরাম ঘূর্ণিঝড়ে তাদের অহংকার ধূলিসাৎ হয়ে যায়।",
+      "fullStoryEn": "Boasting 'Who is stronger than us?' in Ahqaf, 'Ad rejected Prophet Hud's call to Tawhid—until seven nights and eight days of fierce wind wiped out their pride.",
+      "lengthType": "medium",
+      "arabicOriginalText": "فَأَمَّا عَادٌ فَاسْتَكْبَرُوا فِي الْأَرْضِ بِغَيْرِ الْحَقِّ وَقَالُوا مَنْ أَشَدُّ مِنَّا قُوَّةً",
+      "translationBn": "অতঃপর আদ জাতি পৃথিবীতে অন্যায়ভাবে অহংকার করল এবং বলল—আমাদের চেয়ে বেশি শক্তিশালী কে আছে?",
+      "translationEn": "As for 'Ad, they were arrogant upon the earth without right and said, 'Who is greater than us in strength?'",
+      "referenceBook": "আল-কুরআন (সূরা আল-আ‘রাফ, হূদ, হা-মীম সাজদা, আল-আহকাফ, আল-হাক্কাহ)",
+      "hadithAuthenticity": "আল-কুরআন (অকাট্য ওহি)",
+      "quranSurah": "সূরা হূদ (১১:৫০-৬০), ফুসসিলাত (৪১:১৫-১৬), আল-হাক্কাহ (৬৯:৬-৮)",
+      "quranAyahReference": "৪১:১৫",
+      "lessonsBn": [
+        "শক্তি, প্রযুক্তি বা সাম্রাজ্য কখনোই আল্লাহর পাকড়াও থেকে বাঁচাতে পারে না।",
+        "অকৃতজ্ঞ অহংকার সভ্যতার পতনের মূল কারণ।",
+        "ইস্তিগফার ও তাওহীদ সমাজে বৃষ্টি, শক্তি ও বরকত এনে দেয়।"
+      ],
+      "lessonsEn": [
+        "No worldly might or architecture shields against Allah's decree.",
+        "Arrogance destroys flourishing civilizations from within.",
+        "Seeking forgiveness brings genuine blessing and strength."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 7:65-72, 11:50-60, 41:15-16, 46:21-26, 69:6-8",
+      "pages": [
+        {
+          "pageTitleBn": "১. নূহ-পরবর্তী 'আদ জাতি ও সুউচ্চ স্তম্ভের ইরাম নগরী",
+          "pageTitleEn": "1. Mighty 'Ad & The Towering Pillars of Iram",
+          "continuityBn": "সূচনা: দক্ষিণ আরবের 'আহকাফ' প্রান্তরে এক মহাশক্তিশালী সভ্যতা",
+          "continuityEn": "Opening: Ancient civilization of unmatched stature",
+          "contentBn": "নূহ (আ.)-এর প্লাবনের কয়েক প্রজন্ম পর দক্ষিণ আরবের ইয়েমেন ও ওমান মধ্যবর্তী 'আল-আহকাফ' বালুকাময় উপত্যকায় গড়ে ওঠে ইতিহাসের এক প্রবল পরাক্রমশালী জাতি—'আদ (সূরা আল-ফাজর ৮৯:৬-৮)! আল্লাহ তাদের বিশাল শারীরিক গড়ন, দীর্ঘায়ু, সবুজ বাগান, ঝরনা এবং পাথর কেটে সুউচ্চ স্তম্ভযুক্ত ('ইরাম যাতিল ইমাদ') রাজপ্রাসাদ বানানোর অসাধারণ দক্ষতা দিয়েছিলেন—যার সমতুল্য কোনো নগরী তখন পৃথিবীতে ছিল না!",
+          "contentEn": "Generations after the Flood, mighty 'Ad flourished across Al-Ahqaf between Yemen and Oman—endowed with giant stature, springs, orchards, and soaring pillared monuments of Iram unmatched anywhere on earth (Quran 89:6-8)."
+        },
+        {
+          "pageTitleBn": "২. নেয়ামতের অহংকার ও শিরকের প্রত্যাবর্তন",
+          "pageTitleEn": "2. Arrogance Replaces Gratitude & Idols Return",
+          "continuityBn": "পৃষ্ঠা ১-এর প্রাচুর্যের পর ক্ষমতার দম্ভ ও মূর্তিপূজা",
+          "continuityEn": "Continuing from Page 1: Forgetting the Giver behind the gifts",
+          "contentBn": "দুঃখজনকভাবে নূহ (আ.)-এর জাতির শিক্ষা ভুলে গিয়ে 'আদ জাতি নিজেদের ক্ষমতার মোহে অন্ধ হয়ে গেল! তারা আকাশচুম্বী প্রাসাদ ও দুর্গ নির্মাণ করত অহংকার দেখানোর জন্য ('তা‘বাছুন', সূরা আশ-শু‘আরা ২৬:১২৮-১২৯) এবং নির্যাতনের সময় পরাক্রমশালী জালিমের মতো আচরণ করত (২৬:১৩০)! সর্বোপরি তারা আবার পাথরের মূর্তিপূজা শুরু করে দিল।",
+          "contentEn": "Forgetting Nuh's deliverance, 'Ad grew drunk on luxury—building monuments out of sheer vanity (Quran 26:128-129), crushing the weak ruthlessly (26:130), and bowing once more before carved idols."
+        },
+        {
+          "pageTitleBn": "৩. ভাই হুদ (আ.)-এর আবির্ভাব ও তাওহীদের ডাক",
+          "pageTitleEn": "3. Sending Their Brother Hud (AS) With Clear Counsel",
+          "continuityBn": "পৃষ্ঠা ২-এর অন্ধকারে নিজ গোত্র থেকেই নবীর আগমন",
+          "continuityEn": "Continuing from Page 2: Truth spoken by a kinsman",
+          "contentBn": "এই অহংকারী জাতিকে সংশোধন করতে আল্লাহ তাঁদেরই সম্ভ্রান্ত বংশের সৎ সন্তান হযরত হুদ (আ.)-কে রাসূল হিসেবে প্রেরণ করলেন (সূরা আল-আ‘রাফ ৭:৬৫)। হুদ (আ.) মমতাভরে ডাক দিলেন: 'হে আমার জাতি! এক আল্লাহর ইবাদত করো—তিনি ব্যতীত তোমাদের কোনো ইলাহ নেই! তোমরা কি ভয় করবে না?' (৭:৬৫)। তিনি আরও শোনালেন—ইস্তিগফার ও তাওবা করলে আল্লাহ তাঁদের আকাশ থেকে অজস্র বৃষ্টি দিয়ে আরও শক্তিশালী করে দেবেন (১১:৫২)!",
+          "contentEn": "Allah sent their own noble kinsman Hud (AS) (Quran 7:65): 'Worship Allah; you have no deity other than Him! Seek forgiveness of your Lord and turn to Him—He will send abundant rain and add strength upon your strength!' (11:52)."
+        },
+        {
+          "pageTitleBn": "৪. 'তুমি নির্বোধ ও মিথ্যাবাদী!'—আদ জাতির বিদ্রূপ",
+          "pageTitleEn": "4. Mockery: 'You Are Foolish & Weak Before Our Gods!'",
+          "continuityBn": "পৃষ্ঠা ৩-এর দাওয়াতে গোত্রপ্রধানদের উপহাস ও অজুহাত",
+          "continuityEn": "Continuing from Page 3: Mocking a lone Messenger",
+          "contentBn": "উপদেশ শুনে ক্ষমতাদর্পী নেতারা অট্টহাসিতে ফেটে পড়ল: 'আমরা তো দেখছি তুমি চরম নির্বোধতা ও মূর্খতার মধ্যে আছো এবং আমরা তোমাকে মিথ্যাবাদী মনে করি!' (সূরা আল-আ‘রাফ ৭:৬৬)। এমনকি তারা ভয় দেখাল—আমাদের দেবতাদের সমালোচনা করায় বোধহয় ওদের অভিশাপে তোমার মাথা বিগড়ে গেছে (১১:৫৪)!",
+          "contentEn": "Proud elders laughed Hud off: 'Indeed, we see you in foolishness and think you among the liars!' (Quran 7:66)—even claiming their false gods had struck his mind with harm (11:54)!"
+        },
+        {
+          "pageTitleBn": "৫. 'সবাই মিলে ষড়যন্ত্র করো'—হুদ (আ.)-এর হিমালয়সম তাওয়াক্কুল",
+          "pageTitleEn": "5. Fearless Tawakkul: 'Plot Against Me Without Respite!'",
+          "continuityBn": "পৃষ্ঠা ৪-এর মূর্তির অভিশাপের হুমকির মুখে নির্ভীক চ্যালেঞ্জ",
+          "continuityEn": "Continuing from Page 4: Challenging idols and chiefs alike",
+          "contentBn": "কোনো ভীতি নয়—একা দাঁড়িয়ে হুদ (আ.) সমস্ত জাতিকে ও তাদের মূর্তিগুলোকে চ্যালেঞ্জ ছুড়ে দিয়ে বললেন: 'আমি আল্লাহকে সাক্ষী রাখছি এবং তোমরাও সাক্ষী থাকো—তোমরা আল্লাহর সাথে যাদের শরিক করছ আমি তাদের থেকে সম্পূর্ণ মুক্ত! অতএব তোমরা সবাই মিলে আমার বিরুদ্ধে ষড়যন্ত্র করো এবং আমাকে একটুও অবকাশ দিয়ো না! নিশ্চয়ই আমি আমার ও তোমাদের রব আল্লাহর ওপর ভরসা করেছি; এমন কোনো প্রাণী নেই যার ঝুঁটি তাঁর মুঠোয় নেই!' (সূরা হূদ ১১:৫৪-৫৬)।",
+          "contentEn": "Standing wholly alone before fierce warriors, Hud delivered one of scripture's boldest challenges: 'I call Allah to witness—and bear witness yourselves—that I am completely free from what you associate with Him! So plot against me all together and give me no respite! Indeed, I rely upon Allah, my Lord and your Lord—there is no creature except He holds its forelock!' (Quran 11:54-56)."
+        },
+        {
+          "pageTitleBn": "৬. 'আমাদের চেয়ে বেশি শক্তিশালী কে আছে?'—দম্ভের চূড়ান্ত রূপ",
+          "pageTitleEn": "6. Height of Hubris: 'Who Is Greater Than Us in Strength?'",
+          "continuityBn": "পৃষ্ঠা ৫-এর চ্যালেঞ্জের পর অবিশ্বাসীদের সীমালঙ্ঘন",
+          "continuityEn": "Continuing from Page 5: Rejecting divine power outright",
+          "contentBn": "দুর্বলদের ওপর নিপীড়ন চালাতে চালাতে আদ জাতি আত্মম্ভরিতায় ঘোষণা করে বসল: 'মান আশাদ্দু মিন্না কুওয়্যাতান—আমাদের চেয়ে বেশি শক্তিশালী এই পৃথিবীতে আর কে আছে?' (সূরা ফুসসিলাত ৪১:১৫)। আল্লাহ প্রশ্ন রেখেছেন—তারা কি ভেবে দেখেনি যে যিনি তাদের সৃষ্টি করেছেন সেই আল্লাহ তাদের চেয়েও বহুগুণ বেশি শক্তিশালী?! (৪১:১৫)!",
+          "contentEn": "Swollen with pride, they proclaimed: 'Who is greater than us in strength?!' (Quran 41:15)—forgetting that the Creator who shaped their muscles holds infinite power above all creation!"
+        },
+        {
+          "pageTitleBn": "৭. আকাশে খরা ও মেঘ দেখে আনন্দ: 'এ তো বৃষ্টির মেঘ!'",
+          "pageTitleEn": "7. Drought Followed by a Dark Cloud: Mistaken Relief",
+          "continuityBn": "পৃষ্ঠা ৬-এর চ্যালেঞ্জের পর আজাবের প্রথম আলামত দেখা দেওয়া",
+          "continuityEn": "Continuing from Page 6: Mistaking destruction for rain",
+          "contentBn": "সতর্কবাণীর পরপরই এলাকায় তিন বছর অনাবৃষ্টি ও ভয়াবহ খরা দেখা দিল (তাফসির ইবনে কাসির); তবুও তারা আজাব চাইল! অতঃপর একদিন দিগন্ত জুড়ে বিশাল এক ঘন কালো মেঘমালা তাদের উপত্যকার দিকে এগিয়ে আসতে দেখে আদ জাতি খুশিতে হাততালি দিয়ে নাচতে শুরু করল: 'হাযা আরিদুন মুমতিরুনা—ঐ যে আমাদের জন্য বৃষ্টি বর্ষণকারী মেঘ এসেছে!' (সূরা আল-আহকাফ ৪৬:২৪)।",
+          "contentEn": "After years of parched drought, seeing a massive dark cloud rolling toward their valleys made 'Ad rejoice aloud: 'This is a cloud bringing us rain!' (Quran 46:24)."
+        },
+        {
+          "pageTitleBn": "৮. হুদ (আ.)-এর সতর্কতা: 'না, এতে রয়েছে যন্ত্রণাদায়ক প্রলয়-বায়ু!'",
+          "pageTitleEn": "8. Hud's Warning: 'Rather, It Is a Painful Destructive Wind!'",
+          "continuityBn": "পৃষ্ঠা ৭-এ আনন্দিত জনতার উল্লাসের মাঝে নবীর গম্ভীর জবাব",
+          "continuityEn": "Continuing from Page 7: Unveiling the reality inside the cloud",
+          "contentBn": "উচ্ছ্বসিত জনতাকে থামিয়ে দিয়ে হুদ (আ.) মর্মাহত কণ্ঠে জানালেন: 'বাল হুওয়া মাস্তা‘জালতুম বিহি রিহুন ফিহা আযাবুন আলিম—না! বরং এ তো সেই বস্তু যা তোমরা তাড়াতাড়ি চাইছিলে—এক প্রচণ্ড ঝঞ্ঝাবায়ু, যার ভেতরে রয়েছে যন্ত্রণাদায়ক শাস্তি; যা তার রবের আদেশে সমস্ত কিছু ধ্বংস করে দেবে!' (সূরা আল-আহকাফ ৪৬:২৪-২৫)।",
+          "contentEn": "Soberly halting their celebration, Hud warned: 'Rather, it is that for which you were impatient: a wind within it is a painful punishment, destroying everything by command of its Lord!' (Quran 46:24-25)."
+        },
+        {
+          "pageTitleBn": "৯. ৭ রাত ও ৮ দিন: মহাশক্তিশালী জাতির চূড়ান্ত পতন",
+          "pageTitleEn": "9. Seven Nights & Eight Days of Relentless Hurricane",
+          "continuityBn": "পৃষ্ঠা ৮-এর সতর্কতার মুহূর্তেই ঝড় আছড়ে পড়া",
+          "continuityEn": "Continuing from Page 8: Swept away like hollow palm trunks",
+          "contentBn": "মেঘের ভেতর থেকে বেরিয়ে এলো প্রচণ্ড বরফ-শীতল, গর্জনকারী ধ্বংসাত্মক ঝঞ্ঝাবায়ু ('রিহিন সারসারিন আতিয়াহ', সূরা আল-হাক্কাহ ৬৯:৬)! আল্লাহ একাধারে সাত রাত ও আট দিন এই প্রলয়ংকরী ঘূর্ণিঝড় চাপিয়ে রাখলেন (৬৯:৭)!\n\nপাহাড়সম দেহের অহংকারী আদ পুরুষরা বাতাসের তীব্র বেগে শূন্যে উঠে মাথা নিচে পড়ে এমনভাবে ছড়িয়ে-ছিটিয়ে ধ্বংস হলো, যেন 'উৎপাটিত সারশূন্য খেজুর গাছের গুঁড়ি' (৬৯:৭, ৫৪:২০)! আর হুদ (আ.) ও তাঁর সঙ্গী মুমিনরা নিরাপদে আলাদা স্থানে সুরক্ষিত থাকলেন (৭:৭২, ১১:৫৮)!",
+          "contentEn": "From the clouds unleashed a roaring, freezing hurricane ('rih sarsar atiyah', Quran 69:6) that raged unceasingly for seven nights and eight days (69:7)! Mighty 'Ad warriors were lifted bodily and dashed down like uprooted hollow palm trunks (69:7, 54:20)—while Hud (AS) and all believers stood untouched under Allah's protection (7:72, 11:58)."
+        },
+        {
+          "pageTitleBn": "১০-১৬. সাতটি শিক্ষণীয় অধ্যায়: ক্ষমতার দম্ভ ও প্রাকৃতিক শক্তির মালিক",
+          "pageTitleEn": "10-16. Seven Connected Lessons From the Ruins of 'Ad",
+          "continuityBn": "পৃষ্ঠা ৯-এর ধ্বংসের পর 'বাসস্থান ছাড়া কিছুই রইল না' দৃশ্যের শিক্ষা",
+          "continuityEn": "Continuing from Page 9: Reflections from Quran 46:25",
+          "contentBn": "সকাল হতেই দেখা গেল—তাঁদের বিশাল প্রাসাদ আর শূন্য বাড়িঘর ছাড়া একজন মানুষও অবশিষ্ট নেই (৪৬:২৫)! আজও 'আহকাফ' প্রান্তর মানবজাতিকে স্মরণ করিয়ে দেয়: আল্লাহর অবাধ্য হয়ে গড়া সাম্রাজ্য বাতাসের একটি ঝাপটার সামনেও অসহায়!",
+          "contentEn": "By morning nothing remained visible of mighty 'Ad except empty dwellings (Quran 46:25)—proving empires defying their Creator crumble before ordinary air."
+        },
+        {
+          "pageTitleBn": "১১. অপ্রতিরোধ্য আল্লাহভীতি ও 'ফাইন্নাকা লা তাদুররুনী' মনোবল",
+          "pageTitleEn": "11. Courage Against Majorities Through 'Tawakkul'",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর হুদ (আ.)-এর একাকী সাহসের প্রেরণা",
+          "continuityEn": "Continuing from Page 10: Standing up for right when outnumbered",
+          "contentBn": "হুদ (আ.) যেমন বলেছিলেন—'সকলের ঝুঁটি আমার রবের হাতে' (১১:৫৬), মুমিন যদি বুঝতে পারে যে আল্লাহর অনুমতি ছাড়া পৃথিবীর কোনো শক্তি তার একটি চুলও বাঁকা করতে পারবে না, তবে দুনিয়ার কোনো ভয় তাকে সত্য থেকে টলাতে পারবে না।",
+          "contentEn": "Knowing every tyrant's forelock rests inside Allah's grasp (11:56) frees believers from fear when standing alone for truth."
+        },
+        {
+          "pageTitleBn": "১২. জালিম ও ক্ষমতাবানদের প্রতি সতর্কতা: দুর্বলের ওপর অত্যাচার নয়",
+          "pageTitleEn": "12. Never Oppress the Weak When Blessed With Power",
+          "continuityBn": "পৃষ্ঠা ১১-এর পর সূরা শু‘আরার ২৬:১৩০ শিক্ষা",
+          "continuityEn": "Continuing from Page 11: Leadership means mercy, not tyranny",
+          "contentBn": "আদ জাতির পতনের অন্যতম অপরাধ ছিল—'তোমরা যখন ধরো তখন জালিমের মতো নির্দয়ভাবে আঘাত করো!' (২৬:১৩০)। শক্তি, অর্থ বা পদবি পেলে তা দুর্বলের সেবায় ব্যবহার করাই ইসলামের নীতি।",
+          "contentEn": "One fatal sin of 'Ad was ruling cruelly when holding authority (26:130)—reminding every leader that strength exists to protect, not crush."
+        },
+        {
+          "pageTitleBn": "১৩. প্রিয় নবী ﷺ-এর কালো মেঘ দেখে দোয়া (সহিহ বুখারি)",
+          "pageTitleEn": "13. Prophet Muhammad's Anxiety Whenever Dark Clouds Gathered",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর আয়েশা (রা.)-এর বর্ণিত সহিহ বুখারির হাদিস",
+          "continuityEn": "Continuing from Page 12: Remember Bukhari 4829 & Muslim 899",
+          "contentBn": "আদ জাতির মেঘের এই ঘটনা মনে করেই আমাদের প্রিয় নবী ﷺ যখন আকাশে কালো মেঘ বা ঝড়ো বাতাস দেখতেন, তখন তাঁর চেহারা বিবর্ণ হয়ে যেত ও অস্থিরভাবে পায়চারি করে দোয়া করতেন! আয়েশা (রা.) জিজ্ঞেস করলে নবীজি ﷺ বলেছিলেন: 'হে আয়েশা! আমি কীভাবে নিশ্চিন্ত থাকব—আদ জাতিও তো মেঘ দেখে বলেছিল এ আমাদের বৃষ্টির মেঘ, অথচ তার ভেতরই ছিল শাস্তি!' (সহিহ বুখারি ৪৮২৯, মুসলিম ৮৯৯)! এজন্য ঝড়ো হাওয়া বইলে নবীজি ﷺ-এর দোয়া পড়া সুন্নাত।",
+          "contentEn": "Remembering 'Ad's fatal mistake, whenever dark storm clouds gathered, Prophet Muhammad ﷺ paced anxiously praying until rain fell peacefully! Asked why by Aisha (RA), he explained (Bukhari 4829, Muslim 899): 'How can I feel safe when 'Ad looked at clouds saying Here comes our rain, only to find punishment inside!'"
+        },
+        {
+          "pageTitleBn": "১৪. ইস্তিগফার: খরা ও দুর্বলতা দূর করার চাবিকাঠি",
+          "pageTitleEn": "14. Istighfar Brings Rain, Strength & Social Blessing",
+          "continuityBn": "পৃষ্ঠা ১৩-এর পর সূরা হূদের ৫২ আয়াতের বাস্তব উপায়",
+          "continuityEn": "Continuing from Page 13: Quran 11:52 — Repentance unlocks provision",
+          "contentBn": "হুদ (আ.) জাতিকে জানিয়ে দিয়েছিলেন—কেবল প্রযুক্তি নয়, আল্লাহর কাছে ক্ষমা চাইলে ('ইস্তাগফিরু রাব্বাকুম') তিনি পরিমিত বৃষ্টি দেন এবং শক্তি বাড়িয়ে দেন (১১:৫২)।",
+          "contentEn": "Hud taught that seeking Allah's forgiveness unlocks sustainable rain, vitality, and resilience (Quran 11:52)."
+        },
+        {
+          "pageTitleBn": "১৫. বিদায় ও মুমিনদের মুক্তি ('ওয়া নাজ্জাইনা হুদাম')",
+          "pageTitleEn": "15. Allah Rescues the Faithful Every Single Time",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর সূরা হূদ (১১:৫৮)-এর অঙ্গীকার",
+          "continuityEn": "Continuing from Page 14: Mercy shields believers amidst judgment",
+          "contentBn": "ঝড়ের তাণ্ডবে প্রাসাদ উড়ে গেলেও একটি প্রজন্মও হারিয়ে যায়নি যাদের হৃদয়ে ঈমান ছিল; হুদ (আ.) এবং তাঁর সঙ্গীদের আল্লাহ নিরাপদে মক্কা/হাদরামাউত অঞ্চলে পৌঁছে দেন।",
+          "contentEn": "Though monuments collapsed, not one believer suffered harm—Allah delivered Hud (AS) and all faithful followers safely (Quran 11:58)."
+        },
+        {
+          "pageTitleBn": "১৬. সমাপনী শিক্ষা: বিনয়ই চিরস্থায়ী গৌরব",
+          "pageTitleEn": "16. Closing Reflection: Humility Outlives Monuments",
+          "continuityBn": "পৃষ্ঠা ১ থেকে ১৫ পর্যন্ত হুদ (আ.)-এর পূর্ণ কাহিনীর নির্যাস",
+          "continuityEn": "Final reflection uniting Pages 1 through 15",
+          "contentBn": "আহকাফের সুউচ্চ স্তম্ভ থেকে তাওহীদের নির্ভীক চ্যালেঞ্জ, বৃষ্টির মেঘ ভেবে ভুল আনন্দ, ৭ রাত ৮ দিনের ঝড় এবং নবীজি ﷺ-এর কালো মেঘের সুন্নাত দোয়া—সবগুলো পাতা মিলিয়ে হুদ (আ.)-এর জীবন আমাদের বলে: 'মান আশাদ্দু মিন্না কুওয়্যাহ' নয়, বরং 'ইন্নি তাওয়াক্কালতু আলাল্লাহ'-ই মুমিনের প্রকৃত শক্তি!",
+          "contentEn": "From Iram's proud towers to Hud's fearless stand, the deceptive dark cloud, seven nights of wind, and our Prophet's own cloud-dua—all 16 chapters proclaim: true strength belongs never to pride, but to humble reliance upon Allah."
+        }
+      ]
+    },
+    {
+      "storyId": "prophet_salih",
+      "categoryCode": "prophets",
+      "storyNumber": 15,
+      "titleBn": "হযরত সালিহ (আ.), আল্লাহর উষ্ট্রী ও সামূদ জাতি",
+      "titleEn": "Prophet Salih (AS), The Miracle Camel & Thamud",
+      "descriptionBn": "হিজর উপত্যকার পাহাড়-কাটা প্রাসাদ, পাথর থেকে অলৌকিক উষ্ট্রী ও তিন দিনের সতর্কবার্তার কুরআনিক ঘটনা।",
+      "descriptionEn": "Carved rock-palaces of Al-Hijr, the miraculous she-camel, and Thamud's fatal rebellion.",
+      "introBn": "আদ জাতির পতনের পর তাদেরই উত্তরসূরি 'সামূদ' জাতি পাহাড় খোদাই করে নিরাপদ প্রাসাদ বানিয়েছিল। তাদের হেদায়েতে আসেন নবী সালিহ (আ.)।",
+      "introEn": "Succeeding 'Ad, Thamud carved majestic fortresses inside mountains yet rejected Prophet Salih (AS) and slaughtered Allah's miracle camel.",
+      "fullStoryBn": "পাহাড় খোদাইকারী সামূদ জাতির দাবিতে পাথরের ভেতর থেকে এক গর্ভবতী অলৌকিক উষ্ট্রী বেরিয়ে এলেও অহংকারীরা তাকে হত্যা করে এবং তিন দিনের মাথায় এক বিকট বজ্রনাদে ধ্বংস হয়ে যায়।",
+      "fullStoryEn": "Despite witnessing a she-camel emerge miraculously from solid rock, Thamud's leaders hamstrung her—perishing three days later in a shattering blast.",
+      "lengthType": "medium",
+      "arabicOriginalText": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ",
+      "translationBn": "এই হলো তোমাদের জন্য আল্লাহর উষ্ট্রী—একটি নিদর্শন! অতএব একে আল্লাহর জমিনে চরে খেতে দাও।",
+      "translationEn": "This is the she-camel of Allah—a sign for you! So leave her to graze upon Allah's earth.",
+      "referenceBook": "আল-কুরআন (সূরা আল-আ‘রাফ, হূদ, আল-হিজর, আশ-শু‘আরা, আশ-শামস)",
+      "hadithAuthenticity": "আল-কুরআন ও সহিহ আল-বুখারি (৩৩৭৮-৩৩৮১)",
+      "quranSurah": "সূরা আল-আ‘রাফ (৭:৭৩-৭৯), হূদ (১১:৬১-৬৮), আশ-শামস (৯১:১১-১৫)",
+      "quranAyahReference": "৭:৭৩",
+      "lessonsBn": [
+        "পাহাড়-কাটা দুর্গ বা নিরাপদ আশ্রয়ও আল্লাহর শাস্তি ঠেকাতে পারে না।",
+        "সতর্কবাণী ও স্পষ্ট মুজিযা দেখেও কুফরিতে অটল থাকলে বিপদ অনিবার্য।",
+        "পাপাচারী অল্প কয়েকজনের অপরাধের সমর্থন করলে গোটা জাতি ক্ষতিগ্রস্ত হয়।"
+      ],
+      "lessonsEn": [
+        "No mountain fortress can shield against Allah's justice.",
+        "Rejecting manifest miracles seals spiritual ruin.",
+        "A whole community suffers when it shields violent wrongdoers."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 7:73-79, 11:61-68, 26:141-159, 91:11-15; Bukhari 3378-3381",
+      "pages": [
+        {
+          "pageTitleBn": "১. আদ জাতির পর সামূদ জাতির উত্থান ও আল-হিজর নগরী",
+          "pageTitleEn": "1. Rise of Thamud in the Rock-Carved Valley of Al-Hijr",
+          "continuityBn": "সূচনা: আদ জাতির ধ্বংসের পর উত্তর আরবে সামূদ জাতির বসতি",
+          "continuityEn": "Opening: Thamud succeeds 'Ad in northern Arabia",
+          "contentBn": "হুদ (আ.)-এর যুগে আদ জাতির ধ্বংসের পর আল্লাহ তাঁদের স্থলাভিষিক্ত করেন সামূদ জাতিকে (সূরা আল-আ‘রাফ ৭:৭৪)—যাদের বাসস্থান ছিল মদিনা ও তাবুকের মধ্যবর্তী 'আল-হিজর' (বর্তমান মাদাইনে সালিহ) উপত্যকায়! পূর্ববর্তী জাতির মতো ঝড়ে যেন উড়ে না যায়, সেজন্য সামূদ জাতি অত্যন্ত দক্ষতার সাথে সমতল প্রান্তরে বিশাল প্রাসাদ গড়ত আর শীতের নিরাপত্তা ও অহংকারের জন্য বিশাল পাথরের পাহাড় খোদাই করে তার ভেতরে ঘরবাড়ি বানাত ('তানহিতুনাল জিবালা বুয়ুতান', ৭:৭৪, ২৬:১৪৯)!",
+          "contentEn": "After 'Ad's ruin, Allah granted succession to Thamud in the valley of Al-Hijr between Madinah and Tabuk (Quran 7:74). Determined never to fall like 'Ad, Thamud raised grand palaces on the plains and carved fortified homes straight out of solid mountain cliffs (26:149)!"
+        },
+        {
+          "pageTitleBn": "২. সৎ ও প্রিয় যুবক সালিহ (আ.)-এর নবুয়ত লাভ",
+          "pageTitleEn": "2. 'Before This, You Were Among Us a Man of Hope!'",
+          "continuityBn": "পৃষ্ঠা ১-এর নগরীতে সবার প্রিয় ব্যক্তিত্বকে নবুয়তের দায়িত্ব দান",
+          "continuityEn": "Continuing from Page 1: Respected until he challenged their idols",
+          "contentBn": "নবুয়তের আগে সালিহ (আ.) ছিলেন গোটা সামূদ জাতির সবচেয়ে প্রজ্ঞাবান, বিশ্বস্ত ও সম্মানিত মানুষ—সবাই তাঁর মাঝে নিজেদের ভবিষ্যৎ নেতা দেখত! কিন্তু যখনই তিনি তাওহীদের ডাক দিলেন: 'হে আমার জাতি! এক আল্লাহর ইবাদত করো; তিনিই তোমাদের মাটি থেকে সৃষ্টি করেছেন এবং এতে বসবাসের দায়িত্ব দিয়েছেন—তাঁর কাছে ক্ষমা চাও!' (সূরা হূদ ১১:৬১), অমনি নেতারা হতাশ সুরে বলে উঠল: 'হে সালিহ! এর আগে তো তুমি আমাদের মাঝে পরম আশার পাত্র ছিলে—এখন কি বাপ-দাদাদের উপাস্য ছাড়তে বলছ?!' (১১:৬২)!",
+          "contentEn": "Before prophethood, Salih (AS) was Thamud's most admired young counselor. Yet the instant he proclaimed: 'Worship Allah alone; seek His forgiveness!' (Quran 11:61), stunned elites snapped: 'O Salih, you were among us a figure of great hope before this—do you now forbid us to worship what our fathers worshipped?!' (11:62)."
+        },
+        {
+          "pageTitleBn": "৩. ফাসাদকারীদের আধিপত্য ও মুজিযার দাবি",
+          "pageTitleEn": "3. Nine Corrupt Plotters & Demanding a Rock-Born Miracle",
+          "continuityBn": "পৃষ্ঠা ২-এ দাওয়াতের বিরোধিতা ও অসম্ভব শর্ত ছুড়ে দেওয়া",
+          "continuityEn": "Continuing from Page 2: Challenging Salih to prove prophethood",
+          "contentBn": "সমাজের অহংকারী নেতারা দুর্বল ঈমানদারদের টিটকারি মেরে বলত, আর শহরে 'নয়জন চরম ফাসাদ সৃষ্টিকারী সন্ত্রাসী গোষ্ঠী' ছিল যারা কোনো সংশোধন হতে দিত না (সূরা আন-নামল ২৭:৪৮)! সালিহ (আ.)-কে ব্যর্থ প্রমাণ করতে তারা অসম্ভব এক শর্ত দিল: 'তুমি সত্যিই রাসূল হলে আমাদের চোখের সামনে ওই পাহাড়ের শক্ত পাথর ফেটে একটি বিশাল গর্ভবতী লাল উষ্ট্রী বের করে দেখাও!' (তাফসির ইবনে কাসির ও সূরা আ‘রাফ ৭:৭৩-এর প্রেক্ষাপট)।\n\nসালিহ (আ.) প্রতিশ্রুতি নিলেন—আল্লাহ এ দাবি পূরণ করলে তাঁরা ঈমান আনবেন তো?",
+          "contentEn": "A cabal of nine ruthless corrupt men terrorized reform (Quran 27:48), while leaders scoffed and set an impossible test: if Salih was truly a Prophet, let a pregnant she-camel emerge live right from a designated solid mountain boulder! Seeking first their solemn pledge to believe upon seeing it, Salih turned in prayer to Allah."
+        },
+        {
+          "pageTitleBn": "৪. পাথর ভেদ করে বেরিয়ে এলো আল্লাহর উষ্ট্রী ('নাকাতুল্লাহ')!",
+          "pageTitleEn": "4. Out of Solid Rock Steps Allah's She-Camel!",
+          "continuityBn": "পৃষ্ঠা ৩-এর শর্ত অনুযায়ী সালিহ (আ.)-এর দোয়া কবুল হওয়া",
+          "continuityEn": "Continuing from Page 3: Unmistakable miracle before stunned crowds",
+          "contentBn": "হাজারো মানুষের চোখের সামনে শক্ত নিরেট পাহাড়ের পাথর কাঁপতে কাঁপতে দুভাগ হয়ে গেল—এবং সেখান থেকে জীবন্ত হেঁটে বেরিয়ে এলো এক বিশাল সুস্থ ও সুন্দর 'আল্লাহর উষ্ট্রী' ('নাকাতুল্লাহ', সূরা আল-আ‘রাফ ৭:৭৩, হূদ ১১:৬৪)! দৃশ্য দেখে অনেকেই হতবাক হয়ে তাৎক্ষণিক ঈমান আনল, কিন্তু বড় নেতাদের পাষাণ হৃদয় গলল না!\n\nসালিহ (আ.) কঠোর শর্ত ও নিয়ম ঘোষণা করলেন: 'এই উষ্ট্রী তোমাদের জন্য এক স্পষ্ট নিদর্শন! এ স্বাধীনভাবে জমিনে চরে খাবে—এর কোনো ক্ষতি কোরো না, অন্যথায় ভয়াবহ আজাব পাকড়াও করবে! আর শহরের কূপের পানি একদিন এই উষ্ট্রী পান করবে এবং অপর দিন তোমরা পান করবে!' (সূরা আশ-শু‘আরা ২৬:১৫৫-১৫৬, আল-কামার ৫৪:২৮)!",
+          "contentEn": "Before wide-eyed crowds, solid rock trembled, split clean open, and out stepped a living, majestic she-camel—'Naqatullah' (Quran 7:73, 11:64)! Stunned onlookers embraced faith immediately, while arrogant elites stayed hard-hearted. Salih laid down strict terms: 'Leave her free to graze in Allah's earth and do her no harm! She has a day to drink from the well, and you have a known day to drink!' (26:155-156, 54:28)."
+        },
+        {
+          "pageTitleBn": "৫. বরকতের দিন ও দুষ্ট কুদার ইবনে সালিফের ষড়যন্ত্র",
+          "pageTitleEn": "5. Conspiracy Led by the Most Wretched Rebel",
+          "continuityBn": "পৃষ্ঠা ৪-এর পানি-বণ্টনের শর্তের পর দুষ্টদের অস্থিরতা",
+          "continuityEn": "Continuing from Page 4: Turning greed and resentment into violence",
+          "contentBn": "উষ্ট্রী যেদিন পানি পান করত সেদিন সামূদের অন্য পশুরা কাছে ভিড়ত না; কিন্তু বিনিময়ে আল্লাহর বরকতে সেই উষ্ট্রী এমন বিপুল দুধ দিত যে গোটা শহরের মানুষের পাত্র ভরে যেত! তবু অবাধ্যদের চোখে এই জীবন্ত মুজিযাটি কাঁটার মতো বিঁধছিল।\n\nসূরা আশ-শামস (৯১:১২) অনুযায়ী জাতির মধ্যে 'সর্বাপেক্ষা হতভাগা ও দুষ্ট ব্যক্তি' (তাফসিরে কুদার ইবনে সালিফ এবং সহিহ বুখারি ৪৯৪২-এ নবীজি ﷺ বলেছেন সে ছিল শক্তিশালী দুর্ধর্ষ এক নেতা!) বেরিয়ে এলো এবং সবার সম্মতিতে উষ্ট্রীটিকে হত্যার চক্রান্ত করল!",
+          "contentEn": "Though the miracle camel yielded abundant milk for the whole valley on her drinking days, her living presence exposed stubborn idols! Soon 'the most wretched of them rushed forward' (Quran 91:12)—described by Prophet Muhammad ﷺ in Sahih al-Bukhari (4942) as a powerful, ruthless ringleader backed by his people—plotting to slay her."
+        },
+        {
+          "pageTitleBn": "৬. উষ্ট্রীর পায়ের রগ কাটা ও নবীকে হত্যা করার চক্রান্ত",
+          "pageTitleEn": "6. Hamstringing the Camel & Plotting Against Salih by Night",
+          "continuityBn": "পৃষ্ঠা ৫-এর চক্রান্ত বাস্তবায়নে উষ্ট্রী হত্যা ও পরবর্তী দুঃসাহস",
+          "continuityEn": "Continuing from Page 5: Crossing the line of no return",
+          "contentBn": "দুষ্ট গোষ্ঠী নির্মমভাবে সেই নিরীহ অলৌকিক উষ্ট্রীটির পায়ের রগ কেটে ('আকারুহা') হত্যা করে ফেলল এবং সগর্বে সালিহ (আ.)-কে গিয়ে চ্যালেঞ্জ ছুড়ল: 'হে সালিহ! তুমি যদি সত্যিই রাসূল হও তবে যে আজাবের ভয় দেখাচ্ছিলে তা নিয়ে এসো!' (সূরা আল-আ‘রাফ ৭:৭৭)!\n\nপাপ এখানেই থামল না—সেই ৯ জন সন্ত্রাসী (২৭:৪৮-৪৯) আল্লাহর নামে শপথ করে গোপন ষড়যন্ত্র করল: আজ রাতেই আমরা সালিহ ও তাঁর পরিবারকে অতর্কিতে হত্যা করব, আর তারপর গোত্রের কাছে শপথ করে বলব আমরা হত্যার সময় ছিলামই না!",
+          "contentEn": "Hamstringing and slaughtering the innocent sign of Allah (Quran 7:77, 91:14), the rebels taunted Salih brazenly: 'Bring us what you promised if you are of the Messengers!' Worse still, the nine conspirators swore at night to assassinate Salih and his family secretly and feign total innocence afterward (27:48-49)!"
+        },
+        {
+          "pageTitleBn": "৭. 'নিজেদের ঘরে তিন দিন উপভোগ করে নাও'—চূড়ান্ত সময়সীমা",
+          "pageTitleEn": "7. 'Enjoy Yourselves in Your Homes for Three Days!'",
+          "continuityBn": "পৃষ্ঠা ৬-এ উষ্ট্রী হত্যার সাথে সাথেই তিন দিনের আল্টিমেটাম",
+          "continuityEn": "Continuing from Page 6: Three warning days before judgment",
+          "contentBn": "অবিশ্বাসীরা রাতের ষড়যন্ত্র সফল করার আগেই আল্লাহ পাথর বর্ষণ করে সেই ৯ খুনি সন্ত্রাসীকে খতম করে দিলেন! আর বাকি জাতির জন্য সালিহ (আ.) চূড়ান্ত সতর্কবার্তা শুনিয়ে দিলেন: 'তামাত্তা‘উ ফী দারিকুম ছালাছাতা আইয়াম—তোমাদের বাড়িঘরে আর মাত্র তিনটি দিন উপভোগ করে নাও; এ এমন এক প্রতিশ্রুতি যা কখনো মিথ্যা হবে না!' (সূরা হূদ ১১:৬৫)!\n\nতাফসিরে এসেছে—একসময়ের সতর্কতা অনুযায়ী প্রথম দিন তাদের মুখ হলুদ, দ্বিতীয় দিন লাল এবং তৃতীয় দিন কালো হয়ে গেল; অথচ তাওবা করার বদলে তারা হাসি-তামাশায় সময় কাটাল!",
+          "contentEn": "Before nightfall struck, Allah crushed the nine assassins with falling boulders, while Salih issued the unmistakable deadline to Thamud: 'Enjoy yourselves in your homes for three days! That is a promise not to be belied!' (Quran 11:65). Across those three final days, arrogance blinded them right up to the final morning."
+        },
+        {
+          "pageTitleBn": "৮. চতুর্থ ভোরে প্রলয়ংকরী বজ্রনাদ ও পাহাড়-কাটা প্রাসাদে নিশ্চিহ্ন",
+          "pageTitleEn": "8. Dawn of the Shattering Blast ('As-Sayhah')",
+          "continuityBn": "পৃষ্ঠা ৭-এর তিন দিন পেরিয়ে চতুর্থ ভোরের নির্ধারিত ক্ষণ",
+          "continuityEn": "Continuing from Page 7: Judgment strikes cleanly at sunrise",
+          "contentBn": "সালিহ (আ.) ও তাঁর মুমিন সঙ্গীদের আল্লাহ তাআলা রাতেই নিরাপদে অন্যত্র সরিয়ে নিলেন (১১:৬৬)। এরপর ঠিক চতুর্থ দিন ভোরবেলা জালিম সামূদ জাতিকে গ্রাস করল আকাশবিদারী ভয়াবহ এক প্রলয়-নিনাদ ('আস-সাইহাহ', ১১:৬৭) এবং জমিনের প্রচণ্ড ভূকম্পন ('আর-রাজফাহ', ৭:৭৮)!\n\nএকটি মাত্র গর্জনে তাদের হৃৎপিণ্ড ফেটে গেল এবং পাথর কেটে বানানো সুরক্ষিত অট্টালিকার ভেতরেই তারা উপুড় হয়ে চিরতরে নিথর হয়ে পড়ে রইল ('ফী দারহিম জাসিমিন', ৭:৭৮)—যেন তারা কোনোদিন এখানে বসবাসই করেনি!",
+          "contentEn": "After delivering Salih and the believers safely by night (Quran 11:66), the fourth dawn broke with an earth-shattering heavenly blast (11:67) paired with a violent earthquake (7:78). Inside the very rock fortresses they boasted would keep them safe forever, Thamud collapsed lifeless upon their faces—as though they had never prospered there!"
+        },
+        {
+          "pageTitleBn": "৯-১৬. প্রিয় নবী ﷺ-এর তাবুক সফর ও ৮টি শিক্ষণীয় অধ্যায়",
+          "pageTitleEn": "9-16. Prophet Muhammad ﷺ Passing Al-Hijr & Eight Timeless Lessons",
+          "continuityBn": "পৃষ্ঠা ৮-এর ধ্বংসাবশেষের সামনে শতাব্দী পর আমাদের প্রিয় নবী ﷺ",
+          "continuityEn": "Continuing from Page 8: Historic Sahih Bukhari episode at Al-Hijr",
+          "contentBn": "শতাব্দী পর ৯ম হিজরিতে তাবুক অভিযানের পথে আমাদের প্রিয় নবী মুহাম্মাদ ﷺ সাহাবীদের নিয়ে সামূদ জাতির সেই পাহাড়-কাটা ধ্বংসাবশেষ ('আল-হিজর') দিয়ে যাচ্ছিলেন (সহিহ বুখারি ৩৩৭৮-৩৩৮১, ৪৪১৯; মুসলিম ২৯৮০)! নবীজি ﷺ দ্রুত চাদর দিয়ে মাথা ঢেকে উট দ্রুত চালিয়ে সাহাবীদের নির্দেশ দিলেন: 'তোমরা এই শাস্তিপ্রাপ্ত জালিমদের জনপদে কাঁদতে কাঁদতে (আল্লাহর ভয়ে) ছাড়া প্রবেশ কোরো না—পাছে তাদের ওপর যা আপতিত হয়েছিল তা তোমাদেরও স্পর্শ না করে!' এমনকি এখানকার কূপের পানি বা আটা পর্যন্ত তিনি ব্যবহার না করে দূরে ফেলে দিয়ে উটের পানির কূপ থেকে নিতে বললেন (তবে উষ্ট্রীর কূপ বাদে)!",
+          "contentEn": "Centuries later during the Tabuk march, Prophet Muhammad ﷺ led the Companions past Al-Hijr's carved ruins (Bukhari 3378-3381; Muslim 2980). Covering his head and urging his mount swiftly past, he instructed the Companions earnestly: 'Do not enter the dwellings of those who wronged themselves except weeping in awe, lest what befell them befall you!'—even forbidding drinking from their wells except the well of the she-camel."
+        },
+        {
+          "pageTitleBn": "১০. সমষ্টির পাপ ও নীরব সমর্থনের ভয়াবহ দায়",
+          "pageTitleEn": "10. Collective Guilt When Society Cheers Wrongdoing",
+          "continuityBn": "পৃষ্ঠা ৯-এর পর সূরা শামস (৯১:১৪)-এর গভীর শিক্ষা",
+          "continuityEn": "Continuing from Page 9: Why an entire people perished for one leader's sword",
+          "contentBn": "উষ্ট্রীটি হত্যা করেছিল মূলত একজন কুদার ইবনে সালিফ—কিন্তু কুরআন বলে 'তাদের সকলের পাপের কারণে' (ফাদামদামা আলাইহিম, ৯১:১৪)! কারণ পুরো সমাজ অন্যায়টিকে সমর্থন ও আনন্দ করেছিল! সহিহ বুখারির হাদিসেও তা স্পষ্ট: অন্যায়ের প্রতিবাদের বদলে হাততালি দিলে শাস্তি সবার ঘাড়ে আসে।",
+          "contentEn": "Though one ringleader hamstrung the camel, Quran 91:14 condemns the whole society—because silent applause for evil implicates everyone."
+        },
+        {
+          "pageTitleBn": "১১. নিরেট পাথরে মুজিযা, তবু ঈমানহীন অন্তরে আলোর প্রবেশ নেই",
+          "pageTitleEn": "11. Miracles Alone Never Guide Hardened Pride",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর চোখে দেখার পরও অবিশ্বাসের কারণ",
+          "continuityEn": "Continuing from Page 10: Heart readiness matters more than spectacle",
+          "contentBn": "চোখের সামনে পাথর ফেটে জীবন্ত উট বের হওয়া দেখেও যাদের অন্তরে অহংকার ছিল, তারা ঈমান আনেনি; তাই হেদায়েত আসে বিনয়ী অন্তর থেকে, কেবল চমক দেখে নয়।",
+          "contentEn": "Seeing a camel walk out of solid rock still failed to humble proud hearts—proving guidance needs sincerity, not spectacle."
+        },
+        {
+          "pageTitleBn": "১২. সম্পদের সুষম বণ্টন ও প্রাকৃতিক সম্পদে সবার অধিকার",
+          "pageTitleEn": "12. Fair Sharing of Water & Shared Community Resources",
+          "continuityBn": "পৃষ্ঠা ১১-এর পর কূপের পানি বণ্টনের নীতি",
+          "continuityEn": "Continuing from Page 11: Ethics of shared public wealth",
+          "contentBn": "আল্লাহর উষ্ট্রী একদিন ও মানুষ একদিন পানি পান করবে—এই শর্ত আমাদের শেখায় প্রাকৃতিক সম্পদ (পানি, জমি, প্রকৃতি) কেবল প্রভাবশালীদের দখলের জিনিস নয়, বরং দুর্বল ও প্রাণিকুলেরও অংশ রয়েছে।",
+          "contentEn": "Strict alternating turns at the community well teach fairness in managing water, commons, and animal rights."
+        },
+        {
+          "pageTitleBn": "১৩. ধ্বংসপ্রাপ্ত জাতির সাথে আচরণ: ভ্রমণ নয়, ইবরত (শিক্ষা)",
+          "pageTitleEn": "13. Sunnah Etiquette Around Historic Sites of Wrath",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর আল-হিজর সফরের বাস্তব নিয়ম",
+          "continuityEn": "Continuing from Page 12: Reflections on tourism vs. humility",
+          "contentBn": "যেখানে আল্লাহর আজাব নেমেছিল সেখানে হাসি-তামাশা বা সেলফি-পিকনিক করার বদলে নবীজি ﷺ-এর মতো ভয়ে ও বিনয়ে আল্লাহর আশ্রয় চাওয়া সুন্নাত।",
+          "contentEn": "Rather than lighthearted sightseeing amidst ruins of judgment, the Sunnah teaches quiet awe and humble reflection."
+        },
+        {
+          "pageTitleBn": "১৪. 'তুমি তো পূর্বে আশার পাত্র ছিলে'—সত্য বলার মূল্য",
+          "pageTitleEn": "14. Paying the Price of Popularity When Speaking Truth",
+          "continuityBn": "পৃষ্ঠা ১৩-এর পর সালিহ (আ.)-এর ত্যাগ",
+          "continuityEn": "Continuing from Page 13: Standing firm even after losing praise",
+          "contentBn": "সত্য না বলা পর্যন্ত সমাজ সবাইকে ভালোবাসে; কিন্তু শিরক বা দুর্নীতির বিরুদ্ধে দাঁড়ালেই মানুষ শত্রু হয়ে যায়। সালিহ (আ.) জনপ্রিয়তা হারিয়েও আল্লাহর বাণী বদলাননি।",
+          "contentEn": "Like Salih (AS), standing firmly for truth may cost worldly applause—yet wins Allah's eternal pleasure."
+        },
+        {
+          "pageTitleBn": "১৫. 'লা তামাসসুহা বিসু'—নিরীহ প্রাণীর প্রতি দয়া",
+          "pageTitleEn": "15. Mercy Toward Animals as a Sign of Faith",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর উষ্ট্রীকে কষ্ট না দেওয়ার নির্দেশ",
+          "continuityEn": "Continuing from Page 14: Protecting creatures Allah honored",
+          "contentBn": "অবলা উষ্ট্রীর ওপর জুলুমই ছিল সামূদের চূড়ান্ত ধ্বংসের সূচনা; প্রতিটি জীবের প্রতি মমতাই ঈমানদারের চরিত্র।",
+          "contentEn": "Cruelty toward a defenseless animal triggered Thamud's downfall—highlighting Islam's deep regard for gentle treatment of creatures."
+        },
+        {
+          "pageTitleBn": "১৬. সমাপনী সারমর্ম: 'তাদের পরে আর কোনো সামূদ নেই'",
+          "pageTitleEn": "16. Closing Summary Across All 16 Connected Pages",
+          "continuityBn": "পৃষ্ঠা ১ থেকে ১৫ পর্যন্ত হিজরের ঘটনার পূর্ণ নির্যাস",
+          "continuityEn": "Final reflection uniting Pages 1 through 15",
+          "contentBn": "পাহাড়-খোদাই আল-হিজর থেকে পাথর ভেদ করে উষ্ট্রীর আগমন, পালাক্রমে পানি, কুদারের নিষ্ঠুরতা, তিন দিনের চূড়ান্ত সময়, চতুর্থ ভোরের বজ্রনাদ ও মদিনা-তাবুক পথে নবীজি ﷺ-এর অশ্রুভেজা সতর্কতা—১৬টি অধ্যায় স্পষ্ট করে দেয়: মানুষের বানানো কোনো পাথরের দুর্গ আল্লাহর ন্যায়বিচার থেকে রক্ষা করতে পারে না!",
+          "contentEn": "From rock-carved palaces to the stone-born she-camel, three warning days, dawn's shattering blast, and our Prophet's solemn warning at Al-Hijr—all 16 chapters proclaim: no fortress stands when pride defies Allah."
+        }
+      ]
+    },
+    {
+      "storyId": "prophet_shuayb",
+      "categoryCode": "prophets",
+      "storyNumber": 16,
+      "titleBn": "হযরত শোআইব (আ.) ও মাপ-ওজনের ইনসাফ",
+      "titleEn": "Prophet Shu'ayb (AS) & Honest Scales in Commerce",
+      "descriptionBn": "মাদইয়ানের প্রতারণামূলক ব্যবসা ও 'মাপ-ওজনে পূর্ণতা দাও'—ইসলামের অর্থনৈতিক ন্যায়ের মূল শিক্ষা।",
+      "descriptionEn": "Prophet Shu'ayb's eloquent call in Madyan against cheating scales, highway robbery, and idolatry.",
+      "introBn": "আল-কুরআনে অনন্য বাগ্মিতার কারণে যাঁকে 'খতিবুল আম্বিয়া' (নবীদের বক্তা) বলা হয়, সেই হযরত শোআইব (আ.) ছিলেন মাদইয়ানের অর্থনৈতিক ও নৈতিক বিপ্লবের নবী।",
+      "introEn": "Honored classically as 'Orator of the Prophets,' Shu'ayb (AS) confronted Madyan's idolatry and corrupt marketplace.",
+      "fullStoryBn": "মাদইয়ান ও আইকাবাসীরা তাওহীদ ত্যাগ করে ব্যবসার মাপে কম দেওয়া ও মানুষের সম্পদ আত্মসাতের অপরাধে লিপ্ত হলে শোআইব (আ.) সতর্ক করেন; অস্বীকার করায় মেঘছায়ার দিনের ভয়াবহ আজাব তাদের গ্রাস করে।",
+      "fullStoryEn": "Rejecting Shu'ayb's call to honest trade and pure Tawhid, Madyan perished beneath the terrifying Day of the Shadow.",
+      "lengthType": "medium",
+      "arabicOriginalText": "أَوْفُوا الْكَيْلَ وَلَا تَكُونُوا مِنَ الْمُخْسِرِينَ ۝ وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ",
+      "translationBn": "তোমরা পরিমাপ পূর্ণ করো এবং যারা ক্ষতিগ্রস্ত করে তাদের অন্তর্ভুক্ত হয়ো না। আর সঠিক দাঁড়িপাল্লায় ওজন করো।",
+      "translationEn": "Give full measure and do not be of those who cause loss, and weigh with an even balance.",
+      "referenceBook": "আল-কুরআন (সূরা হূদ, আল-আ‘রাফ, আশ-শু‘আরা)",
+      "hadithAuthenticity": "আল-কুরআন (অকাট্য ওহি)",
+      "quranSurah": "সূরা হূদ (১১:৮৪-৯৫), আল-আ‘রাফ (৭:৮৫-৯৩), আশ-শু‘আরা (২৬:১৭৬-১৯১)",
+      "quranAyahReference": "২৬:১৮১-১৮২",
+      "lessonsBn": [
+        "ইসলামে কেবল নামাজই ইবাদত নয়—ব্যবসা, মাপ-ওজন ও লেনদেনে সততা অপরিহার্য।",
+        "'তোমার নামাজ কি আমাদের বাপ-দাদার সম্পদ-নীতি বদলাতে বলে?'—বস্তুবাদী মানসিকতা বর্জন করা।",
+        "ব্যবসায়িক প্রতারণা পুরো জাতির ধ্বংস ডেকে আনে।"
+      ],
+      "lessonsEn": [
+        "Worship encompasses marketplace honesty and accurate scales.",
+        "Never separate religion from financial ethics.",
+        "Economic fraud invites collective ruin."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 7:85-93, 11:84-95, 26:176-191",
+      "pages": [
+        {
+          "pageTitleBn": "১. বাণিজ্যনগরী মাদইয়ান ও আসহাবুল আইকা",
+          "pageTitleEn": "1. The Trading Crossroads of Madyan",
+          "continuityBn": "সূচনা: প্রাচীন বাণিজ্যের সমৃদ্ধ শহর মাদইয়ানের পটভূমি",
+          "continuityEn": "Opening: Wealthy Madyan on major caravan routes",
+          "contentBn": "সিরিয়া ও হিজাজের মধ্যবর্তী প্রধান বাণিজ্যপথে গড়ে উঠেছিল সমৃদ্ধ শহর 'মাদইয়ান' এবং পার্শ্ববর্তী 'আইকা' (সবুজ অরণ্যের অঞ্চল)। আন্তর্জাতিক কাফেলা চলাচলের কারণে সেখানকার মানুষ প্রচুর ধন-সম্পদ ও ব্যবসার সুযোগ পেত। কিন্তু লোভ ও শিরকের কারণে তাদের সমাজ দুটি মারাত্মক ব্যাধিতে আক্রান্ত হলো: ১. এক আল্লাহকে ভুলে মূর্তিপূজা ও গাছ-অরণ্যের উপাসনা; ২. ব্যবসায়িক প্রতারণা!",
+          "contentEn": "Seated squarely along major caravan highways between Ash-Sham and Hijaz, Madyan and nearby Aykah prospered in commerce—yet rotted spiritually through idolatry and ruthless marketplace fraud."
+        },
+        {
+          "pageTitleBn": "২. দাঁড়িপাল্লার চুরি ও রাস্তায় ওঁৎ পেতে ছিনতাই",
+          "pageTitleEn": "2. Rigged Scales & Ambushing Travelers on the Roads",
+          "continuityBn": "পৃষ্ঠা ১-এর বাণিজ্যে কীভাবে সাধারণ ক্রেতাদের ঠকানো হতো",
+          "continuityEn": "Continuing from Page 1: Everyday economic oppression",
+          "contentBn": "মাদইয়ানের ধনী বণিকরা কেনার সময় বেশি মেপে নিত আর বিক্রি করার সময় মাপ-ওজনে কমিয়ে দিত! শুধু তা-ই নয়, তারা শহরের প্রবেশপথে বসে পথিক ও নতুন বণিকদের ভয় দেখিয়ে চাঁদা আদায় করত এবং হযরত শোআইব (আ.)-এর দিকে আসা সত্য-সন্ধানীদের পথ আটকে বাধা দিত (সূরা আল-আ‘রাফ ৭:৮৫-৮৬)!",
+          "contentEn": "Madyan's merchants cheated customers systematically on weights and measures—and sat along public roads harassing travelers and threatening anyone coming to hear truth (Quran 7:85-86)!"
+        },
+        {
+          "pageTitleBn": "৩. 'খতিবুল আম্বিয়া' শোআইব (আ.)-এর হৃদয়গ্রাহী দাওয়াত",
+          "pageTitleEn": "3. Shu'ayb (AS): Linking Pure Worship With Fair Trade",
+          "continuityBn": "পৃষ্ঠা ২-এর দুর্নীতি দেখে শোআইব (আ.)-এর প্রথম সংশোধনমূলক ভাষণ",
+          "continuityEn": "Continuing from Page 2: Addressing both mosque and marketplace",
+          "contentBn": "তাফসিরবিদগণ ও সহিহ ভাবধারার আলেমরা শোআইব (আ.)-কে তাঁর অপূর্ব বাগ্মিতার কারণে 'খতিবুল আম্বিয়া' বলেন! তিনি শহরবাসীকে ডেকে বললেন: 'হে আমার জাতি! এক আল্লাহর ইবাদত করো! আর মাপ ও ওজনে কম দিয়ো না—আমি তোমাদের সুখ-সমৃদ্ধির মধ্যে দেখছি, অথচ তোমাদের ওপর এক সর্বগ্রাসী দিনের শাস্তির ভয় করছি!' (সূরা হূদ ১১:৮৪)। 'সঠিক দাঁড়িপাল্লায় ওজন করো এবং মানুষকে তাদের প্রাপ্য জিনিসে ঠকিয়ো না!' (১১:৮৫, ২৬:১৮১-১৮৩)।",
+          "contentEn": "Praised by classical scholars as 'Orator of the Prophets' for his persuasive clarity, Shu'ayb (AS) bound creed directly to commerce: 'Worship Allah alone—and do not give short measure and weight! Give full measure and weigh with an even balance, and do not deprive people of their due!' (Quran 11:84-85, 26:181-183)."
+        },
+        {
+          "pageTitleBn": "৪. 'তোমার নামাজ কি আমাদের ব্যবসা বদলাতে বলে?!'",
+          "pageTitleEn": "4. 'Does Your Prayer Command Us How to Use Our Wealth?!'",
+          "continuityBn": "পৃষ্ঠা ৩-এ অর্থনৈতিক সততার কথা শুনে ধনীদের বিস্মিত ঠাট্টা",
+          "continuityEn": "Continuing from Page 3: First secular objection to faith in finance",
+          "contentBn": "আজকের দুনিয়ায় অনেকে বলে—'মসজিদে নামাজ পড়ুন, ব্যবসা-অর্থনীতিতে ধর্ম আনবেন না!'—হুবহু সেই কথাই হাজার বছর আগে মাদইয়ানের বণিকরা ব্যঙ্গ করে বলেছিল: 'হে শোআইব! তোমার নামাজ কি তোমাকে নির্দেশ দেয় যে আমরা আমাদের বাপ-দাদাদের উপাস্য ছাড়ব এবং আমাদের নিজস্ব ধন-সম্পদ ইচ্ছেমতো ব্যবহার করতে পারব না?! তুমি তো বড়ই সহনশীল আর সুবুদ্ধিমান!' (সূরা হূদ ১১:৮৭)!",
+          "contentEn": "Echoing every era that demands faith stay locked inside mosques away from money, Madyan's merchants sneered: 'O Shu'ayb, does your prayer command you that we abandon what our fathers worshipped or cease doing with our wealth whatever we will?!' (Quran 11:87)."
+        },
+        {
+          "pageTitleBn": "৫. 'আমি কেবল সাধ্যমতো সংশোধন চাই'—মর্মস্পর্শী জবাব",
+          "pageTitleEn": "5. 'I Only Desire Reform as Much as I Am Able'",
+          "continuityBn": "পৃষ্ঠা ৪-এর উপহাসের জবাবে শোআইব (আ.)-এর অমর নীতিবাক্য",
+          "continuityEn": "Continuing from Page 4: Sincere reform rooted in Tawakkul",
+          "contentBn": "বিদ্রূপের জবাবে শোআইব (আ.) হৃদয় ছুঁয়ে যাওয়া কথা বললেন: 'আমি তোমাদের ওপর জোর খাটাতে আসিনি বা কোনো দুনিয়াবি স্বার্থ চাই না! ইন উরিদু ইল্লাল ইসলাহা মাসতাতা‘তু ওয়া মা তাওফিকী ইল্লা বিল্লাহ—আমি তো আমার সাধ্যানুযায়ী কেবল সংশোধন ও কল্যাণই চাই! আর আমার সাফল্য ও তাওফিক কেবল আল্লাহরই হাতে—তাঁরই ওপর আমি ভরসা করেছি এবং তাঁর দিকেই ফিরে যাই!' (সূরা হূদ ১১:৮৮)।",
+          "contentEn": "Answering mockery with aching sincerity, Shu'ayb uttered one of the Quran's finest mission statements: 'I only intend reform as much as I am able! And my success is not but through Allah—upon Him I have relied, and to Him I return!' (Quran 11:88)."
+        },
+        {
+          "pageTitleBn": "৬. নূহ, হুদ, সালিহ ও লুতের উদাহরণ ও 'আমাদের সম্প্রদায়ের কারণে তোমায় ছাড়ছি'",
+          "pageTitleEn": "6. Reminding Them of Past Nations & Rejecting Tribal Protection",
+          "continuityBn": "পৃষ্ঠা ৫-এর পর বিরোধীদের পাথর মারার হুমকি",
+          "continuityEn": "Continuing from Page 5: Threatened with stoning for persistence",
+          "contentBn": "শোআইব (আ.) সতর্ক করলেন—নূহ, হুদ, সালিহ ও সম্প্রতি লুত (আ.)-এর জাতির পরিণতি থেকে শিক্ষা নাও (১১:৮৯)! রেগে গিয়ে দাম্ভিক নেতারা হুমকি দিল: 'তোমার অনেক কথাই আমরা বুঝি না, আর তুমি আমাদের মাঝে বড়ই দুর্বল! তোমার গোত্রের খাতিরে না হলে এতক্ষণে তোমাকে পাথর মেরে হত্যা করতাম!' (১১:৯১)। শোআইব (আ.) জবাব দিলেন—'আমার চেয়ে কি আমার গোত্রই তোমাদের কাছে বেশি সম্মানিত, আর আল্লাহকে তোমরা পেছনে ফেলে রাখলে?!' (১১:৯২)।",
+          "contentEn": "When Shu'ayb warned them by the recent fates of Nuh, Hud, Salih, and Lut (11:89), angry chiefs threatened: 'Were it not for your clan, we would surely stone you!' Boldly he asked: 'Is my clan mightier to you than Allah, that you cast Him behind your backs?!' (11:91-92)."
+        },
+        {
+          "pageTitleBn": "৭. তীব্র তাপদাহ ও 'ইয়াওমুয যুল্লা'—মেঘছায়ার দিনের বিভীষিকা",
+          "pageTitleEn": "7. Seven Days of Scorching Heat & The Day of the Shadow",
+          "continuityBn": "পৃষ্ঠা ৬-এ অবাধ্যদের আজাব চ্যালেঞ্জের পর ভয়াবহ প্রাকৃতিক সংকট",
+          "continuityEn": "Continuing from Page 6: Seeking shade under a cloud of fire",
+          "contentBn": "অবিশ্বাসীরা আকাশের একটি খণ্ড ভেঙে ফেলার চ্যালেঞ্জ ছুড়লে (২৬:১৮৭) আল্লাহ মাদইয়ান ও আইকায় সাত দিন ধরে এমন প্রচণ্ড অসহ্য তাপদাহ পাঠালেন যে ঘরবাড়ি, কূপের পানি ও গাছের ছায়ায় কোনো স্বস্তি ছিল না (তাফসির ইবনে কাসির)!\n\nতখন আকাশের এক প্রান্তে ঘন শীতল ছায়াময় মেঘ ('যুল্লা') দেখে সবাই বাঁচতে দৌড়ে সেই ছায়ার নিচে জড়ো হলো—কিন্তু হঠাৎ সেই মেঘ থেকেই তাদের ওপর নেমে এলো জ্বলন্ত অগ্নিবৃষ্টি, সাথে প্রচণ্ড ভূকম্পন ('রাজফাহ') ও বজ্রনাদ ('সাইহাহ')! মুহূর্তেই অসৎ বণিকদের সমস্ত প্রতারণা শেষ হয়ে গেল (সূরা আশ-শু‘আরা ২৬:১৮৯, হূদ ১১:৯৪, আ‘রাফ ৭:৯১)!",
+          "contentEn": "After mockers dared Allah to drop pieces of the sky upon them (Quran 26:187), unbearable heat baked Madyan until everyone rushed desperately beneath a dark looming cloud for relief—the 'Day of the Shadow' (Yawm al-Zullah, 26:189)! Suddenly fire rained from that very cloud alongside a violent earthquake and shattering roar—wiping them out cleanly while Salih-like, Shu'ayb and his faithful followers walked free (11:94, 7:91)."
+        },
+        {
+          "pageTitleBn": "৮-১৬. নয়টি শিক্ষণীয় অধ্যায়: ব্যবসা, ন্যায় ও 'বাকিয়্যাতুল্লাহ'",
+          "pageTitleEn": "8-16. Nine Connected Lessons in Ethics & Economics",
+          "continuityBn": "পৃষ্ঠা ৭-এর ধ্বংসের পর মাদইয়ানের প্রতি শোআইব (আ.)-এর শেষ সম্ভাষণ",
+          "continuityEn": "Continuing from Page 7: Economic principles for modern Muslims",
+          "contentBn": "ধ্বংসস্তূপের দিকে তাকিয়ে দুঃখিত কণ্ঠে শোআইব (আ.) বলেছিলেন: 'হে আমার জাতি! আমি তো তোমাদের কাছে আমার রবের বাণী পৌঁছে দিয়েছিলাম ও কল্যাণ চেয়েছিলাম—এখন কাফির জাতির জন্য আমি কীভাবে শোক করব?' (৭:৯৩)।",
+          "contentEn": "Looking over the ruined city, Shu'ayb sighed: 'I delivered my Lord's messages and gave sincere counsel—how can I grieve over a disbelieving people?' (Quran 7:93)."
+        },
+        {
+          "pageTitleBn": "৯. 'বাকিয়্যাতুল্লাহ'—অল্প হালাল লাভেই অসীম বরকত",
+          "pageTitleEn": "9. 'What Remains With Allah' — Halal Profit Over Fraud",
+          "continuityBn": "পৃষ্ঠা ৮-এর পর সূরা হূদের ৮৬ নম্বর আয়াতের অর্থনৈতিক নীতি",
+          "continuityEn": "Continuing from Page 8: Quran 11:86 — Why lawful modest gain lasts",
+          "contentBn": "শোআইব (আ.) শিখিয়েছিলেন: 'বাকিয়্যাতুল্লাহি খাইরুল লাকুম ইন কুনতুম মু'মিনিন—যদি তোমরা মুমিন হও তবে ওজন পূর্ণ করার পর আল্লাহর পক্ষ থেকে যে হালাল অবশিষ্ট লাভ থাকে তা-ই তোমাদের জন্য উত্তম!' (১১:৮৬)। ভেজাল, ওজনে কম আর সুদের বড় মুনাফা কেবল ধ্বংস আনে; অল্প হালালেই থাকে শান্তি।",
+          "contentEn": "'What remains with Allah is better for you if you are believers!' (Quran 11:86)—pure halal profit outlasts dishonest millions."
+        },
+        {
+          "pageTitleBn": "১০. আধুনিক ডিজিটাল ও বাজার প্রতারণার বিরুদ্ধে সতর্কতা",
+          "pageTitleEn": "10. Applying Honest Scales to Modern Work, Time & Digital Trade",
+          "continuityBn": "পৃষ্ঠা ৯-এর পর আজকের যুগে মাপ-ওজনে কম দেওয়ার নানা রূপ",
+          "continuityEn": "Continuing from Page 9: Scales apply to hours worked, quality, and promises",
+          "contentBn": "আজ 'মাপ-ওজনে কম দেওয়া' কেবল দোকানদারের বাটখারা নয়—অফিসে কাজের সময় ফাঁকি দেওয়া, পরীক্ষায় বা প্রকল্পে ভেজাল কাজ দেওয়া, পণ্যে ভুল তথ্য দেওয়া এবং পণ্যের মেয়াদ লুকানো—সবই আধুনিক 'তাতফিফ' বা ওজনে চুরির শামিল (সূরা মুতাফফিফীন ৮৩:১-৩)!",
+          "contentEn": "Today 'shortchanging the scale' includes slacking on paid work hours, concealing product defects, falsifying weights, and dishonest advertising."
+        },
+        {
+          "pageTitleBn": "১১. রাস্তা বা কর্মক্ষেত্রে মানুষকে হয়রানি না করা",
+          "pageTitleEn": "11. Never Blocking Access to Truth or Public Roads",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর সূরা আ‘রাফ ৭:৮৬ শিক্ষা",
+          "continuityEn": "Continuing from Page 10: Safe public spaces and freedom of faith",
+          "contentBn": "শোআইব (আ.) নিষেধ করেছিলেন 'প্রত্যেক পথে হুমকি দিয়ে বসে থেকে সৎপথ রুদ্ধ কোরো না!'—পথে চাঁদাবাজি, জুলুম বা মানুষকে সৎকাজে বাধা দেওয়া গুরুতর অপরাধ।",
+          "contentEn": "Harassing travelers or intimidating sincere seekers along public routes stands condemned across scripture (7:86)."
+        },
+        {
+          "pageTitleBn": "১২. 'আমি জোরদার দারোগা নই'—হিকমতের সাথে দাওয়াত",
+          "pageTitleEn": "12. Gentle Reformer, Not Harsh Enforcer",
+          "continuityBn": "পৃষ্ঠা ১১-এর পর দাওয়াতে ভদ্রতার সীমা",
+          "continuityEn": "Continuing from Page 11: Reform flows from sincerity",
+          "contentBn": "শোআইব (আ.) বিরোধীদের কটূক্তির পরও বলেছিলেন—'আমি তোমাদের ওপর পাহারাদার নই (মা আনা আলাইকুম বিহাফিজ)'! ধৈর্য, সুন্দর যুক্তি ও দোয়াই প্রকৃত দাঈর হাতিয়ার।",
+          "contentEn": "Even under insult, Shu'ayb affirmed he only sought sincere reform—leaving guidance and results to Allah."
+        },
+        {
+          "pageTitleBn": "১৩. আল্লাহর শোকরিয়া: 'কীভাবে তিনি অভাবে থাকা থেকে ধনী করলেন!'",
+          "pageTitleEn": "13. Remembering Where You Started ('You Were Few, He Multiplied You')",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর সূরা আ‘রাফ (৭:৮৬)-এর কৃতজ্ঞতা",
+          "continuityEn": "Continuing from Page 12: Guarding against amnesia after success",
+          "contentBn": "যখন মানুষ অর্থনৈতিকভাবে দুর্বল বা অল্পসংখ্যক ছিল তখন আল্লাহই দয়া করে সম্পদ ও জনবল দিয়েছিলেন (৭:৮৬)—এই অতীত স্মরণ রাখলে ধনী হয়ে মানুষ অত্যাচারী হতে পারে না।",
+          "contentEn": "Remembering how Allah multiplied you when you were few and weak keeps prosperity humble (Quran 7:86)."
+        },
+        {
+          "pageTitleBn": "১৪. মূসা (আ.)-এর যুগেও শোআইব (আ.)-এর শিক্ষা ও মাদইয়ানের ঐতিহ্য",
+          "pageTitleEn": "14. Echoes of Uprightness in Later Madyan",
+          "continuityBn": "পৃষ্ঠা ১৩-এর পর শতাব্দী পরে মূসা (আ.)-এর মাদইয়ান আগমন",
+          "continuityEn": "Continuing from Page 13: Good seeds endure across time",
+          "contentBn": "বহু বছর পর যখন নবী মূসা (আ.) পালিয়ে মাদইয়ানে গিয়েছিলেন, সেখানে এক বৃদ্ধ নেককার পিতার ('কাওইয়্যুল আমিন') বিশ্বস্ত ও পর্দানশীন পরিবার ছিল—যা প্রমাণ করে শোআইব (আ.)-এর মুমিন উত্তরসূরিদের আলো সমাজে টিকে ছিল!",
+          "contentEn": "Centuries later, fleeing Musa (AS) met a deeply God-fearing, modest household right in Madyan—showing uprightness planted by faithful predecessors endures."
+        },
+        {
+          "pageTitleBn": "১৫. বিদায় ও প্রিয় নবী ﷺ-এর ব্যবসার সুন্নাত",
+          "pageTitleEn": "15. Truthful Merchants Beside Prophets on Judgment Day",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর তিরমিযীর সহিহ হাদিসে সৎ ব্যবসায়ীর মর্যাদা",
+          "continuityEn": "Continuing from Page 14: Reward for honest traders",
+          "contentBn": "শোআইব (আ.) যে সৎ ব্যবসার ডাক দিয়েছিলেন, প্রিয় নবী মুহাম্মাদ ﷺ তার চূড়ান্ত মর্যাদা ঘোষণা করেছেন: 'সত্যবাদী ও আমানতদার ব্যবসায়ী কিয়ামতের দিন নবীগণ, সিদ্দিকগণ ও শহীদগণের সাথে থাকবেন!' (তিরমিযী ১২০৯, হাসান)।",
+          "contentEn": "Prophet Muhammad ﷺ sealed Shu'ayb's lifelong message in Tirmidhi (1209): 'The truthful, trustworthy merchant will be with the Prophets, the truthful, and the martyrs!'"
+        },
+        {
+          "pageTitleBn": "১৬. সমাপনী সারমর্ম: মসজিদ ও বাজারের একাত্মতা",
+          "pageTitleEn": "16. Closing Reflection Across All 16 Connected Pages",
+          "continuityBn": "পৃষ্ঠা ১ থেকে ১৫ পর্যন্ত মাদইয়ান কাহিনীর পূর্ণ নির্যাস",
+          "continuityEn": "Final reflection uniting Pages 1 through 15",
+          "contentBn": "সমৃদ্ধ মাদইয়ানের বাজার, দাঁড়িপাল্লার চুরি, শোআইব (আ.)-এর স্পষ্ট আহ্বান, 'তোমার নামাজ কি ব্যবসা শেখাবে?' উপহাস, 'সাধ্যানুযায়ী সংশোধন' জবাব এবং মেঘছায়ার আজাব—১৬টি অধ্যায় ঘোষণা করে: একজন মুমিনের নামাজ ও তার ব্যবসার দাঁড়িপাল্লা আলাদা নয়; বরং সততাই প্রকৃত ইবাদত!",
+          "contentEn": "From Madyan's bustling markets and rigged scales to Shu'ayb's timeless plea—reforming faith and trade alike—all 16 chapters prove devotion is measured right alongside honesty."
+        }
+      ]
+    },
+    {
+      "storyId": "prophet_zakariyya_yahya",
+      "categoryCode": "prophets",
+      "storyNumber": 17,
+      "titleBn": "হযরত জাকারিয়া (আ.) ও ইয়াহইয়া (আ.)-এর দোয়া ও পবিত্রতা",
+      "titleEn": "Prophet Zakariyya (AS) & Yahya (AS): Answered Prayer in Old Age",
+      "descriptionBn": "বার্ধক্যের নিভৃত দোয়া, জন্মগত প্রজ্ঞা ('শিশুকালে হিকমাহ') ও ইয়াহইয়া (আ.)-এর পবিত্র জীবনের কুরআনিক কাহিনী।",
+      "descriptionEn": "A tender prayer whispered in old age, miraculous birth of Yahya (AS), and lifelong purity.",
+      "introBn": "নিরানব্বইয়ের কোঠায় দাঁড়িয়ে শুভ্র চুলে গোপনে রবের কাছে সন্তানের দোয়া করেছিলেন নবী জাকারিয়া (আ.)—আর আল্লাহ দিলেন 'ইয়াহইয়া' নামক এক অনন্য পবিত্র নবী!",
+      "introEn": "In deep old age, Zakariyya (AS) whispered a quiet prayer for an upright heir—answered with pure Prophet Yahya (AS).",
+      "fullStoryBn": "মারইয়াম (আ.)-এর মিহরাবে অসময়ের ফল দেখে জাকারিয়া (আ.) দোয়া করলে বার্ধক্য ও বন্ধ্যা স্ত্রী থাকা সত্ত্বেও আল্লাহ তাঁকে ইয়াহইয়া (আ.)-কে দান করেন—যিনি ছিলেন শৈশব থেকেই জ্ঞানী, কোমলহৃদয় ও পবিত্র।",
+      "fullStoryEn": "Inspired by Allah's miracles in Maryam's chamber, aged Zakariyya prayed humbly and was gifted Yahya (AS)—endowed with wisdom even as a boy.",
+      "lengthType": "medium",
+      "arabicOriginalText": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا",
+      "translationBn": "তিনি বললেন, 'হে আমার রব! নিশ্চয়ই আমার অস্থিসমূহ দুর্বল হয়ে গেছে এবং বার্ধক্যে মাথা শুভ্র হয়ে গেছে—তবু হে রব, আপনাকে ডেকে আমি কখনো ব্যর্থ ও বঞ্চিত হইনি!'",
+      "translationEn": "He said, 'My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.'",
+      "referenceBook": "আল-কুরআন (সূরা আলে ইমরান, মারইয়াম, আল-আম্বিয়া)",
+      "hadithAuthenticity": "আল-কুরআন ও সহিহ আল-বুখারি (৩৮৮৭)",
+      "quranSurah": "সূরা মারইয়াম (১৯:২-১৫), আলে ইমরান (৩:৩৮-৪১), আল-আম্বিয়া (২১:৮৯-৯০)",
+      "quranAyahReference": "১৯:৪",
+      "lessonsBn": [
+        "বয়স বা যুক্তির সীমাবদ্ধতা আল্লাহর দয়ার পথে কোনো বাধা নয়।",
+        "অন্যের কল্যাণ দেখলে হিংসা না করে তা নিজের জন্য দোয়ার প্রেরণা বানানো।",
+        "সততা, কোমলতা ও পবিত্রতাই প্রকৃত নেক সন্তানের পরিচয়।"
+      ],
+      "lessonsEn": [
+        "Never judge Allah's generosity by age or human odds.",
+        "Let miracles in others' lives inspire humble prayer, never envy.",
+        "Tenderness, purity, and filial kindness crown true faith."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 3:38-41, 19:2-15, 21:89-90; Sahih al-Bukhari 3887",
+      "pages": [
+        {
+          "pageTitleBn": "১. মিহরাবে অসময়ের ফল ও জাকারিয়া (আ.)-এর মনে আশার আলো",
+          "pageTitleEn": "1. Inspired Inside Maryam's Chamber",
+          "continuityBn": "সূচনা: বার্ধক্যে কীভাবে অসম্ভব মনে হওয়া দোয়ার সাহস জাগল",
+          "continuityEn": "Opening: The exact spark recorded in Quran 3:37-38",
+          "contentBn": "বনি ইসরাঈলের বৃদ্ধ নবী ও বাইতুল মাকদিসের সেবক জাকারিয়া (আ.)-এর চুল-দাড়ি বার্ধক্যে ধবধবে সাদা হয়ে গিয়েছিল; তাঁর স্ত্রীও ছিলেন আজীবন বন্ধ্যা। তবু নিজের বংশের ও দ্বীনের উত্তরসূরি না থাকার বেদনা তিনি নীরবে চেপে রাখতেন।\n\nকিন্তু একদিন কিশোরী মারইয়াম (আ.)-এর মিহরাবে এসে যখন তিনি শীতকালে গ্রীষ্মের ফল ও গ্রীষ্মকালে শীতের ফল দেখতে পেলেন, তখন এক ঝলকেই তাঁর অন্তর জেগে উঠল! ভাবলেন—যিনি অকালে ফল দিতে পারেন, সেই আল্লাহ তো বৃদ্ধা ও বন্ধ্যার কোলেও সন্তান দিতে পারেন! 'হুনা-লিকা দা‘আ জাকারিয়্যা রাব্বাহু—ঠিক সেই স্থানেই জাকারিয়া তাঁর রবকে ডাকলেন!' (সূরা আলে ইমরান ৩:৩৮)!",
+          "contentEn": "Aged Zakariyya (AS) had grayed and his devout wife was lifelong barren. Yet stepping into young Maryam's sanctuary chamber and finding out-of-season fruits directly from Allah sparked sudden awe in his chest: the Lord who sends winter fruit in summer can bless a barren home too! 'Right there, Zakariyya called upon his Lord!' (Quran 3:37-38)."
+        },
+        {
+          "pageTitleBn": "২. 'নিদা'আন খাফিয়্যান'—গোপন অশ্রুসিক্ত মোনাজাত",
+          "pageTitleEn": "2. 'Calling in Secret' — Heartbreaking Whispered Dua",
+          "continuityBn": "পৃষ্ঠা ১-এর প্রেরণার পর সূরা মারইয়ামের মর্মস্পর্শী দোয়ার ভাষা",
+          "continuityEn": "Continuing from Page 1: His exact words inside the mihrab",
+          "contentBn": "মানুষ শুনলে পাছে হাসে বা অসম্ভব বলে—তাই জাকারিয়া (আ.) জনসমাবেশ ছেড়ে নিভৃত মিহরাবে 'নিদা'আন খাফিয়্যান' বা অতি চুপিচুপি মৃদু স্বরে রবের সাথে কথা বললেন (সূরা মারইয়াম ১৯:৩): 'হে আমার রব! আমার হাড়গুলো দুর্বল হয়ে পড়েছে, বার্ধক্যে মাথা শুভ্র শিখায় জ্বলে উঠেছে; তবু হে রব—আপনাকে ডেকে আমি কখনো বঞ্চিত হইনি!'\n\nতাঁর চাওয়া কোনো দুনিয়াবি সম্পদের লোভ ছিল না; তিনি বললেন: 'আমার পর আমার উত্তরাধিকারীরা যেন দ্বীন নষ্ট না করে! তাই আমাকে আপনার পক্ষ থেকে এমন একজন উত্তরাধিকারী ('ওয়ালি') দান করুন, যে আমার ও ইয়াকুব বংশের নবুয়তের উত্তরাধিকারী হবে এবং আপনার অত্যন্ত প্রিয় হবে! হে রব! আমাকে একা (নিঃসন্তান) ছেড়ে দেবেন না!' (১৯:৪-৬, ২১:৮৯)।",
+          "contentEn": "Quietly withdrawing so none mocked an old man's yearning, Zakariyya whispered intimately (Quran 19:3-6): 'My Lord, my bones have weakened and my head shines white with age—yet never have I been disappointed calling upon You! Grant me from Yourself an heir to inherit the prophetic legacy and be pleasing to You!' Adding tenderly: 'Leave me not alone, while You are the best of inheritors!' (21:89)."
+        },
+        {
+          "pageTitleBn": "৩. ফেরেশতাদের সুসংবাদ: 'নামের তুলনাহীন পুত্র—ইয়াহইয়া!'",
+          "pageTitleEn": "3. Angels Bring News While He Stood in Prayer: 'Name Him Yahya!'",
+          "continuityBn": "পৃষ্ঠা ২-এর গোপন দোয়া তৎক্ষণাৎ কবুল হওয়া",
+          "continuityEn": "Continuing from Page 2: Answered right beside the altar",
+          "contentBn": "দোয়া শেষ করে তিনি ইবাদতখানায় 'নামাজে দাঁড়িয়ে ছিলেন' (ওয়া হুওয়া কা-ইমুন ইউসাল্লি ফিল মিহরাব)—ঠিক তখনই ফেরেশতারা এসে ডাক দিলেন: 'হে জাকারিয়া! আমরা আপনাকে এক পুত্রের সুসংবাদ দিচ্ছি যার নাম স্বয়ং আল্লাহ রেখেছেন 'ইয়াহইয়া'—ইতিপূর্বে আর কাউকে এই নাম দেওয়া হয়নি! সে হবে আল্লাহর বাণীর (ঈসা আ.-এর) সত্যায়নকারী, মহান নেতা, সংযমশীল এবং সৎকর্মশীলদের মধ্যকার একজন নবী!' (সূরা মারইয়াম ১৯:৭, আলে ইমরান ৩:৩৯)!",
+          "contentEn": "While still standing in prayer inside the sanctuary, angels called out cleanly: 'O Zakariyya, indeed We give you glad tidings of a boy whose name will be Yahya! We have not assigned to any before this name! He will confirm a word from Allah, be noble, chaste, and a Prophet among the righteous!' (Quran 19:7, 3:39)."
+        },
+        {
+          "pageTitleBn": "৪. বিস্ময় ও তিন রাতের নীরব ইবাদতের নিদর্শন",
+          "pageTitleEn": "4. 'How Can I Have a Son?' & Three Nights of Quiet Wonder",
+          "continuityBn": "পৃষ্ঠা ৩-এর অবিশ্বাস্য সুসংবাদে মানুষের স্বাভাবিক বিস্ময় ও আলামত চাওয়া",
+          "continuityEn": "Continuing from Page 3: Given a three-day sign of gratitude",
+          "contentBn": "বিস্ময়ে অভিভূত হয়ে জাকারিয়া (আ.) জিজ্ঞেস করলেন: 'হে আমার রব! আমার পুত্র কেমন করে হবে, যখন আমার স্ত্রী বন্ধ্যা আর আমি বার্ধক্যের শেষ প্রান্তে পৌঁছে গেছি?' উত্তর এলো: 'এমনই হবে—আপনার রব বলেছেন এ আমার জন্য অতি সহজ; ইতিপূর্বে আপনাকেও তো সৃষ্টি করেছি যখন আপনি কিছুই ছিলেন না!' (সূরা মারইয়াম ১৯:৮-৯)।\n\nঅতঃপর অন্তরের আনন্দের জন্য একটি চিহ্ন চাইলে আল্লাহ বললেন—'কোনো রোগ বা বাকরুদ্ধতা ছাড়াই আপনি টানা তিন দিন-তিন রাত মানুষের সাথে (কেবল ইশারা ছাড়া) কথা বলবেন না—এবং সকাল-সন্ধ্যা কেবল রবের তাসবিহ পাঠ করবেন!' মিহরাব থেকে বের হয়ে তিনি ইশারায় জাতিকে কেবল তাসবিহ করার নির্দেশ দিলেন (১৯:১০-১১, ৩:৪১)!",
+          "contentEn": "Stunned in joy, Zakariyya asked: 'My Lord, how will I have a boy while my wife is barren and I have reached extreme old age?' Came the soothing reply: 'So it will be! It is easy for Me—I created you before when you were nothing!' Granted a sign—not speaking to people for three days and nights except by gesture despite sound health, spending every breath praising Allah—he stepped outside signaling his community to glorify Allah morning and evening (Quran 19:8-11, 3:41)."
+        },
+        {
+          "pageTitleBn": "৫. 'ইয়াহইয়া'র জন্ম ও শৈশবেই 'শক্তভাবে কিতাব ধারণ' ও প্রজ্ঞা",
+          "pageTitleEn": "5. Birth of Yahya (AS) & Gifted Wisdom as a Boy",
+          "continuityBn": "পৃষ্ঠা ৪-এর ওয়াদা বাস্তবায়িত হয়ে পবিত্র শিশুর আগমন",
+          "continuityEn": "Continuing from Page 4: Growing upright from early childhood",
+          "contentBn": "আল্লাহ কেবল স্ত্রীর বন্ধ্যাত্বই দূর করলেন না, জাকারিয়ার পুরো পরিবারকেই যেন নতুন প্রাণ দান করলেন—কারণ 'তাঁরা সর্বদা সৎকাজে প্রতিযোগিতা করতেন, আশা ও ভয় নিয়ে আমাকে ডাকতেন এবং আমার সামনে বিনয়ী থাকতেন!' (সূরা আল-আম্বিয়া ২১:৯০)।\n\nকিশোর বয়সেই হযরত ইয়াহইয়া (আ.)-কে অন্যান্য শিশুদের খেলা-তামাশার বদলে আল্লাহ অসাধারণ প্রজ্ঞা দান করলেন: 'ইয়া ইয়াহইয়া খুজিল কিতাবা বিকুওয়্যাহ—হে ইয়াহইয়া! কিতাবকে (তাওরাত ও শরীয়তকে) দৃঢ়ভাবে ধারণ করো! আর আমি তাঁকে শৈশব থেকেই প্রজ্ঞা ও বিচারবুদ্ধি ('হুকমান সাবিয়্যা') দান করেছিলাম!' (সূরা মারইয়াম ১৯:১২)।",
+          "contentEn": "Healing his wife's barrenness because 'they used to hasten to good deeds and supplicate Us in hope and fear' (Quran 21:90), Allah blessed them with Yahya (AS). Far beyond childhood trifles, he received divine command while still a youth: 'O Yahya, take the Scripture with determination!' And Allah gave him wisdom right in boyhood (19:12)."
+        },
+        {
+          "pageTitleBn": "৬. হানান (কোমলতা), যাকাত (পবিত্রতা) ও পিতামাতার অকৃত্রিম সেবা",
+          "pageTitleEn": "6. Tenderness, Purity & Dutifulness Toward Elderly Parents",
+          "continuityBn": "পৃষ্ঠা ৫-এর প্রজ্ঞার পাশাপাশি ইয়াহইয়া (আ.)-এর চারিত্রিক রূপ",
+          "continuityEn": "Continuing from Page 5: What made Yahya uniquely beloved",
+          "contentBn": "কুরআনে (১৯:১৩-১৪) ইয়াহইয়া (আ.)-এর চারটি অমূল্য চারিত্রিক বৈশিষ্ট্য স্বর্ণাক্ষরে লেখা আছে:\n১. 'হানান'—মানুষ ও সৃষ্টির প্রতি তাঁর হৃদয়ভরা মমতা ও কোমলতা।\n২. 'যাকাহ'—সমস্ত গুনাহ থেকে আত্মার পবিত্রতা।\n৩. 'তাকওয়া'—গোপন ও প্রকাশ্য আল্লাহভীতি।\n৪. 'বাররান বি-ওয়ালিদাইহি ওয়া লাম ইয়াকুন জাব্বারান আসিয়্যান'—অতিবৃদ্ধ পিতা-মাতার প্রতি অসীম কোমল ও অনুগত সেবা—কখনোই তিনি অহংকারী বা অবাধ্য ছিলেন না!",
+          "contentEn": "Quran 19:13-14 immortalizes four gleaming traits in Yahya (AS): 'Hanan' (deep tenderness from Allah), 'Zakah' (spotless purity), lifelong 'Taqwa,' and tender devotion toward his aging parents—neither arrogant nor disobedient."
+        },
+        {
+          "pageTitleBn": "৭. সত্যের পথে অটল থাকা, ইন্তেকাল ও মিরাজে সাক্ষাৎ",
+          "pageTitleEn": "7. Standing Firm for Moral Law & Meeting in Heaven",
+          "continuityBn": "পৃষ্ঠা ৬-এর পবিত্র জীবনের পর ত্যাগ ও আসমানে সম্মান",
+          "continuityEn": "Continuing from Page 6: Three moments of peace declared by Allah",
+          "contentBn": "যৌবনে হযরত ইয়াহইয়া (আ.) নিঃস্বার্থভাবে সত্য ও আল্লাহর বিধান প্রচার করে যান এবং ঈসা (আ.)-এর আগমনের পথ সুগম করেন; অবৈধ আচরণের প্রতিবাদ করায় ঐতিহাসিক বিবরণে তিনি সত্যের পক্ষে অটল থেকে শাহাদাত লাভ করেন। আল্লাহ স্বয়ং তাঁর ওপর শান্তি ঘোষণা করে বলেছেন: 'তাঁর প্রতি শান্তি যেদিন তিনি জন্মগ্রহণ করেন, যেদিন মৃত্যুবরণ করেন এবং যেদিন জীবিত অবস্থায় পুনরুত্থিত হবেন!' (১৯:১৫)।\n\nসহিহ বুখারিতে (৩৮৮৭) মিরাজের রাতে প্রিয় নবী ﷺ দ্বিতীয় আসমানে হযরত ঈসা (আ.)-এর সাথে খালাতো ভাই হযরত ইয়াহইয়া (আ.)-কে জীবন্ত অবস্থায় দেখে সালাম বিনিময় করেছিলেন!",
+          "contentEn": "Preaching pure repentance and standing fearlessly for moral law alongside cousin Isa (AS), Yahya sealed a spotless life honored by Allah's triple peace: 'Peace be upon him the day he was born, the day he dies, and the day he is raised alive!' (Quran 19:15)—and centuries later greeted Prophet Muhammad ﷺ beside Isa in the second heaven on Mi'raj night (Bukhari 3887)!"
+        },
+        {
+          "pageTitleBn": "৮-১৬. নয়টি শিক্ষণীয় অধ্যায়: দোয়ার সময়, শালীনতা ও সন্তানের দায়িত্ব",
+          "pageTitleEn": "8-16. Nine Connected Lessons for Families Today",
+          "continuityBn": "পৃষ্ঠা ৭-এর পর এই দুই নবীর জীবন থেকে আমাদের বাস্তব শিক্ষা",
+          "continuityEn": "Continuing from Page 7: Practical guidance for parents and youth",
+          "contentBn": "বয়স, চিকিৎসা বা পরিস্থিতির দিকে তাকিয়ে কখনো দোয়া থামানো উচিত নয়; কারণ যিনি 'কুন' বলে অস্তিত্ব দান করেন, তাঁর কাছে কোনো অসম্ভব নেই!",
+          "contentEn": "No age or medical impossibility limits the One who creates from nothing whenever a servant whispers 'And never have I been unblessed calling upon You!'"
+        },
+        {
+          "pageTitleBn": "৯. নামাজে দাঁড়ানো অবস্থায় দোয়া কবুল (৩:৩৯)",
+          "pageTitleEn": "9. Why Standing in Salah Accelerates Answered Prayer",
+          "continuityBn": "পৃষ্ঠা ৮-এর পর জাকারিয়া (আ.)-এর সুসংবাদ পাওয়ার মুহূর্ত",
+          "continuityEn": "Continuing from Page 8: Prayer + Salah = Open Doors",
+          "contentBn": "ফেরেশতা এসে দেখলেন জাকারিয়া (আ.) মিহরাবে 'নামাজে দাঁড়িয়ে ছিলেন' (৩:৩৯)! আমাদের বিপদ বা জরুরি প্রয়োজনের সময়ও দু-রাকাত নফল নামাজ পড়ে ('সালাতুল হাজত') কাতরভাবে চাওয়াই নবীদের সুন্নাত।",
+          "contentEn": "The angels greeted Zakariyya right while he stood praying—reminding believers to pair sincere dua with standing before Allah in Salah."
+        },
+        {
+          "pageTitleBn": "১০. ভালো সন্তানের জন্য শুধু সন্তান নয়, 'সৎ ও প্রিয়' সন্তান চাওয়া",
+          "pageTitleEn": "10. Pray Not Just for Children, But Righteous Heirs ('Radhiyya')",
+          "continuityBn": "পৃষ্ঠা ৯-এর পর সূরা মারইয়ামের ৬ নম্বর আয়াতের সূক্ষ্ম দোয়া",
+          "continuityEn": "Continuing from Page 9: Focusing dua on character over mere lineage",
+          "contentBn": "জাকারিয়া (আ.) কেবল ছেলে চাননি, বলেছিলেন 'ওয়াজ‘আলহু রাব্বি রাদিয়্যান—এবং তাকে আপনার সন্তোষভাজন বানিয়ে দিন!' সন্তান চাওয়ার সময় তাদের ঈমান, চরিত্র ও দ্বীনি যোগ্যতা চাওয়াই আসল।",
+          "contentEn": "Notice Zakariyya didn't stop at asking for a son—he prayed 'And make him, my Lord, pleasing to You!' (19:6)."
+        },
+        {
+          "pageTitleBn": "১১. মানুষের সাফল্য দেখে ঈর্ষা নয়, নিজের জন্য কল্যাণ চাওয়া",
+          "pageTitleEn": "11. Turning Another's Blessing Into Inspiration, Not Envy",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর মারইয়াম (আ.)-এর ফল দেখে দোয়া করার মানসিকতা",
+          "continuityEn": "Continuing from Page 10: Healthy admiration without jealousy",
+          "contentBn": "মারইয়াম (আ.)-এর কক্ষে নিয়ামত দেখে জাকারিয়া (আ.) হিংসা করেননি—বরং আল্লাহর অসীম ক্ষমতার ওপর বিশ্বাস বাড়িয়ে নিজের জন্য দোয়া করেছেন। অন্যের ভালো দেখলে 'মাশাআল্লাহ' বলে নিজের রবকে ডাকা মুমিনের স্বভাব।",
+          "contentEn": "Rather than envying Maryam's miracles, Zakariyya let them fuel trust in Allah's generosity—turning admiration into dua."
+        },
+        {
+          "pageTitleBn": "১২. গোপন ও কোমল দোয়ার শক্তি ('নিদা'আন খাফিয়্যান')",
+          "pageTitleEn": "12. Strength of Quiet, Unshowy Supplication",
+          "continuityBn": "পৃষ্ঠা ১১-এর পর চুপিসারে রাতের মোনাজাতের গুরুত্ব",
+          "continuityEn": "Continuing from Page 11: Whispered prayers reach the Throne",
+          "contentBn": "আল্লাহ কানের চিৎকার নয়, ভাঙা হৃদয়ের চুপিচুপি ফিসফিসানিও শোনেন! নিঃশব্দ তাহাজ্জুদে করা দোয়ায় থাকে সবচেয়ে বেশি ইখলাস।",
+          "contentEn": "Allah hears silent broken whispers in private prayer faster than loud public speeches."
+        },
+        {
+          "pageTitleBn": "১৩. সৎকাজে প্রতিযোগিতা ('ইউসারি‘উনা ফিল খাইরাত')",
+          "pageTitleEn": "13. Racing to Good Deeds Keeps Blessings Flowing",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর সূরা আম্বিয়ার ২১:৯০ আয়াতের রহস্য",
+          "continuityEn": "Continuing from Page 12: Three traits behind answered prayers",
+          "contentBn": "দোয়া কবুল হওয়ার কারণ হিসেবে আল্লাহ নিজেই বলেছেন (২১:৯০): তাঁরা ভালো কাজে তাড়াহুড়ো করতেন, আশা ও ভয় উভয় নিয়ে ডাকতেন এবং অহংকারহীন ছিলেন।",
+          "contentEn": "Quran 21:90 explains why Allah answered them: hastening to good, balancing hope with reverent awe, and deep humility."
+        },
+        {
+          "pageTitleBn": "১৪. বৃদ্ধ মা-বাবার খেদমত: ইয়াহইয়া (আ.)-এর আদর্শ",
+          "pageTitleEn": "14. Serving Aging Parents Gently Without Impatience",
+          "continuityBn": "পৃষ্ঠা ১৩-এর পর যুবকদের প্রতি ১৯:১৪ আয়াতের বার্তা",
+          "continuityEn": "Continuing from Page 13: Youthful wisdom starts at parents' feet",
+          "contentBn": "বৃদ্ধ বয়সে জন্মানো ইয়াহইয়া (আ.) হয়েছিলেন মা-বাবার চোখের প্রশান্তি! মা-বাবা বৃদ্ধ হয়ে গেলে তাঁদের বিরক্ত না হয়ে কোমল সেবা করাই জান্নাতের সহজ পথ।",
+          "contentEn": "Born to frail parents, Yahya became their gentlest comfort—reminding every youth to honor aging parents softly."
+        },
+        {
+          "pageTitleBn": "১৫. শৈশব থেকেই চরিত্র ও কুরআন-জ্ঞানের ভিত্তি গড়া",
+          "pageTitleEn": "15. Planting Quranic Wisdom Early in Youth",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর 'হুকমান সাবিয়্যান' থেকে শিশু-শিক্ষার গুরুত্ব",
+          "continuityEn": "Continuing from Page 14: Never wait until old age to learn faith",
+          "contentBn": "'শিশুকালে হিকমাহ' প্রমাণ করে ছোটবেলা থেকেই সন্তানকে নামাজ, সত্যবাদিতা ও কুরআনের সাথে গড়ে তুললে তা সারা জীবন অটল থাকে।",
+          "contentEn": "Yahya receiving wisdom in boyhood encourages parents to anchor children in prayer and integrity early."
+        },
+        {
+          "pageTitleBn": "১৬. সমাপনী শিক্ষা: কখনো দোয়ায় আশা হারাবেন না",
+          "pageTitleEn": "16. Closing Reflection Across All 16 Connected Pages",
+          "continuityBn": "পৃষ্ঠা ১ থেকে ১৫ পর্যন্ত পুরো ঘটনার নির্যাস",
+          "continuityEn": "Final reflection uniting Pages 1 through 15",
+          "contentBn": "মিহরাবের অসময়ের ফল, ধবধবে সাদা চুলে গোপন ফরিয়াদ, ফেরেশতার সাড়া, তিন রাতের তাসবিহ, শৈশবের প্রজ্ঞা এবং পিতামাতার খেদমত—জাকারিয়া ও ইয়াহইয়া (আ.)-এর ১৬টি অধ্যায় প্রমাণ করে: যে বান্দা আশা না হারিয়ে 'ওয়া লাম আকুন বিদু‘আ-ইকা রাব্বি শাকিয়্যান' বলে ডাকতে থাকে, তার জীবনের শীতল মরুতেও বসন্ত নেমে আসে!",
+          "contentEn": "From winter fruit inside a quiet mihrab to gray-haired whispered prayer, three days of thankful praise, boyhood wisdom, and second-heaven greetings—all 16 chapters prove Allah never leaves a hopeful servant unanswered!"
+        }
+      ]
+    }
+  ]
+}

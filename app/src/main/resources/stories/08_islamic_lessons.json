@@ -1,0 +1,353 @@
+{
+  "packId": "08_islamic_lessons",
+  "pageOverrides": [
+    {
+      "storyId": "lesson_muslim_character",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. প্রকৃত মুসলিম: জিহ্বা ও হাতের নিরাপত্তা",
+          "pageTitleEn": "1. True Muslim: Safe Tongue & Safe Hands",
+          "continuityBn": "সূচনা: আবদুল্লাহ ইবনে আমর (রা.) বর্ণিত সহিহ বুখারি ১০ ও মুসলিম ৪০",
+          "continuityEn": "Opening: Measuring faith by how safe people feel around us",
+          "contentBn": "নবী করীম ﷺ ইসলামের অন্যতম শ্রেষ্ঠ সংজ্ঞা দিয়েছেন: 'আল-মুসলিমু মান সালিমাল মুসলিমুনা মিল-লিসানিহি ওয়া ইয়াদিহ—প্রকৃত মুসলিম সেই ব্যক্তি, যার জিহ্বা ও হাত থেকে অন্য মুসলিমগণ নিরাপদ থাকে!' (সহিহ বুখারি ১০, মুসলিম ৪০)। কথা দিয়ে কাউকে অপমান করা, গিবত করা, কটু মন্তব্য লেখা বা হাত দিয়ে কারো ক্ষতি করা থেকে বিরত থাকাই আসল মুসলিমের পরিচয়।",
+          "contentEn": "The Prophet ﷺ defined Islamic character directly: 'A true Muslim is one from whose tongue and hand others are safe!' (Bukhari 10, Muslim 40). Safety from hurtful gossip, harsh messages, and physical harm is the real proof of faith."
+        },
+        {
+          "pageTitleBn": "২. প্রকৃত মুহাজির: আল্লাহর নিষিদ্ধ কাজ বর্জন",
+          "pageTitleEn": "2. The True Muhajir: Abandoning What Allah Forbids",
+          "continuityBn": "পৃষ্ঠা ১-এর হাদিসের দ্বিতীয় অংশ ও আজকের জীবনের অনুশীলন",
+          "continuityEn": "Continuing from Page 1: Spiritual migration open every single day",
+          "contentBn": "হাদিসের পরের অংশে নবীজি ﷺ বলেন: 'ওয়াল মুহাজিরু মান হাজারামা নাহাল্লাহু আনহু—আর প্রকৃত মুহাজির সেই ব্যক্তি, যে আল্লাহ যা নিষেধ করেছেন তা পরিত্যাগ করে!' (সহিহ বুখারি ১০)। মক্কা থেকে হিজরত করার সুযোগ আজ না থাকলেও গুনাহ, মিথ্যা ও অন্যায় ছেড়ে আল্লাহর দিকে ফিরে আসার হিজরত প্রতিদিন খোলা আছে।",
+          "contentEn": "'And the true Muhajir is the one who migrates away from what Allah has forbidden!' (Bukhari 10). Even today, walking away from toxic speech, dishonesty, and sin makes every believer a spiritual Muhajir."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_brotherly_love",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. পরিপূর্ণ ঈমানের সোনার মূলনীতি",
+          "pageTitleEn": "1. The Golden Rule of Complete Faith",
+          "continuityBn": "সূচনা: আনাস (রা.) বর্ণিত সহিহ বুখারি ১৩ ও মুসলিম ৪৫",
+          "continuityEn": "Opening: Replacing envy with genuine care for others",
+          "contentBn": "আনাস ইবনে মালিক (রা.) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'লা ইউ‘মিনু আহাদুকুম হাত্তা ইউহিব্বা লি-আখীহি মা ইউহিব্বু লিনাফসিহি—তোমাদের কেউ পরিপূর্ণ মুমিন হতে পারবে না, যতক্ষণ না সে নিজের জন্য যা ভালোবাসে তার ভাইয়ের জন্যও তা ভালোবাসে!' (সহিহ বুখারি ১৩, মুসলিম ৪৫)।",
+          "contentEn": "Anas (RA) reported the Prophet ﷺ proclaiming: 'None of you truly believes until he loves for his brother what he loves for himself!' (Bukhari 13, Muslim 45)."
+        },
+        {
+          "pageTitleBn": "২. হিংসামুক্ত হৃদয় ও প্রতিদিন বাস্তব প্রয়োগ",
+          "pageTitleEn": "2. Living Without Envy in Business, Family & Society",
+          "continuityBn": "পৃষ্ঠা ১-এর মূলনীতির দৈনন্দিন সামাজিক প্রয়োগ",
+          "continuityEn": "Continuing from Page 1: Practical test before speaking or trading",
+          "contentBn": "ইমাম নাববী (রহ.) বলেন—'মা ইউহিব্বু লিনাফসিহি' মানে কেবল দ্বীনি কল্যাণই নয়, বরং সম্মান, নিরাপত্তা, হালাল রিজিক ও সুস্থতাও! আপনি যেমন চান কেউ আপনাকে না ঠকাক, কেউ আপনার গিবত না করুক—অন্যের সাথে ঠিক সেই ব্যবহার করলেই সমাজ স্বর্গীয় হয়ে উঠবে।",
+          "contentEn": "Before criticizing, selling goods, or competing, ask yourself one quick question: would I wish this done to me? Practicing this Golden Rule dissolves envy and builds unbreakable trust."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_believer_affair",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. 'মুমিনের সব অবস্থাই কল্যাণকর!'",
+          "pageTitleEn": "1. 'Wondrous Is the Affair of the Believer!'",
+          "continuityBn": "সূচনা: সুহাইব (রা.) বর্ণিত সহিহ মুসলিম ২৯৯৯",
+          "continuityEn": "Opening: Why believers never lose in any season of life",
+          "contentBn": "সুহাইব আর-রুমি (রা.) হতে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: 'আজাবান লিআমরিল মু‘মিনি ইন্না আমরাহু কুল্লাহু খায়র—মুমিনের বিষয়টি কী আশ্চর্যজনক! তার সব কিছুই তার জন্য কল্যাণকর; আর এই সৌভাগ্য একমাত্র মুমিন ছাড়া অন্য কারো নেই!' (সহিহ মুসলিম ২৯৯৯)।",
+          "contentEn": "Suhayb (RA) narrated the Prophet ﷺ marveling: 'Wondrous is the affair of the believer, for there is good for him in every single matter—and this belongs to none other than the believer!' (Muslim 2999)."
+        },
+        {
+          "pageTitleBn": "২. সুখে 'শোকর' ও দুঃখে 'সবর' — দুই ডানার উড্ডয়ন",
+          "pageTitleEn": "2. Gratitude in Ease & Patience in Trial",
+          "continuityBn": "পৃষ্ঠা ১-এর ঘোষণার ব্যাখ্যায় শোকর ও সবরের জোড়া আমল",
+          "continuityEn": "Continuing from Page 1: Turning both joy and pain into worship",
+          "contentBn": "নবীজি ﷺ কারণ বুঝিয়ে দিলেন: 'যখন তার ওপর আনন্দ বা নিয়ামত আসে তখন সে শোকর আদায় করে—ফলে তা তার জন্য সওয়াব ও কল্যাণকর হয়; আর যখন কোনো কষ্ট বা বিপদ স্পর্শ করে তখন সে সবর করে—ফলে তাও তার জন্য গুনাহ মাফ ও কল্যাণকর হয়!' (সহিহ মুসলিম ২৯৯৯)। ফলে দুনিয়ার কোনো ঝড়ই মুমিনকে পরাজিত করতে পারে না।",
+          "contentEn": "'If good befalls him, he gives thanks and it is good for him; if harm touches him, he endures with patience and it is good for him' (Muslim 2999). With gratitude and patience as twin wings, nothing in life can defeat a believer."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_smile_charity",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. পকেটে টাকা না থাকলেও প্রতিদিন সদকা করার পথ",
+          "pageTitleEn": "1. Charity Without Spending a Single Coin",
+          "continuityBn": "সূচনা: আবু যার (রা.) বর্ণিত তিরমিযী ১৯৫৬ ও মুসলিম ২৬২৬",
+          "continuityEn": "Opening: Turning warmth and small courtesy into eternal charity",
+          "contentBn": "আবু যার (রা.) বর্ণনা করেন, নবী করীম ﷺ বলেছেন: 'তাবাসসুমুকা ফি ওয়াজহি আখীকা লাকা সাদাকাহ—তোমার ভাইয়ের মুখের দিকে তাকিয়ে মুচকি হাসাও তোমার জন্য একটি সদকা! সৎকাজের আদেশ ও অন্যায় থেকে নিষেধ করা সদকা; পথহারা মানুষকে পথ দেখিয়ে দেওয়া ও দুর্বলদৃষ্টি সম্পন্নকে সাহায্য করা সদকা; এবং রাস্তা থেকে পাথর, কাঁটা ও হাড়-আবর্জনা সরিয়ে দেওয়াও তোমার জন্য সদকা!' (তিরমিযী ১৯৫৬, হাসান-সহিহ)।",
+          "contentEn": "The Prophet ﷺ taught Abu Dharr (RA): 'Your smiling in your brother's face is charity for you; enjoining good and forbidding evil is charity; guiding a lost person or helping someone with weak sight is charity; and clearing a stone, thorn, or obstacle from the road is charity!' (Tirmidhi 1956)."
+        },
+        {
+          "pageTitleBn": "২. কোনো ছোট নেক কাজকেও তুচ্ছ ভাববেন না!",
+          "pageTitleEn": "2. 'Never Belittle Any Good Deed'",
+          "continuityBn": "পৃষ্ঠা ১-এর পাশাপাশি সহিহ মুসলিম ২৬২৬-এর অমূল্য উপদেশ",
+          "continuityEn": "Continuing from Page 1: Sincere warmth heals lonely hearts",
+          "contentBn": "সহিহ মুসলিমে (২৬২৬) নবীজি ﷺ আরেক ধাপ এগিয়ে বলেন: 'কোনো ভালো কাজকেই তুচ্ছ মনে কোরো না, যদিও তা তোমার ভাইয়ের সাথে হাসিমুখে সাক্ষাৎ করা হয়!' একটি আন্তরিক হাসি আর সালাম কারো সারাদিনের বিষণ্ণতা দূর করে দিতে পারে—এবং আপনার আমলনামায় সদকার সওয়াব লিখে দেয়।",
+          "contentEn": "In Sahih Muslim (2626), he added: 'Do not belittle any good deed—even meeting your brother with a cheerful face!' You never know how deeply one sincere smile and salam lifts a heavy heart."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_neighbor_guest",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. ঈমানের তিনটি সামাজিক পরীক্ষা",
+          "pageTitleEn": "1. Three Social Proofs of Faith in Allah & the Last Day",
+          "continuityBn": "সূচনা: আবু হুরায়রা (রা.) বর্ণিত সহিহ বুখারি ৬০১৮, ৬১৩৬ ও মুসলিম ৪৭",
+          "continuityEn": "Opening: Faith shines through neighbor care, hospitality, and speech",
+          "contentBn": "আবু হুরায়রা (রা.) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'যে ব্যক্তি আল্লাহ ও আখিরাত দিবসের ওপর ঈমান রাখে, সে যেন তার প্রতিবেশীকে কষ্ট না দেয় (উত্তম আচরণ করে); যে আল্লাহ ও আখিরাতের ওপর ঈমান রাখে, সে যেন তার মেহমানকে সম্মান করে; এবং যে আল্লাহ ও আখিরাতের ওপর ঈমান রাখে, সে যেন উত্তম কথা বলে অথবা চুপ থাকে!' (সহিহ বুখারি ৬০১৮, ৬১৩৬, ৬৪৭৫; মুসলিম ৪৭)।",
+          "contentEn": "The Prophet ﷺ linked true faith in Allah and the Last Day directly to daily manners: 'Whoever believes in Allah and the Last Day, let him not harm his neighbor; whoever believes in Allah and the Last Day, let him honor his guest; and whoever believes in Allah and the Last Day, let him speak good or stay silent!' (Bukhari 6018, 6136; Muslim 47)."
+        },
+        {
+          "pageTitleBn": "২. উত্তম কথা বলা অথবা চুপ থাকার শক্তি",
+          "pageTitleEn": "2. Guarding Words & Honoring Neighbors",
+          "continuityBn": "পৃষ্ঠা ১-এর হাদিসের বাস্তব অনুশীলন পরিবার ও পাড়া-প্রতিবেশীতে",
+          "continuityEn": "Continuing from Page 1: Silence is gold before idle or bitter talk",
+          "contentBn": "প্রতিবেশীর বাড়ির সামনে ময়লা না ফেলা, জোরে শব্দ করে ঘুম নষ্ট না করা, ঝোলের মধ্যে একটু পানি বাড়িয়ে হলেও প্রতিবেশীকে পাঠানো (মুসলিম ২৬২৫) এবং অযথা তর্ক বা গিবত করার আগে চুপ থাকা—এগুলোই মুমিনের সামাজিক সৌন্দর্য।",
+          "contentEn": "Whether checking on an elderly neighbor, sharing extra broth (Muslim 2625), welcoming guests warmly, or biting back a sharp comment—true faith transforms neighborhoods."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_heart_taqwa",
+      "lengthType": "short",
+      "pages": [
+        {
+          "pageTitleBn": "১. চেহারা বা টাকা নয়—আল্লাহ দেখেন হৃদয় ও আমল",
+          "pageTitleEn": "1. Allah Looks at Hearts & Deeds, Not Outward Form",
+          "continuityBn": "সূচনা: আবু হুরায়রা (রা.) বর্ণিত সহিহ মুসলিম ২৫৬৪ ও সূরা হুজুরাত ৪৯:১৩",
+          "continuityEn": "Opening: Breaking every barrier of color, status, and pride",
+          "contentBn": "নবী করীম ﷺ ঘোষণা করেন: 'ইন্নাল্লাহা লা ইয়ানযুরু ইলা সুওয়ারিকুম ওয়া আমওয়ালিকুম, ওয়ালাকিন ইয়ানযুরু ইলা কুলূবিকুম ওয়া আ‘মালিকুম—নিশ্চয়ই আল্লাহ তোমাদের বাহ্যিক চেহারা-সুরত ও ধনসম্পদের দিকে তাকান না; বরং তিনি তোমাদের অন্তর এবং আমলের দিকে তাকান!' (সহিহ মুসলিম ২৫৬৪)।",
+          "contentEn": "The Prophet ﷺ dismantled vanity and prejudice forever: 'Verily Allah does not look at your appearances or your wealth; rather, He looks at your hearts and your deeds!' (Muslim 2564)."
+        },
+        {
+          "pageTitleBn": "২. বিদায় হজের সাম্য ও তাকওয়ার মাপকাঠি",
+          "pageTitleEn": "2. 'The Most Honored Is the Most Righteous' (Quran 49:13)",
+          "continuityBn": "পৃষ্ঠা ১-এর হাদিসের সাথে কুরআন ৪৯:১৩ ও বিদায় হজের বাণীর মিল",
+          "continuityEn": "Continuing from Page 1: Purifying the heart from envy and show-off",
+          "contentBn": "আল্লাহ কুরআনে স্পষ্ট বলে দিয়েছেন: 'ইন্না আকরামাকুম ইনদাল্লাহি আতকাকুম—নিশ্চয়ই আল্লাহর নিকট তোমাদের মধ্যে সেই ব্যক্তি সর্বাধিক সম্মানিত, যে সর্বাধিক মুত্তাকি!' (সূরা ৪৯:১৩)। তাই ধন-সৌন্দর্য বা বংশের অহংকার ছেড়ে অন্তরকে হিংসা-রিয়ামুক্ত রেখে ইখলাসের সাথে নেক আমল করাই জীবনের লক্ষ্য।",
+          "contentEn": "Echoing Quran 49:13, honor before Allah belongs solely to Taqwa—calling every believer to humble character, pure sincerity, and equal respect for every human being."
+        }
+      ]
+    }
+  ],
+  "extraStories": [
+    {
+      "storyId": "lesson_sincerity_first_three",
+      "categoryCode": "islamic_lessons",
+      "storyNumber": 7,
+      "titleBn": "রিয়া বা লোকদেখানো আমলের ভয়াবহতা: প্রথম তিন ব্যক্তির হিসাব",
+      "titleEn": "Beware of Showing Off (Riya): The First Three Judged",
+      "descriptionBn": "শহিদ, আলেম ও দানশীল—মানুষের প্রশংসা ও খ্যাতির জন্য আমল করার কারণে যাদের বিশাল আমল ধ্বংস হয়ে যাওয়ার সহিহ মুসলিমের হাদিস।",
+      "descriptionEn": "A martyr, a Quran scholar, and a generous donor who acted solely for human praise—warning believers to purify intention (Muslim 1905).",
+      "introBn": "বাইরে থেকে বড় ইবাদত করলেও অন্তরে যদি 'মানুষ আমাকে বড় বলুক' (রিয়া) লুকিয়ে থাকে, তবে তা আল্লাহর দরবারে গ্রহণযোগ্য হয় না—সহিহ মুসলিমের কম্পন জাগানো হাদিস।",
+      "introEn": "Narrated with tears by Abu Hurairah (RA) and Mu'awiyah (RA), Sahih Muslim (1905) warns that sincerity is the soul of every deed.",
+      "fullStoryBn": "আবু হুরায়রা (রা.) বর্ণনা করেন, নবীজি ﷺ বলেছেন: কিয়ামতের দিন সবার আগে তিন ব্যক্তির বিচার হবে: (১) একজন শহিদ, যে দাবি করবে আল্লাহর পথে প্রাণ দিয়েছে—কিন্তু বলা হবে তুমি লড়েছিলে যেন লোকে তোমাকে 'বীর' বলে, আর দুনিয়ায় তা বলা হয়ে গেছে! (২) একজন কুরআনের আলেম ও ক্বারী—বলা হবে তুমি ইলম শিখেছিলে ও কুরআন পড়েছিলে যেন লোকে তোমাকে 'বড় আলেম ও সুন্দর ক্বারী' বলে, আর তা বলা হয়ে গেছে! (৩) একজন ধনী দানশীল—বলা হবে তুমি দান করেছিলে যেন লোকে তোমাকে 'দানবীর' বলে, তা দুনিয়ায় মিটে গেছে! অতঃপর তিনজনকেই মুখ থুবড়ে জাহান্নামে নিক্ষেপের আদেশ দেওয়া হবে (সহিহ মুসলিম ১৯০৫)।",
+      "fullStoryEn": "The Prophet ﷺ warned of the very first three summoned for judgment: a fighter who fought solely to be called 'brave,' a scholar who recited and taught Quran solely to be praised as 'learned and eloquent,' and a wealthy philanthropist who gave solely to be hailed as 'generous.' Having already received their human applause on earth, each is dragged away empty-handed because their hearts lacked sincerity for Allah alone (Muslim 1905).",
+      "lengthType": "medium",
+      "arabicOriginalText": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+      "translationBn": "নিশ্চয়ই সমস্ত আমলের প্রতিদান নিয়ত (উদ্দেশ্য)-এর ওপরই নির্ভরশীল!",
+      "translationEn": "Indeed, all deeds are judged strictly by intentions!",
+      "narratorName": "আবু হুরায়রা (রা.)",
+      "referenceBook": "সহিহ মুসলিম ও সহিহ আল-বুখারি",
+      "hadithNumber": "সহিহ মুসলিম ১৯০৫, সহিহ বুখারি ১",
+      "hadithAuthenticity": "সহিহ (সহিহ মুসলিম ও সহিহ বুখারি)",
+      "lessonsBn": [
+        "যেকোনো দান, ইলম বা ভালো কাজের আগে নিজেকে প্রশ্ন করা: আমি কি আল্লাহর জন্য করছি নাকি মানুষের লাইক-প্রশংসার জন্য?",
+        "গোপন নেক আমল বেশি বেশি করা যাতে লোকদেখানো ভাব দূর হয়।",
+        "নবীজির ﷺ শেখানো দোয়া পড়া: 'আল্লাহুম্মা ইন্নি আউযু বিকা আন উশরিকা বিকা ওয়া আনা আ‘লামু...' (ছোট শিরক ও রিয়া থেকে আশ্রয়)।"
+      ],
+      "lessonsEn": [
+        "Pause before every good deed and renew your intention strictly for Allah alone.",
+        "Maintain secret acts of worship and charity that nobody knows except Allah.",
+        "Seek refuge in Allah frequently against hidden showing-off (Riya)."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih Muslim 1905; Sahih al-Bukhari 1",
+      "pages": [
+        {
+          "pageTitleBn": "১. হাদিস বলার আগে আবু হুরায়রার (রা.) কান্না ও মূর্ছা যাওয়া",
+          "pageTitleEn": "1. Abu Hurairah's (RA) Tears Before Narrating the Warning",
+          "continuityBn": "সূচনা: সহিহ মুসলিম ১৯০৫—শোনার ভয়াবহতায় বর্ণনাকারীর অশ্রুসজল সতর্কতা",
+          "continuityEn": "Opening: Why pious Companions trembled most over sincerity",
+          "contentBn": "এই হাদিসটি বর্ণনা করার আগে আবু হুরায়রা (রা.) আবেগে ও ভয়ে বারবার কেঁদে অজ্ঞান হয়ে যাচ্ছিলেন! একটু সুস্থ হয়ে বললেন: 'আল্লাহ ও তাঁর রাসূল সত্য বলেছেন—কিয়ামতের দিন সবার আগে যাদের বিচার করা হবে, সেই তিন ব্যক্তির মধ্যে প্রথম দুজন আপাতদৃষ্টিতে ছিল সবচেয়ে সম্মানিত মানুষ!' (সহিহ মুসলিম ১৯০৫, তিরমিযী ২৩৮২)।",
+          "contentEn": "Before recounting this Hadith, Abu Hurairah (RA) wept so intensely he fainted three times before recovering to explain how the first three summoned for judgment appear outwardly exemplary—yet stand exposed by hidden motives (Muslim 1905, Tirmidhi 2382)."
+        },
+        {
+          "pageTitleBn": "২. শহিদ ও আলেম: 'তোমাকে বীর ও বড় আলেম বলা হয়ে গেছে!'",
+          "pageTitleEn": "2. The Fighter & Scholar Who Sought Applause Instead of Allah",
+          "continuityBn": "পৃষ্ঠা ১-এর পর প্রথম দুই ব্যক্তির মর্মস্পর্শী হিসাব-নিকাশ",
+          "continuityEn": "Continuing from Page 1: Earthly fame cannot pay for Paradise",
+          "contentBn": "প্রথমজনকে এনে আল্লাহ তাআলা তাঁর নিয়ামত স্মরণ করিয়ে জিজ্ঞেস করবেন: 'এই নেয়ামতে কী আমল করেছ?' সে বলবে: 'আপনার পথে লড়ে শহিদ হয়েছি!' আল্লাহ বলবেন: 'তুমি মিথ্যা বলছ—বরং তুমি যুদ্ধ করেছিলে যেন লোকে বলে \"সে তো মহাবীর!\" আর দুনিয়ায় তা বলা হয়ে গেছে!'\n\nদ্বিতীয়জনকে জিজ্ঞেস করলে সে বলবে: 'আপনার সন্তুষ্টির জন্য ইলম শিখেছি, শিখিয়েছি ও কুরআন পড়েছি!' উত্তর আসবে: 'তুমি মিথ্যা বলছ—তুমি চেয়েছিলে লোকে তোমাকে \"বড় আলেম\" ও \"সুমধুর ক্বারী\" বলুক; দুনিয়ায় মানুষ তা বলেছে—আমার জন্য কিছুই ছিল না!' (সহিহ মুসলিম ১৯০৫)।",
+          "contentEn": "First, a slain fighter claims he died for Allah, only to hear: 'You lied! You fought so people would call you brave—and so it was said!' Second, a scholar and Quran reciter claims he taught for Allah, only to hear: 'You lied! You studied and recited so people would call you a brilliant scholar and sweet reciter—and so it was said!' (Muslim 1905)."
+        },
+        {
+          "pageTitleBn": "৩. দানশীল ব্যক্তি ও নিয়ত পরিশুদ্ধ করার সমাপনী শিক্ষা",
+          "pageTitleEn": "3. The Philanthropist & Protecting Our Sincerity Today",
+          "continuityBn": "পৃষ্ঠা ২-এর পর তৃতীয় ব্যক্তি ও মুয়াবিয়া (রা.)-এর অঝোর কান্না",
+          "continuityEn": "Continuing from Page 2: Purifying our hearts every single day",
+          "contentBn": "তৃতীয়জন ছিল অঢেল ধনী—দাবি করল 'আপনার পথে সব খরচ করেছি!' কিন্তু হাকিকত প্রকাশিত হলো: 'তুমি দান করেছিলে যেন লোকে তোমাকে \"দানবীর\" বলে, আর দুনিয়ায় সেই প্রশংসা পেয়ে গেছ!' তিনজনকেই জাহান্নামে ফেলার হুকুম হলো! হাদিসটি শুনে খলিফা মুয়াবিয়া (রা.) এত কাঁদলেন যে মনে হলো তিনি প্রাণ হারাবেন!\n\nতাই আসুন, প্রতিটি নেক কাজে নিয়ত শুধু আল্লাহর সন্তুষ্টির জন্য রাখি—প্রশংসা বা লাইকের আশায় নয়!",
+          "contentEn": "Third, a lavish donor hears: 'You gave so people would call you generous—and you already received their praise!' Hearing all three dragged away left Caliph Mu'awiyah (RA) weeping inconsolably. Let this guard our intentions every day: seek Allah's Countenance alone, never human applause."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_good_word_tree",
+      "categoryCode": "islamic_lessons",
+      "storyNumber": 8,
+      "titleBn": "মুমিন হলো খেজুর গাছের মতো: উত্তম কথা ও স্থায়ী কল্যাণের উপমা",
+      "titleEn": "The Believer Is Like a Date-Palm Tree (Quran 14:24)",
+      "descriptionBn": "সাহাবীদের মজলিসে নবীজির ﷺ বুদ্ধিদীপ্ত ধাঁধা, বালক ইবনে উমরের (রা.) প্রজ্ঞা ও সবসময় কল্যাণদানকারী গাছের উপমা (সহিহ বুখারি)।",
+      "descriptionEn": "Asked which tree resembles a Muslim, senior Companions searched in vain while young Ibn Umar (RA) knew the answer: the ever-fruitful date palm (Bukhari 61, 62).",
+      "introBn": "একজন মুমিন মানুষের চরিত্র কেমন হওয়া উচিত—সূরা ইবরাহিম ও সহিহ বুখারির একটি মিষ্টি মজলিস থেকে নেওয়া উপমা।",
+      "introEn": "In a delightful teaching moment from Sahih al-Bukhari (61, 62), the Prophet ﷺ compared a faithful believer to the evergreen date palm.",
+      "fullStoryBn": "একদিন সাহাবীদের মজলিসে খেজুরের কচি শাঁস খেতে খেতে রাসূলুল্লাহ ﷺ এক মজার প্রশ্ন করলেন: 'গাছের মধ্যে এমন একটি গাছ আছে যার পাতা ঝরে না—এবং সেটি ঠিক একজন মুসলিমের মতো! বলো তো সেটি কোন গাছ?' বড় বড় সাহাবীরা মরুভূমির নানা গাছের নাম ভাবতে লাগলেন। ছোট্ট বালক আবদুল্লাহ ইবনে উমর (রা.) মনে মনে ঠিকই বুঝেছিলেন সেটি খেজুর গাছ, কিন্তু আবু বকর ও উমর (রা.)-এর মতো বয়োজ্যেষ্ঠদের সম্মানে চুপ ছিলেন। শেষে নবীজি ﷺ বললেন: 'সেটি হলো খেজুর গাছ!' পরে পিতা উমর (রা.) শুনলে বলেছিলেন—'বাবা, তুমি তখন বললে আমার কাছে লাল উটের চেয়েও আনন্দদায়ক হতো!' (সহিহ বুখারি ৬১, ৬২)।",
+      "fullStoryEn": "Seated among his Companions eating palm pith, the Prophet ﷺ asked a riddle: 'Among trees is one whose leaves never fall, and it resembles the Muslim! Tell me what it is!' While senior Companions named desert trees, young Abdullah ibn Umar (RA) immediately thought 'The date palm!' yet stayed silent out of respect for his elders. When the Prophet ﷺ revealed 'It is the date palm!', his proud father Umar (RA) told him he wished he had spoken up (Bukhari 61, 62).",
+      "lengthType": "short",
+      "arabicOriginalText": "مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ",
+      "translationBn": "পবিত্র কালেমা ও উত্তম কথার উপমা হলো এক পবিত্র বৃক্ষের মতো—যার শিকড় সুদৃঢ় এবং শাখা-প্রশাখা আকাশে বিস্তৃত!",
+      "translationEn": "A good word is like a good tree, whose root is firmly fixed and its branches reach into the sky!",
+      "narratorName": "আবদুল্লাহ ইবনে উমর (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি ও আল-কুরআন",
+      "hadithNumber": "সহিহ বুখারি ৬১, ৬২, ৪৬৯৮; সহিহ মুসলিম ২৮১১",
+      "hadithAuthenticity": "মুত্তাফাকুন আলাইহি (সহিহ বুখারি ও মুসলিম)",
+      "quranSurah": "সূরা ইবরাহিম (১৪:২৪-২৫)",
+      "quranAyahReference": "১৪:২৪-২৫",
+      "lessonsBn": [
+        "খেজুর গাছের পাতা, ফল, ছায়া, ডাল—সবই যেমন মানুষের উপকারে আসে, মুমিনের জীবনও তেমন সবার জন্য কল্যাণকর হওয়া উচিত।",
+        "বড়দের প্রতি আদব ও শ্রদ্ধা রাখা ইসলামের সুন্নাহ, আর সন্তানদের জ্ঞানের চর্চায় উৎসাহ দেওয়া পিতামাতার দায়িত্ব।",
+        "কুরআন ১৪:২৪ অনুযায়ী পবিত্র কালেমা ও ভালো কথা সব ঋতুতে ফল দান করে।"
+      ],
+      "lessonsEn": [
+        "Like the date palm whose shade, fruit, and fibers all serve humanity, a believer brings benefit everywhere.",
+        "Respect for elders combined with encouraging young minds is a prophetic tradition.",
+        "Rooted faith and kind words yield perennial fruit across every season of life (Quran 14:24)."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 14:24-25; Sahih al-Bukhari 61, 62, 4698; Sahih Muslim 2811",
+      "pages": [
+        {
+          "pageTitleBn": "১. খেজুরের মজলিসে নবীজির ﷺ বুদ্ধিদীপ্ত প্রশ্ন ও বালকের প্রজ্ঞা",
+          "pageTitleEn": "1. The Prophet's Riddle & Young Ibn Umar's Respectful Silence",
+          "continuityBn": "সূচনা: আবদুল্লাহ ইবনে উমর (রা.) বর্ণিত সহিহ বুখারি ৬১ ও ৬২",
+          "continuityEn": "Opening: Teaching deeply through lively curiosity",
+          "contentBn": "একবার নবীজির ﷺ সামনে খেজুর গাছের নরম শাঁস (জুম্মার) আনা হলো। তিনি সাহাবীদের চিন্তাশক্তি জাগাতে বললেন: 'বলো তো—এমন একটি গাছ আছে যার পাতা কখনো ঝরে না, এবং এর উপমা হলো একজন প্রকৃত মুসলিমের মতো! সেটি কোন গাছ?' বড়রা মরুভূমির অজানা গাছের কথা ভাবছিলেন। কনিষ্ঠতম আবদুল্লাহ ইবনে উমর (রা.) বুঝতে পারলেন উত্তরটি হলো 'খেজুর গাছ', কিন্তু মজলিসে আবু বকর (রা.) ও বাবা উমর (রা.) চুপ আছেন দেখে আদবের খাতিরে তিনিও নীরব রইলেন (সহিহ বুখারি ৬১, ৬২)।",
+          "contentEn": "Enjoying palm hearts together, the Prophet ﷺ asked: 'There is a tree whose leaves do not fall, and it is like the Muslim! What tree is it?' While elders racked their minds over distant desert trees, young Ibn Umar (RA) recognized it at once as the date palm right beside them—yet held his tongue out of respect for Abu Bakr and Umar (RA) (Bukhari 61, 62)."
+        },
+        {
+          "pageTitleBn": "২. মুমিনের সর্বাবস্থার উপকারিতা ও সমাপনী শিক্ষা",
+          "pageTitleEn": "2. Bearing Fruit in Every Season & Closing Lesson",
+          "continuityBn": "পৃষ্ঠা ১-এর উত্তর প্রকাশের পর কেন মুমিন খেজুর গাছের মতো",
+          "continuityEn": "Continuing from Page 1: Rooted in faith, offering shade and sweetness to all",
+          "contentBn": "সাহাবীরা জানতে চাইলে নবীজি ﷺ হেসে বললেন: 'হিয়ান নাখলাহ—সেটি হলো খেজুর গাছ!' পরে উমর (রা.) ছেলের মনের কথা শুনে বলেছিলেন—তুমি বললে আমি মহাখুশি হতাম!\n\nখেজুর গাছ যেমন সারা বছর সবুজ থাকে এবং এর ফল, ছায়া, পাতা ও কাণ্ড সবই মানুষের উপকারে লাগে—তেমনি মুমিনের অন্তরে ঈমানের শিকড় দৃঢ় থাকলে তার কথা, কাজ ও উপস্থিতি সবসময় মানুষের জন্য মিষ্টি ফল ও শীতল ছায়া হয়ে থাকে (সূরা ইবরাহিম ১৪:২৪)।",
+          "contentEn": "Smiling, the Prophet ﷺ answered: 'It is the date palm!' Just as the palm stays evergreen and gives sweet fruit, cool shade, and useful fibers year-round, a believer firmly rooted in Tawhid brings sweetness, shelter, and benefit to everyone they meet (Quran 14:24)."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_visiting_sick_charity",
+      "categoryCode": "islamic_lessons",
+      "storyNumber": 9,
+      "titleBn": "অসুস্থের সেবা ও ক্ষুধার্তকে অন্নদান: আল্লাহর কাছে পুণ্য পাওয়ার সহজ পথ",
+      "titleEn": "Visiting the Sick & Feeding the Hungry: Finding Allah's Care",
+      "descriptionBn": "হাদিসে কুদসি: 'আমি অসুস্থ ছিলাম, ক্ষুধার্ত ছিলাম, তৃষ্ণার্ত ছিলাম—তুমি আমার খোঁজ নিলে না!' মানবসেবার সর্বোচ্চ মর্যাদা (সহিহ মুসলিম)।",
+      "descriptionEn": "A breathtaking Hadith Qudsi teaching that serving the sick, hungry, and thirsty is where a believer finds Allah's pleasure waiting (Muslim 2569).",
+      "introBn": "মানুষ আল্লাহর নৈকট্য খুঁজতে অনেক দূরে যায়—অথচ মানবতার সেবার মাঝেই যে আল্লাহ তাঁর সন্তুষ্টি ও নৈকট্য রেখেছেন, তা সহিহ মুসলিমের এই হাদিসে স্পষ্ট।",
+      "introEn": "In Sahih Muslim (2569), Allah reminds humanity with unforgettable imagery where His reward awaits: beside the sick, the hungry, and the thirsty.",
+      "fullStoryBn": "আবু হুরায়রা (রা.) বর্ণনা করেন, নবীজি ﷺ বলেছেন: কিয়ামতের দিন আল্লাহ বলবেন—'হে আদম সন্তান! আমি অসুস্থ ছিলাম কিন্তু তুমি আমাকে দেখতে যাওনি!' বান্দা অবাক হয়ে বলবে: 'হে রব! আপনি তো বিশ্বজগতের প্রতিপালক—আপনি কীভাবে অসুস্থ হবেন?' আল্লাহ বলবেন: 'তুমি কি জানতে না আমার অমুক বান্দা অসুস্থ ছিল, অথচ তুমি তাকে দেখতে যাওনি? তুমি তাকে দেখতে গেলে সেখানেই আমাকে (আমার রহমত ও সওয়াব) পেতে!' একইভাবে বলবেন—'আমি তোমার কাছে খাবার ও পানি চেয়েছিলাম, তুমি দাওনি! অমুক ক্ষুধার্ত ও তৃষ্ণার্তকে খাওয়ালে আমার কাছেই তার প্রতিদান পেতে!' (সহিহ মুসলিম ২৫৬৯)।",
+      "fullStoryEn": "The Prophet ﷺ narrated Allah addressing a servant on Judgment Day: 'O son of Adam, I fell sick and you did not visit Me!' Astonished, he asks: 'How could I visit You when You are Lord of the worlds?' Allah replies: 'Did you not know My servant so-and-so fell sick, yet you did not visit him? Had you visited him, you would have found Me with him!'—repeating the exact lesson for feeding the hungry and giving water to the thirsty (Muslim 2569).",
+      "lengthType": "short",
+      "arabicOriginalText": "أَمَا عَلِمْتَ أَنَّكَ لَوْ عُدْتَهُ لَوَجَدْتَنِي عِنْدَهُ",
+      "translationBn": "তুমি কি জানতে না—তুমি যদি ওই অসুস্থ বান্দাকে দেখতে যেতে, তবে সেখানেই (তাঁর পাশেই) আমাকে পেতে!",
+      "translationEn": "Did you not know that had you visited him, you would have found Me there with him?",
+      "narratorName": "আবু হুরায়রা (রা.)",
+      "referenceBook": "সহিহ মুসলিম",
+      "hadithNumber": "সহিহ মুসলিম ২৫৬৯",
+      "hadithAuthenticity": "সহিহ (হাদিসে কুদসি, সহিহ মুসলিম)",
+      "lessonsBn": [
+        "অসুস্থ আত্মীয়, প্রতিবেশী বা সহকর্মীর খোঁজ নেওয়া ও দেখতে যাওয়া সরাসরি আল্লাহর সন্তুষ্টির পথ।",
+        "অভাবী ও ক্ষুধার্তকে খাদ্য এবং তৃষ্ণার্তকে পানি পান করানো আল্লাহর দরবারে সঞ্চিত হয়।",
+        "নামের ইবাদতের পাশাপাশি মানবতার সেবা ছাড়া দ্বীনদারি অপূর্ণ।"
+      ],
+      "lessonsEn": [
+        "Visiting the sick brings you directly into Allah's mercy and nearness.",
+        "Feeding the hungry and quenching the thirsty is saved directly with Allah.",
+        "Devotion to Allah shines brightest through compassion to His creation."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih Muslim 2569",
+      "pages": [
+        {
+          "pageTitleBn": "১. 'আমি অসুস্থ ছিলাম — তুমি দেখতে যাওনি!'",
+          "pageTitleEn": "1. 'I Fell Sick & You Did Not Visit Me!'",
+          "continuityBn": "সূচনা: আবু হুরায়রা (রা.) বর্ণিত সহিহ মুসলিম ২৫৬৯ (হাদিসে কুদসি)",
+          "continuityEn": "Opening: Allah honoring His vulnerable servants",
+          "contentBn": "রাসূলুল্লাহ ﷺ বলেছেন, কিয়ামতের দিন মহামহিম আল্লাহ জিজ্ঞেস করবেন: 'হে আদম সন্তান! আমি অসুস্থ হয়েছিলাম, কিন্তু তুমি আমাকে দেখতে আসোনি!' বান্দা বিস্মিত হয়ে বলবে: 'হে আমার রব! আপনি তো সমগ্র সৃষ্টিজগতের রব—আমি আপনাকে কীভাবে দেখতে যাব?' আল্লাহ বলবেন: 'তুমি কি জানতে না আমার অমুক বান্দা অসুস্থ হয়ে পড়েছিল, তবুও তুমি তাকে দেখতে যাওনি? তুমি কি জানতে না—তুমি তাকে দেখতে গেলে আমাকেই তার কাছে (সাহায্য ও সওয়াবরূপে) পেতে!' (সহিহ মুসলিম ২৫৬৯)।",
+          "contentEn": "The Prophet ﷺ narrated Allah saying on Judgment Day: 'O son of Adam, I fell ill and you did not visit Me!' 'My Lord, how could I visit You when You are Lord of the worlds?' 'Did you not know My servant so-and-so fell ill yet you did not visit him? Did you not know that had you visited him, you would have found Me with him?' (Muslim 2569)."
+        },
+        {
+          "pageTitleBn": "২. ক্ষুধার্তের খাবার, তৃষ্ণার্তের পানি ও সমাপনী শিক্ষা",
+          "pageTitleEn": "2. Hunger, Thirst & Serving Humanity for Allah's Sake",
+          "continuityBn": "পৃষ্ঠা ১-এর পর খাবার ও পানির দুটি প্রশ্নের মাধ্যমে সম্পূর্ণ শিক্ষা",
+          "continuityEn": "Continuing from Page 1: Turning daily kindness into direct worship",
+          "contentBn": "এরপর আল্লাহ একইভাবে বলবেন: 'আমি তোমার কাছে খাবার চেয়েছিলাম, তুমি খাওয়াওনি!—অমুক ক্ষুধার্ত বান্দা চেয়েছিল, তাকে খাওয়ালে আমার কাছেই তা পেতে!' এবং বলবেন: 'আমি তোমার কাছে পানি চেয়েছিলাম, তুমি পান করাওনি!—অমুক তৃষ্ণার্তকে পানি দিলে আমার কাছেই তার প্রতিদান পেতে!' (সহিহ মুসলিম ২৫৬৯)।\n\nঅসহায় মানুষের পাশে দাঁড়ানো কোনো সাধারণ সমাজসেবা নয়—এটি সরাসরি আল্লাহর সন্তুষ্টি লাভের রাজপথ!",
+          "contentEn": "In identical words, Allah asks about the hungry neighbor left unfed and the thirsty stranger denied water—promising: 'Had you fed him or given him to drink, you would have found that reward stored right with Me!' (Muslim 2569). Caring for vulnerable people is direct worship."
+        }
+      ]
+    },
+    {
+      "storyId": "lesson_modesty_and_faith",
+      "categoryCode": "islamic_lessons",
+      "storyNumber": 10,
+      "titleBn": "হায়া বা লজ্জাশীলতা: ঈমানের সৌন্দর্য ও ইসলামের মূল চরিত্র",
+      "titleEn": "Haya (Modesty & Shame): The Distinct Character of Islam",
+      "descriptionBn": "'প্রতিটি দ্বীনের নিজস্ব চরিত্র আছে, আর ইসলামের মূল চরিত্র হলো হায়া (লজ্জাশীলতা)' — এবং হায়া কেবল কল্যাণই বয়ে আনে (সহিহ বুখারি ও ইবনে মাজাহ)।",
+      "descriptionEn": "'Every religion has a distinct character, and the character of Islam is Haya'—bringing nothing except goodness (Bukhari 6117, Muslim 37, Ibn Majah 4181).",
+      "introBn": "পোশাক, কথা, দৃষ্টি এবং অন্তরের পবিত্রতার মূল রক্ষাকবচ হলো 'হায়া' (লজ্জাশীলতা)—যা ছাড়া ঈমান পূর্ণ হয় না।",
+      "introEn": "Haya encompasses far more than shyness: it is moral dignity, modesty, and awareness of Allah that protects every virtue.",
+      "fullStoryBn": "একবার নবী করীম ﷺ এক আনসার সাহাবীর পাশ দিয়ে যাওয়ার সময় দেখলেন তিনি তাঁর ভাইকে অতিরিক্ত লজ্জাশীলতার জন্য তিরস্কার করছেন। নবীজি ﷺ সাথে সাথে থামিয়ে বললেন: 'তাঁকে ছেড়ে দাও! কারণ হায়া (লজ্জাশীলতা) হলো ঈমানের অঙ্গ!' (সহিহ বুখারি ২৪, ৬১১৮)। ইমরান ইবনে হুসাইন (রা.) বর্ণিত হাদিসে নবীজি ﷺ বলেন: 'হায়া কেবল কল্যাণই বয়ে আনে!' (সহিহ বুখারি ৬১১৭, মুসলিম ৩৭)। আর আনাস (রা.) থেকে বর্ণিত: 'প্রতিটি দ্বীনের নিজস্ব একটি স্বভাব-চরিত্র আছে, আর ইসলামের মূল চরিত্র হলো হায়া!' (ইবনে মাজাহ ৪১৮১, সহিহ)।",
+      "fullStoryEn": "Hearing an Ansari rebuke his brother for being overly modest, the Prophet ﷺ stopped him immediately: 'Leave him, for modesty (Haya) is part of faith!' (Bukhari 24, 6118). Confirming elsewhere that 'Haya brings nothing except goodness!' (Bukhari 6117, Muslim 37) and 'Every religion has an innate character, and the character of Islam is Haya!' (Ibn Majah 4181), he placed dignity at the heart of belief.",
+      "lengthType": "short",
+      "arabicOriginalText": "الْحَيَاءُ لَا يَأْتِي إِلَّا بِخَيْرٍ",
+      "translationBn": "হায়া বা লজ্জাশীলতা কেবল কল্যাণ ছাড়া আর কিছুই বয়ে আনে না!",
+      "translationEn": "Modesty (Haya) brings nothing except goodness!",
+      "narratorName": "ইমরান ইবনে হুসাইন, ইবনে উমর ও আনাস (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি, সহিহ মুসলিম ও ইবনে মাজাহ",
+      "hadithNumber": "সহিহ বুখারি ২৪, ৬১১৭, ৬১১৮; মুসলিম ৩৭; ইবনে মাজাহ ৪১৮১",
+      "hadithAuthenticity": "মুত্তাফাকুন আলাইহি ও সহিহ",
+      "lessonsBn": [
+        "আল্লাহ আমাদের দেখছেন—এই অনুভূতি থেকে পাপ কাজ করতে লজ্জাবোধ করাই আসল হায়া।",
+        "কথায়, পোশাকে, আচরণে ও অনলাইন উপস্থিতিতে শালীনতা বজায় রাখা।",
+        "তবে দ্বীনি মাসআলা জানা বা হকের কথা বলার ক্ষেত্রে অহেতুক জড়তা নয়, বরং প্রাজ্ঞ আদব রাখা।"
+      ],
+      "lessonsEn": [
+        "Real Haya begins with feeling shy before Allah from committing wrong in secret.",
+        "Uphold dignity and modesty in speech, dress, and online conduct.",
+        "Modesty protects every virtue while still asking respectfully to learn Islam."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 24, 6117, 6118; Sahih Muslim 37; Sunan Ibn Majah 4181",
+      "pages": [
+        {
+          "pageTitleBn": "১. 'তাঁকে ছেড়ে দাও—হায়া তো ঈমানের অংশ!'",
+          "pageTitleEn": "1. 'Leave Him—Haya Is Part of Faith!'",
+          "continuityBn": "সূচনা: আবদুল্লাহ ইবনে উমর (রা.) বর্ণিত সহিহ বুখারি ২৪ ও ৬১১৮",
+          "continuityEn": "Opening: Defending modesty as strength, never weakness",
+          "contentBn": "একদিন রাসূলুল্লাহ ﷺ এক আনসার সাহাবীর পাশ দিয়ে যাচ্ছিলেন; তিনি শুনলেন ওই সাহাবী তাঁর ভাইকে অতিরিক্ত লাজুক হওয়ার কারণে তিরস্কার করছেন! নবীজি ﷺ থেমে গেলেন এবং বললেন: 'দা‘হু, ফাইন্নাল হায়াআ মিনাল ঈমান—তাঁকে ছেড়ে দাও! নিশ্চয়ই লজ্জাশীলতা ঈমানেরই একটি শাখা!' (সহিহ বুখারি ২৪, ৬১১৮)। আবার ইমরান ইবনে হুসাইন (রা.) বর্ণিত হাদিসে বলেন: 'আল-হায়াউ লা ইয়া‘তি ইল্লা বিখায়র—হায়া কেবল কল্যাণই বয়ে আনে!' (সহিহ বুখারি ৬১১৭)।",
+          "contentEn": "Passing an Ansari who criticized his brother for being too modest, the Prophet ﷺ stepped in gently: 'Leave him, for modesty (Haya) belongs to faith!' (Bukhari 24, 6118)—later reinforcing: 'Haya brings nothing except pure goodness!' (Bukhari 6117)."
+        },
+        {
+          "pageTitleBn": "২. ইসলামের মূল চরিত্র ও প্রকৃত লজ্জাশীলতার অর্থ",
+          "pageTitleEn": "2. 'The Character of Islam Is Haya' & Closing Lesson",
+          "continuityBn": "পৃষ্ঠা ১-এর পর হায়া বলতে কী বোঝায়—পোশাক, ভাষা ও অন্তরের শালীনতা",
+          "continuityEn": "Continuing from Page 1: Ibn Majah 4181—inner shield against indecency",
+          "contentBn": "নবী করীম ﷺ আরও বলেছেন: 'প্রতিটি দ্বীনের একটি নিজস্ব চরিত্র রয়েছে, আর ইসলামের মূল চরিত্র হলো হায়া!' (ইবনে মাজাহ ৪১৮১, সহিহ)। প্রকৃত হায়া মানে ভীতু হয়ে থাকা নয়—বরং আল্লাহর সামনে পাপ করতে লজ্জাবোধ করা, শালীন পোশাক ও ভাষা ব্যবহার করা এবং অন্যায় থেকে নিজেকে বাঁচিয়ে রাখা। আর যে মানুষের মধ্যে কোনো লজ্জা থাকে না, সে যা ইচ্ছা তা-ই করতে পারে (সহিহ বুখারি ৬১২০)! তাই হায়াই ঈমানের সেরা পাহারাদার।",
+          "contentEn": "'Every religion has a distinct character, and the character of Islam is Haya!' (Ibn Majah 4181). True Haya is not timidity in truth—it is moral dignity before Allah that guards modesty in clothing, speech, and private choices, reminding us: once shame fades, nothing restrains sin (Bukhari 6120)."
+        }
+      ]
+    }
+  ]
+}

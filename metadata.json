@@ -1,0 +1,6 @@
+{
+  "name": "ইসলাম শিক্ষা",
+  "description": "সহিহ ইসলামিক শিক্ষা, আল-কুরআন, নামাজের সময়সূচি, ওজু ও নামাজ গাইড, ইসলামিক গল্প ও হাদিস, দোয়া, তাসবিহ ও কিবলা কম্পাস সমৃদ্ধ সম্পূর্ণ ইসলামিক অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

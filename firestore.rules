@@ -1,0 +1,332 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Hardened Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        ('email_verified' in request.auth.token &&
+         'email' in request.auth.token &&
+         request.auth.token.email_verified == true &&
+         request.auth.token.email == 'nskskkskssd@gmail.com') ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // 3. Entity Validators
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100 &&
+             (!('email' in data) || data.email == null || (data.email is string && data.email.size() <= 200)) &&
+             data.appLanguage is string && data.appLanguage.size() >= 1 && data.appLanguage.size() <= 20 &&
+             data.lastActiveAt is timestamp && data.lastActiveAt <= request.time &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidAdminRecord(data, adminUid) {
+      return data.adminUid is string && data.adminUid == adminUid &&
+             data.email is string && data.email.size() >= 3 && data.email.size() <= 200 &&
+             data.addedBy is string && data.addedBy.size() >= 1 && data.addedBy.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidCloudHadith(data) {
+      return data.categoryKey is string &&
+             data.categoryKey in ['fasting', 'prayer', 'quran', 'character', 'charity', 'dhikr'] &&
+             data.arabic is string && data.arabic.size() >= 1 && data.arabic.size() <= 4000 &&
+             data.translationBn is string && data.translationBn.size() >= 1 && data.translationBn.size() <= 4000 &&
+             data.translationEn is string && data.translationEn.size() >= 1 && data.translationEn.size() <= 4000 &&
+             data.narratorBn is string && data.narratorBn.size() >= 1 && data.narratorBn.size() <= 300 &&
+             data.narratorEn is string && data.narratorEn.size() >= 1 && data.narratorEn.size() <= 300 &&
+             data.reference is string && data.reference.size() >= 1 && data.reference.size() <= 300 &&
+             data.verificationCode is string &&
+             data.verificationCode in ['verified', 'pending_review', 'needs_correction', 'unverified'] &&
+             data.active is bool &&
+             data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidCloudStatus(data) {
+      return data.titleBn is string && data.titleBn.size() >= 1 && data.titleBn.size() <= 300 &&
+             data.titleEn is string && data.titleEn.size() <= 300 &&
+             data.bodyBn is string && data.bodyBn.size() >= 1 && data.bodyBn.size() <= 4000 &&
+             data.bodyEn is string && data.bodyEn.size() <= 4000 &&
+             data.arabicText is string && data.arabicText.size() <= 2000 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 60 &&
+             data.reference is string && data.reference.size() <= 300 &&
+             data.active is bool &&
+             data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidCloudSponsor(data) {
+      return data.sponsorName is string && data.sponsorName.size() >= 1 && data.sponsorName.size() <= 120 &&
+             data.titleBn is string && data.titleBn.size() >= 1 && data.titleBn.size() <= 200 &&
+             data.titleEn is string && data.titleEn.size() <= 200 &&
+             data.descriptionBn is string && data.descriptionBn.size() >= 1 && data.descriptionBn.size() <= 600 &&
+             data.descriptionEn is string && data.descriptionEn.size() <= 600 &&
+             data.ctaLabelBn is string && data.ctaLabelBn.size() >= 1 && data.ctaLabelBn.size() <= 60 &&
+             data.ctaLabelEn is string && data.ctaLabelEn.size() <= 60 &&
+             data.targetUrl is string && data.targetUrl.size() <= 500 &&
+             (data.targetUrl == '' || data.targetUrl.matches('^https://.*')) &&
+             data.placement is string && data.placement in ['home', 'hadith', 'status'] &&
+             data.active is bool &&
+             data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidCloudNotification(data) {
+      return data.titleBn is string && data.titleBn.size() >= 1 && data.titleBn.size() <= 200 &&
+             data.titleEn is string && data.titleEn.size() <= 200 &&
+             data.bodyBn is string && data.bodyBn.size() >= 1 && data.bodyBn.size() <= 1000 &&
+             data.bodyEn is string && data.bodyEn.size() <= 1000 &&
+             data.category is string && data.category in ['ramadan', 'prayer', 'hadith', 'general'] &&
+             data.active is bool &&
+             data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidAppConfig(data) {
+      return data.announcementBn is string && data.announcementBn.size() <= 1000 &&
+             data.announcementEn is string && data.announcementEn.size() <= 1000 &&
+             data.announcementEnabled is bool &&
+             (!('sponsorBannerEnabled' in data) || data.sponsorBannerEnabled is bool) &&
+             data.featuredStatusBn is string && data.featuredStatusBn.size() <= 500 &&
+             data.featuredStatusEn is string && data.featuredStatusEn.size() <= 500 &&
+             data.supportEmail is string && data.supportEmail.size() <= 200 &&
+             data.updatedBy is string && data.updatedBy.size() >= 1 && data.updatedBy.size() <= 128 &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    // 4. Collection Rules
+
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       isOwner(userId) &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().keys().hasAll(['userId', 'displayName', 'appLanguage', 'lastActiveAt', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'displayName', 'email', 'appLanguage', 'lastActiveAt', 'createdAt', 'updatedAt']) &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       (isAdmin() || isOwner(userId)) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'appLanguage', 'lastActiveAt', 'updatedAt']);
+
+      allow delete: if isAdmin() && isValidId(userId);
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && (request.auth.uid == adminUid || isAdmin());
+      allow list: if isAdmin();
+
+      allow create: if isAdmin() &&
+                       isValidId(adminUid) &&
+                       incoming().addedBy == request.auth.uid &&
+                       incoming().keys().hasAll(['adminUid', 'email', 'addedBy', 'createdAt']) &&
+                       incoming().keys().hasOnly(['adminUid', 'email', 'addedBy', 'createdAt']) &&
+                       isValidAdminRecord(incoming(), adminUid);
+
+      allow update: if isAdmin() &&
+                       isValidId(adminUid) &&
+                       incoming().adminUid == existing().adminUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidAdminRecord(incoming(), adminUid) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['email', 'addedBy']);
+
+      allow delete: if isAdmin() && isValidId(adminUid);
+    }
+
+    match /cloud_hadiths/{hadithId} {
+      allow get: if isAdmin() || (isSignedIn() && isValidId(hadithId) && existing().active == true);
+      allow list: if isAdmin() || (isSignedIn() && resource.data.active == true);
+
+      allow create: if isAdmin() &&
+                       isValidId(hadithId) &&
+                       incoming().createdBy == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'categoryKey', 'arabic', 'translationBn', 'translationEn',
+                         'narratorBn', 'narratorEn', 'reference', 'verificationCode',
+                         'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'categoryKey', 'arabic', 'translationBn', 'translationEn',
+                         'narratorBn', 'narratorEn', 'reference', 'verificationCode',
+                         'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCloudHadith(incoming());
+
+      allow update: if isAdmin() &&
+                       isValidId(hadithId) &&
+                       isValidCloudHadith(incoming()) &&
+                       incoming().createdBy == existing().createdBy &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'categoryKey', 'arabic', 'translationBn', 'translationEn',
+                         'narratorBn', 'narratorEn', 'reference', 'verificationCode',
+                         'active', 'updatedAt'
+                       ]);
+
+      allow delete: if isAdmin() && isValidId(hadithId);
+    }
+
+    match /cloud_statuses/{statusId} {
+      allow get: if isAdmin() || (isSignedIn() && isValidId(statusId) && existing().active == true);
+      allow list: if isAdmin() || (isSignedIn() && resource.data.active == true);
+
+      allow create: if isAdmin() &&
+                       isValidId(statusId) &&
+                       incoming().createdBy == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'arabicText',
+                         'category', 'reference', 'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'arabicText',
+                         'category', 'reference', 'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCloudStatus(incoming());
+
+      allow update: if isAdmin() &&
+                       isValidId(statusId) &&
+                       isValidCloudStatus(incoming()) &&
+                       incoming().createdBy == existing().createdBy &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'arabicText',
+                         'category', 'reference', 'active', 'updatedAt'
+                       ]);
+
+      allow delete: if isAdmin() && isValidId(statusId);
+    }
+
+    match /cloud_sponsors/{sponsorId} {
+      allow get: if isAdmin() || (isSignedIn() && isValidId(sponsorId) && existing().active == true);
+      allow list: if isAdmin() || (isSignedIn() && resource.data.active == true);
+
+      allow create: if isAdmin() &&
+                       isValidId(sponsorId) &&
+                       incoming().createdBy == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'sponsorName', 'titleBn', 'titleEn', 'descriptionBn', 'descriptionEn',
+                         'ctaLabelBn', 'ctaLabelEn', 'targetUrl', 'placement', 'active',
+                         'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'sponsorName', 'titleBn', 'titleEn', 'descriptionBn', 'descriptionEn',
+                         'ctaLabelBn', 'ctaLabelEn', 'targetUrl', 'placement', 'active',
+                         'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCloudSponsor(incoming());
+
+      allow update: if isAdmin() &&
+                       isValidId(sponsorId) &&
+                       isValidCloudSponsor(incoming()) &&
+                       incoming().createdBy == existing().createdBy &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'sponsorName', 'titleBn', 'titleEn', 'descriptionBn', 'descriptionEn',
+                         'ctaLabelBn', 'ctaLabelEn', 'targetUrl', 'placement', 'active', 'updatedAt'
+                       ]);
+
+      allow delete: if isAdmin() && isValidId(sponsorId);
+    }
+
+    match /cloud_notifications/{notifId} {
+      allow get: if isAdmin() || (isSignedIn() && isValidId(notifId) && existing().active == true);
+      allow list: if isAdmin() || (isSignedIn() && resource.data.active == true);
+
+      allow create: if isAdmin() &&
+                       isValidId(notifId) &&
+                       incoming().createdBy == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'category',
+                         'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'category',
+                         'active', 'createdBy', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCloudNotification(incoming());
+
+      allow update: if isAdmin() &&
+                       isValidId(notifId) &&
+                       isValidCloudNotification(incoming()) &&
+                       incoming().createdBy == existing().createdBy &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'titleBn', 'titleEn', 'bodyBn', 'bodyEn', 'category', 'active', 'updatedAt'
+                       ]);
+
+      allow delete: if isAdmin() && isValidId(notifId);
+    }
+
+    match /app_config/{configId} {
+      allow get: if isSignedIn() && configId == 'main';
+      allow list: if isAdmin();
+
+      allow create: if isAdmin() &&
+                       configId == 'main' &&
+                       incoming().updatedBy == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'announcementBn', 'announcementEn', 'announcementEnabled',
+                         'featuredStatusBn', 'featuredStatusEn', 'supportEmail',
+                         'updatedBy', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'announcementBn', 'announcementEn', 'announcementEnabled', 'sponsorBannerEnabled',
+                         'featuredStatusBn', 'featuredStatusEn', 'supportEmail',
+                         'updatedBy', 'updatedAt'
+                       ]) &&
+                       isValidAppConfig(incoming());
+
+      allow update: if isAdmin() &&
+                       configId == 'main' &&
+                       incoming().updatedBy == request.auth.uid &&
+                       isValidAppConfig(incoming()) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'announcementBn', 'announcementEn', 'announcementEnabled', 'sponsorBannerEnabled',
+                         'featuredStatusBn', 'featuredStatusEn', 'supportEmail',
+                         'updatedBy', 'updatedAt'
+                       ]);
+
+      allow delete: if false;
+    }
+  }
+}

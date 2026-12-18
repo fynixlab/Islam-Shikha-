@@ -1,0 +1,267 @@
+{
+  "packId": "02_seerah_part5",
+  "pageOverrides": [
+    {
+      "storyId": "seerah_hudaybiyyah",
+      "lengthType": "long",
+      "pages": [
+        {
+          "pageTitleBn": "১. নবীজির ﷺ সত্য স্বপ্ন: কাবা প্রাঙ্গণে নিরাপদ ওমরাহর দর্শন",
+          "pageTitleEn": "1. The True Dream of Entering Makkah in Peace",
+          "continuityBn": "সূচনা: ৬ষ্ঠ হিজরিতে মক্কায় শান্তিপূর্ণ ওমরাহ সফরের প্রেক্ষাপট",
+          "continuityEn": "Opening: Six years after Hijrah, a prophetic dream sparks longing for Makkah",
+          "contentBn": "মদিনায় হিজরতের পর ছয় বছর কেটে গেছে; মুহাজির সাহাবীদের হৃদয়ে জন্মভূমি মক্কা ও পবিত্র কাবা শরিফ দেখার আকুল তৃষ্ণা। ৬ষ্ঠ হিজরির জিলকদ মাসে রাসূলুল্লাহ ﷺ এক সত্য স্বপ্ন দেখলেন—তিনি এবং তাঁর সাহাবীগণ নিরাপদে ও নির্ভয়ে মাথা মুণ্ডন ও চুল ছোট করে মসজিদুল হারামে প্রবেশ করছেন (সূরা আল-ফাতহ ৪৮:২৭)।\n\nনবীদের স্বপ্ন ওহীসম—তাই তিনি সমগ্র মদিনায় ওমরাহ সফরের আহ্বান জানালেন।",
+          "contentEn": "Six years after migrating from Makkah, homesick believers longed to behold the Sacred House again. In Dhu al-Qi'dah of 6 AH, the Prophet ﷺ saw a true dream in which he and his Companions entered Masjid al-Haram peacefully, heads shaved and hair shortened (Quran 48:27). Knowing prophetic visions come true, he announced an expedition for Umrah."
+        },
+        {
+          "pageTitleBn": "২. যুদ্ধের নয়, শান্তির সাজ: ১,৪০০ সাহাবীর ইহরাম ও কোরবানির উট",
+          "pageTitleEn": "2. 1,400 Pilgrims in Ihram Without Armor of War",
+          "continuityBn": "পৃষ্ঠা ১-এর ঘোষণার পর মক্কার পথে শান্তিপূর্ণ যাত্রা শুরু",
+          "continuityEn": "Continuing from Page 1: Setting out strictly as peaceful pilgrims",
+          "contentBn": "মক্কার কুরাইশদের স্পষ্ট বার্তা দেওয়ার জন্য যে মুসলিমরা যুদ্ধ করতে আসছে না, নবীজি ﷺ জুল-হুলাইফা নামক স্থানে গিয়ে ইহরামের সাদা কাপড় পরিধান করলেন এবং ৭০টি কোরবানির উটের গলায় চিহ্ন (ক্বালাদা) ঝুলিয়ে দিলেন। কোনো যুদ্ধের বর্ম বা ঢাল ছাড়াই মাত্র কোষবদ্ধ ভ্রমণ-তলোয়ার নিয়ে ১,৪০০ সাহাবী 'লাব্বাইক আল্লাহুম্মা লাব্বাইক' ধ্বনিতে মক্কার দিকে রওনা হলেন (সহিহ বুখারি ২৭৩১, ৪১৫০)।",
+          "contentEn": "To leave zero doubt that his mission was peaceful worship, the Prophet ﷺ entered Ihram at Dhu al-Hulayfah, garlanded seventy sacrificial camels, and forbade war armor—carrying only sheathed travel swords. Fourteen hundred Companions marched northward chanting Labbayk (Bukhari 2731, 4150)."
+        },
+        {
+          "pageTitleBn": "৩. উসফানে সংবাদ: খালিদ ইবনুল ওয়ালিদের অশ্বারোহী দলের অবরোধ",
+          "pageTitleEn": "3. News at Usfan: Quraysh Dispatches Cavalry to Block the Road",
+          "continuityBn": "পৃষ্ঠা ২-এর শান্তিপূর্ণ কাফেলার খবরে মক্কায় কুরাইশের উদ্ধত প্রতিক্রিয়া",
+          "continuityEn": "Continuing from Page 2: Quraysh reacts with hostility to unarmed pilgrims",
+          "contentBn": "খুযাআ গোত্রের এক সংবাদদাতা (বিশর ইবনে সুফিয়ান) এসে জানাল—কুরাইশরা ইহরামধারীদের কাবা প্রবেশ আটকাতে প্রতিজ্ঞাবদ্ধ হয়েছে! তারা বাঘের চামড়া পরে শপথ নিয়েছে এবং খালিদ ইবনুল ওয়ালিদের নেতৃত্বে ২০০ অশ্বারোহী সৈন্য 'কুরা‘উল গামীম'-এ ওঁৎ পেতে আছে (সহিহ বুখারি ২৭৩১)।\n\nনবীজি ﷺ গভীর বেদনায় বললেন: 'হায় কুরাইশ! যুদ্ধ তাদেরকে গ্রাস করে ফেলেছে; তারা আমাকে ও অন্যান্য আরবদের মাঝে পথ ছেড়ে দিলে তাদের কী ক্ষতি হতো!'",
+          "contentEn": "Near Usfan, a scout reported that Quraysh refused entry at all costs, swearing oaths and sending Khalid ibn al-Walid ahead with two hundred cavalry to Kura al-Ghamim (Bukhari 2731). Grieved by their stubbornness, the Prophet ﷺ exclaimed: 'Woe to Quraysh! War has devoured them—what harm if they left me alone with the Arabs?'"
+        },
+        {
+          "pageTitleBn": "৪. রক্তপাত এড়াতে দুর্গম গিরিপথ দিয়ে হুদায়বিয়ার প্রান্তরে যাত্রা",
+          "pageTitleEn": "4. Taking a Rugged Pass to Avoid Bloodshed",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর খালিদ ইবনুল ওয়ালিদের মুখোমুখি সংঘর্ষ এড়ানোর প্রজ্ঞা",
+          "continuityEn": "Continuing from Page 3: Steering around enemy cavalry toward Makkah's border",
+          "contentBn": "আসলাম গোত্রের এক পথপ্রদর্শককে ডেকে নবীজি ﷺ বললেন: 'আমাদের এমন কোনো দুর্গম পথে নিয়ে চলো যেন তাদের অশ্বারোহীর সাথে সংঘর্ষ না হয়।' গাইড রাতের অন্ধকারে পাথুরে ও কণ্টকাকীর্ণ দুর্গম গিরিপথ (সানিয়্যাতুল মুরার) দিয়ে নিয়ে গেলে সকালে খালিদ ইবনুল ওয়ালিদ ধুলো উড়তে দেখে হতভম্ব হয়ে দ্রুত মক্কায় ফিরে খবর দিলেন!\n\nকাফেলা মক্কার হারামের ঠিক সীমান্তে 'হুদায়বিয়া' উপত্যকায় এসে পৌঁছল।",
+          "contentEn": "Seeking peace over clash, the Prophet ﷺ asked a guide to lead them around Khalid's patrol through rocky, thorny mountain trails at night. At dawn Khalid saw the pilgrims' dust already behind him and raced back to warn Makkah, as the Muslims arrived at Hudaybiyyah on the Sacred Sanctuary's edge."
+        },
+        {
+          "pageTitleBn": "৫. কাসওয়া উটনির বসে পড়া: 'হাতি থামানো সত্তাই একে থামিয়েছেন!'",
+          "pageTitleEn": "5. Al-Qaswa Kneels: 'The Same Power That Halted the Elephant'",
+          "continuityBn": "পৃষ্ঠা ৪-এ হুদায়বিয়ার প্রবেশমুখে হঠাৎ উটনির থেমে যাওয়া",
+          "continuityEn": "Continuing from Page 4: A divine halt right outside Makkah",
+          "contentBn": "হুদায়বিয়ার উপকণ্ঠে পৌঁছাতেই নবীজি ﷺ-এর উটনি 'আল-কাসওয়া' হঠাৎ মাটিতে বসে পড়ল! সাহাবীরা 'হাল, হাল' বলে ওঠানোর চেষ্টা করলে নবীজি ﷺ বললেন: 'কাসওয়া অবাধ্য হয়নি, আর এটা তার স্বভাবও নয়; বরং যে মহান সত্তা আবরাহার হাতিকে মক্কায় প্রবেশ থেকে থামিয়ে দিয়েছিলেন, তিনিই একে থামিয়ে দিয়েছেন!'\n\nঅতঃপর তিনি ঘোষণা করলেন: 'আজ কুরাইশরা আমার কাছে আত্মীয়তা ও পবিত্রতা রক্ষার যেকোনো শান্তির শর্ত চাইবে, আমি তা-ই মেনে নেব!' (সহিহ বুখারি ২৭৩১)।",
+          "contentEn": "At Hudaybiyyah's border, the Prophet's ﷺ camel Al-Qaswa suddenly knelt and refused to rise. When people muttered she was stubborn, he explained: 'Al-Qaswa is not stubborn—the One who held back the Elephant of Abrahah holds her back! By Allah, whatever plan Quraysh proposes today honoring sacred ties, I will grant it to them!' (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "৬. পানিশূন্য কূপে নবীজির ﷺ তীর ও ১,৪০০ মানুষের পানির মুজিযা",
+          "pageTitleEn": "6. Dry Well Gushes Water for 1,400 Pilgrims",
+          "continuityBn": "পৃষ্ঠা ৫-এ হুদায়বিয়ায় তাঁবু গাড়ার পর তীব্র পানির সংকট",
+          "continuityEn": "Continuing from Page 5: Settling down at Hudaybiyyah amid severe thirst",
+          "contentBn": "হুদায়বিয়ায় নেমেই তীব্র পিপাসায় কাফেলা কাতর হয়ে পড়ে; সেখানে ছিল প্রায় শুকনো এক নামমাত্র কূপ ('ছামাদ')। সাহাবীরা অভিযোগ করলে নবীজি ﷺ তাঁর তূণ থেকে একটি তীর বের করে কূপের তলদেশে পুঁতে দিতে বললেন এবং কুলি করে দোয়া করলেন (সহিহ বুখারি ৩৫৭৬, ৪১৫০)।\n\nমুহূর্তের মধ্যেই কূপের তলদেশ থেকে স্বচ্ছ পানির ফোয়ারা উথলে উঠল—এত প্রাচুর্য ছিল যে ১,৪০০ সাহাবী ও সমস্ত উট-ঘোড়া পরিতৃপ্ত হয়ে পান করার পরও কূপটি কানায় কানায় ভরে ছিল!",
+          "contentEn": "Thirst gripped the camp beside a nearly bone-dry well. Drawing an arrow from his quiver, the Prophet ﷺ ordered it planted in the well-bed. Immediately—as Al-Bara (RA) and Jabir (RA) testified in Sahih al-Bukhari (3576, 4150)—fresh water gushed forth generously until all 1,400 men and every animal drank their fill."
+        },
+        {
+          "pageTitleBn": "৭. বুদাইল ও মিকরাযের মাধ্যমে কুরাইশের সাথে প্রাথমিক কূটনীতি",
+          "pageTitleEn": "7. First Envoys: Budayl ibn Warqa Meets the Prophet ﷺ",
+          "continuityBn": "পৃষ্ঠা ৬-এর পর কুরাইশের মিত্র গোত্রগুলোর মধ্যস্থতার প্রচেষ্টা",
+          "continuityEn": "Continuing from Page 6: Envoys arrive to gauge the Muslims' true intent",
+          "contentBn": "খুযাআ গোত্রের নেতা বুদাইল ইবনে ওয়ারকা এসে নবীজি ﷺ-এর কাছে কুরাইশের যুদ্ধংদেহী প্রস্তুতির কথা জানালেন। নবীজি ﷺ স্পষ্ট বললেন: 'আমরা কারো সাথে যুদ্ধ করতে আসিনি; আমরা কেবল বায়তুল্লাহর জিয়ারত ও ওমরাহ করতে এসেছি! কুরাইশ যুদ্ধের কারণে দুর্বল হয়ে পড়েছে; চাইলে তারা নির্দিষ্ট সময়ের জন্য সন্ধি করুক—আমি বিশ্ববাসীর সাথে দাওয়াতের কাজে ব্যস্ত থাকব। আর তারা যুদ্ধ চাইলে, আমার প্রাণ যাঁর হাতে তাঁর কসম, শেষ রক্তবিন্দু পর্যন্ত লড়ব!'\n\nবুদাইল মক্কায় ফিরে এ বার্তা পৌঁছালেও উগ্র কুরাইশ যুবকরা তা শুনতে চাইল না (সহিহ বুখারি ২৭৩১)।",
+          "contentEn": "Budayl ibn Warqa of the Khuza'ah approached to verify their purpose. The Prophet ﷺ clarified plainly: 'We have not come to fight anyone—only to perform Umrah! Quraysh has been exhausted by war; if they wish, I will grant a truce so they stand aside while I convey my message to humanity.' Budayl carried this peaceful offer back to Makkah (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "৮. উরওয়া ইবনে মাসউদের বিস্ময়: 'কিসরা-কায়সারের দরবারেও এমন ভালোবাসা দেখিনি!'",
+          "pageTitleEn": "8. Urwah ibn Mas'ud Amazed by the Companions' Love",
+          "continuityBn": "পৃষ্ঠা ৭-এ বুদাইলের পর তায়েফের প্রবীণ কূটনীতিক উরওয়ার আগমন",
+          "continuityEn": "Continuing from Page 7: Quraysh sends a shrewd negotiator to observe camp morale",
+          "contentBn": "এরপর তায়েফের বিচক্ষণ নেতা উরওয়া ইবনে মাসউদ কুরাইশের দূত হয়ে এলেন। আলাপের মাঝে তিনি আরব রীতিতে নবীজি ﷺ-এর দাড়ি স্পর্শ করতে গেলে পাশে দাঁড়ানো মুগীরা ইবনে শু‘বা (রা.—তাঁর নিজেরই ভাতিজা!) তলোয়ারের খাপ দিয়ে হাত সরিয়ে ধমক দেন (সহিহ বুখারি ২৭৩১)।\n\nউরওয়া নীরবে পর্যবেক্ষণ করে গেলেন—সাহাবীরা নবীজি ﷺ-এর ওজুর পানিটুকুও মাটিতে পড়তে না দিয়ে হাতে লুফে নিচ্ছেন এবং কথা বললে দৃষ্টি অবনত রাখেন! ফিরে গিয়ে তিনি কুরাইশকে বললেন: 'হে জাতি! আমি কিসরা, কায়সার ও নাজাশীর দরবারে গিয়েছি; কিন্তু মুহাম্মাদ ﷺ-এর সাথীরা তাঁকে যতটা ভালোবাসে ও সম্মান করে, কোনো রাজাকে কেউ তা করে না! এরা কখনো তাঁকে একা ফেলে পিছু হটবে না!'",
+          "contentEn": "Next arrived seasoned statesman Urwah ibn Mas'ud. While negotiating, whenever he reached to touch the Prophet's ﷺ beard in traditional familiarity, his own nephew Al-Mughirah (RA) tapped his hand away with a scabbard! Returning awestruck, Urwah reported to Quraysh: 'I have visited the courts of Khosrow, Caesar, and the Negus—never have I seen followers love and honor a leader like Muhammad's companions! They will never surrender him!' (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "৯. উসমান (রা.)-কে দূত হিসেবে প্রেরণ ও মৃত্যুর গুজব",
+          "pageTitleEn": "9. Uthman (RA) Sent to Makkah & Rumor of His Martyrdom",
+          "continuityBn": "পৃষ্ঠা ৮-এ উরওয়ার পর নবীজি ﷺ কর্তৃক কুরাইশের কাছে নিজস্ব দূত প্রেরণ",
+          "continuityEn": "Continuing from Page 8: Prophet sends Uthman ibn Affan (RA) to speak directly",
+          "contentBn": "নবীজি ﷺ নিজ পক্ষ থেকে শান্তির স্পষ্ট বার্তা দিয়ে সম্ভ্রান্ত ও আত্মীয়-সম্বন্ধযুক্ত সাহাবী হযরত উসমান ইবনে আফফান (রা.)-কে মক্কায় পাঠালেন। মক্কায় আবু সুফিয়ান ও নেতারা ওমরাহর অনুমতি না দিলেও ব্যক্তিগতভাবে উসমান (রা.)-কে তাওয়াফ করতে বলল—কিন্তু তিনি তা ঘৃণাভরে প্রত্যাখ্যান করলেন: 'রাসূলুল্লাহ ﷺ তাওয়াফ না করা পর্যন্ত আমি তাওয়াফ করব না!'\n\nএদিকে কুরাইশ উসমান (রা.)-কে তিন দিন আটকে রাখলে হুদায়বিয়ার শিবিরে গুজব ছড়িয়ে পড়ে যে কুরাইশরা দূত উসমানকে শহীদ করে ফেলেছে!",
+          "contentEn": "Next, the Prophet ﷺ sent Uthman ibn Affan (RA)—respected among Quraysh—to reassure Makkah's elders of their peaceful pilgrimage. Offered permission to perform Tawaf alone, Uthman nobly refused: 'I will not circle the House until Allah's Messenger does!' When Quraysh detained Uthman for three days, chilling rumors reached Hudaybiyyah that Uthman had been assassinated."
+        },
+        {
+          "pageTitleBn": "১০. বাবলা গাছের নিচে 'বাই‘আতুর রিদওয়ান': মৃত্যুর শপথ ও আল্লাহর সন্তুষ্টি",
+          "pageTitleEn": "10. Bay'at ar-Ridwan: Pledge Under the Tree",
+          "continuityBn": "পৃষ্ঠা ৯-এ উসমান (রা.)-এর শাহাদাতের সংবাদে শিবিরের চরম প্রতিক্রিয়া",
+          "continuityEn": "Continuing from Page 9: Refusing to retreat after an envoy's rumored murder",
+          "contentBn": "দূতের রক্ত বৃথা যেতে পারে না—তাই নবীজি ﷺ একটি বাবলা (সামুরাহ) গাছের নিচে বসে ১,৪০০ সাহাবীকে যুদ্ধ ও অবিচলতার শপথ (বাই‘আত) নিতে আহ্বান জানালেন। সবার আগে আবু সিনান আসাদী (রা.) এবং সমস্ত সাহাবী—মাত্র একজনের ব্যতিক্রম ছাড়া—বীরদর্পে হাতে হাত রেখে শপথ করলেন যে পলায়ন করবেন না (সহিহ বুখারি ২৯৫৮, ৪১৬৯)।\n\nউসমান (রা.) অনুপস্থিত থাকায় নবীজি ﷺ নিজের বাম হাতকে ডান হাতের ওপর রেখে বললেন: 'এটি উসমানের পক্ষ থেকে বাই‘আত!' আল্লাহ তাআলা কুরআনে চিরন্তন সনদ দিলেন: 'নিশ্চয়ই আল্লাহ মুমিনদের ওপর সন্তুষ্ট হয়েছেন, যখন তারা গাছের নিচে আপনার হাতে বাই‘আত করছিল!' (সূরা আল-ফাতহ ৪৮:১৮)।",
+          "contentEn": "Refusing to retreat calmly if an envoy were murdered, the Prophet ﷺ sat beneath an acacia tree calling every believer to pledge absolute loyalty unto death. All fourteen hundred Companions pledged enthusiastically (Bukhari 2958, 4169), and the Prophet ﷺ placed his own left hand in his right saying: 'This is on behalf of Uthman!' Quran 48:18 immortalized their resolve: 'Certainly was Allah pleased with the believers when they pledged allegiance to you under the tree.'"
+        },
+        {
+          "pageTitleBn": "১১. কুরাইশের ভীত হয়ে সুহাইল ইবনে আমরকে সন্ধির জন্য পাঠানো",
+          "pageTitleEn": "11. Quraysh Sends Suhayl ibn Amr to Seek Peace",
+          "continuityBn": "পৃষ্ঠা ১০-এর বাই‘আতুর রিদওয়ানের খবরে মক্কায় আতঙ্ক ও উসমান (রা.)-এর মুক্তি",
+          "continuityEn": "Continuing from Page 10: Fear of Muslim unity forces Quraysh back to talks",
+          "contentBn": "১,৪০০ সাহাবীর মৃত্যুর শপথের খবর মক্কায় পৌঁছা মাত্র কুরাইশ নেতৃত্বের বুকে কাঁপন ধরে যায়! তারা দ্রুত উসমান (রা.)-কে ছেড়ে দেয় এবং বিচক্ষণ বাগ্মী সুহাইল ইবনে আমরকে সন্ধি করতে পাঠায়।\n\nদূর থেকে সুহাইলকে এগিয়ে আসতে দেখেই নবীজি ﷺ সুলক্ষণ-স্বরূপ বললেন: 'সাহুলা আমরুকুম—তোমাদের কাজ সহজ হয়ে গেছে (সুহাইল মানেই সহজ)!' (সহিহ বুখারি ২৭৩১)।",
+          "contentEn": "News of the Muslims' fearless pledge shook Makkah. Quraysh swiftly released Uthman (RA) safely and sent sharp negotiator Suhayl ibn Amr to draft a peace treaty. Seeing Suhayl approach, the Prophet ﷺ remarked optimistically: 'Suhayl—your affair has been made easy (Sahl)!' (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "১২. 'বিসমিল্লাহ' ও 'মুহাম্মাদুর রাসূলুল্লাহ' মুছে দেওয়ার কঠিন ধৈর্য পরীক্ষা",
+          "pageTitleEn": "12. Patience at the Writing Table: Erasing 'Rasulullah'",
+          "continuityBn": "পৃষ্ঠা ১১-এ সুহাইলের আগমনের পর চুক্তির খসড়া লেখার উত্তেজনাকর মুহূর্ত",
+          "continuityEn": "Continuing from Page 11: Drafting the text with Ali (RA) as scribe",
+          "contentBn": "নবীজি ﷺ আলী (রা.)-কে লিখতে বললেন: 'বিসমিল্লাহির রাহমানির রাহীম।' সুহাইল আপত্তি করে বলল: 'রাহমান কী আমি চিনি না! আগের মতো লেখো—বিসমিকাল্লাহুম্মা।' সাহাবীরা ক্ষুব্ধ হলেও নবীজি ﷺ বললেন: 'লিখো—বিসমিকাল্লাহুম্মা।' এরপর বললেন: 'লেখো—এটি এমন চুক্তি যা মুহাম্মাদুর রাসূলুল্লাহ ও সুহাইল...'\n\nসুহাইল আবার বাধা দিয়ে বলল: 'আমরা যদি আপনাকে রাসূলুল্লাহ মানতাম তবে কাবা থেকে ফেরাতাম না ও যুদ্ধ করতাম না! লেখো—মুহাম্মাদ ইবনে আবদুল্লাহ!' আলী (রা.) ভালোবাসা ও শ্রদ্ধায় 'রাসূলুল্লাহ' শব্দটি মুছতে পারলেন না; তখন নবীজি ﷺ আলীকে শব্দটির জায়গা দেখিয়ে দিতে বলে নিজেই নিজ হাতে 'রাসূলুল্লাহ' মুছে 'মুহাম্মাদ ইবনে আবদুল্লাহ' লেখালেন! (সহিহ বুখারি ২৭০০, ৩১৮৪)।",
+          "contentEn": "Sitting with Ali (RA) to draft the pact, Suhayl objected first to 'Ar-Rahman,' insisting on the traditional Makkan opening 'BismikAllahumma'—which the Prophet ﷺ calmly accepted. Next, Suhayl rejected writing 'Muhammad, Messenger of Allah': 'Had we accepted you as Messenger, we would not have fought you! Write Muhammad ibn Abdullah.' When heartbroken Ali (RA) could not bring himself to erase the sacred title, the Prophet ﷺ asked Ali to point to the words and erased them with his own hand (Bukhari 2700, 3184)."
+        },
+        {
+          "pageTitleBn": "১৩. হুদায়বিয়ার সন্ধির চারটি কঠিন শর্ত",
+          "pageTitleEn": "13. Four Apparent Concessions in the Treaty of Hudaybiyyah",
+          "continuityBn": "পৃষ্ঠা ১২-এর শিরোনাম লেখার পর মূল শর্তাবলি চূড়ান্ত করা",
+          "continuityEn": "Continuing from Page 12: What terms Suhayl insisted upon",
+          "contentBn": "সাহাবীদের চোখে আপাতদৃষ্টিতে কঠিন মনে হলেও নবীজি ﷺ চারটি ঐতিহাসিক শর্ত মেনে নিলেন: ১. আগামী ১০ বছর উভয় পক্ষের মধ্যে সম্পূর্ণ যুদ্ধবিরতি থাকবে; ২. এ বছর মুসলিমরা কাবায় না ঢুকেই মদিনায় ফিরে যাবে—তবে আগামী বছর তারা নিরাপদে ৩ দিন মক্কায় থেকে ওমরাহ করতে পারবে;\n\n৩. মক্কা থেকে কোনো ব্যক্তি (অভিভাবকের অনুমতি ছাড়া মুসলিম হয়ে) মদিনায় পালিয়ে এলে তাকে ফেরত পাঠাতে হবে, কিন্তু মদিনা থেকে কেউ মক্কায় চলে গেলে তাকে ফেরত দেওয়া হবে না; এবং ৪. আরবের যেকোনো গোত্র স্বাধীনভাবে নবীজি ﷺ অথবা কুরাইশের মিত্রে পরিণত হতে পারবে (সহিহ বুখারি ২৭৩১)।",
+          "contentEn": "To stunned Companions, four terms sounded completely one-sided: (1) ten years of full truce; (2) Muslims must turn back this year without visiting the Ka'bah, returning peacefully next year for three days; (3) any Makkan convert fleeing to Madinah without a guardian's consent must be returned, whereas a Muslim defecting to Makkah would not be returned; and (4) outside tribes may freely ally with either side (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "১৪. আবু জান্দাল (রা.)-এর শিকল-বাঁধা আগমন ও হৃদয়বিদারক পরীক্ষা",
+          "pageTitleEn": "14. Abu Jandal (RA) Arrives in Chains at the Final Hour",
+          "continuityBn": "পৃষ্ঠা ১৩-এর শর্ত লেখা শেষ হতে না হতেই হঠাৎ বেদনাময় দৃশ্য",
+          "continuityEn": "Continuing from Page 13: Just before ink dried, Suhayl's own Muslim son stumbles in",
+          "contentBn": "চুক্তিপত্রে শেষ কালিও তখনো শুকায়নি—এমন সময় পায়ে লোহার শিকল পরা ও নির্যাতনে জর্জরিত অবস্থায় সুহাইলেরই আপন মুসলিম পুত্র 'আবু জান্দাল' (রা.) মক্কার কারাগার ভেঙে মুসলিম শিবিরে এসে আছড়ে পড়লেন!\n\nসুহাইল ধমক দিয়ে বলল: 'হে মুহাম্মাদ! আমাদের মধ্যে ফয়সালা হওয়া প্রথম শর্ত অনুযায়ী একেই আগে আমার হাতে ফেরত দিন!' সাহাবীরা চোখের পানিতে অস্থির হয়ে উঠলেন। নবীজি ﷺ জানালেন চুক্তি সম্পন্ন হয়ে গেছে—তাই তিনি ওয়াদা ভাঙতে পারবেন না; বরং আবু জান্দালকে সান্ত্বনা দিলেন: 'সবর করো ও সওয়াবের আশা রাখো; নিশ্চয়ই আল্লাহ তোমার ও তোমার মতো অসহায়দের জন্য মুক্তির পথ করে দেবেন!' (সহিহ বুখারি ২৭৩১)।",
+          "contentEn": "Before the ink even dried, Suhayl's own persecuted Muslim son, Abu Jandal (RA), dragged himself into camp in iron chains seeking refuge! Suhayl instantly pointed to the newly agreed clause demanding his return. Grieved but unbending in integrity, the Prophet ﷺ honored the treaty and comforted him gently: 'Be patient, O Abu Jandal—surely Allah will grant you and other oppressed believers relief and a way out!' (Bukhari 2731)."
+        },
+        {
+          "pageTitleBn": "১৫. উমর (রা.)-এর অস্থির প্রশ্ন ও আবু বকর (রা.)-এর হুবহু উত্তর",
+          "pageTitleEn": "15. Umar's Agonized Questions & Abu Bakr's Identical Answer",
+          "continuityBn": "পৃষ্ঠা ১৪-এ আবু জান্দালকে ফিরিয়ে দেওয়ার কষ্ট দেখে উমর (রা.)-এর আর্তনাদ",
+          "continuityEn": "Continuing from Page 14: Why this looked like defeat to the most passionate believers",
+          "contentBn": "শিকল-বাঁধা আবু জান্দালকে ফিরে যেতে দেখে উমর ইবনুল খাত্তাব (রা.) সহ্য করতে না পেরে নবীজি ﷺ-এর কাছে ছুটে এসে বললেন: 'আপনি কি আল্লাহর সত্য নবী নন? আমরা কি হকের ওপর এবং শত্রুরা কি বাতিলের ওপর নয়? তাহলে আমরা আমাদের দ্বীনের ব্যাপারে এমন অপমান কেন মেনে নিচ্ছি!'\n\nনবীজি ﷺ বললেন: 'নিশ্চয়ই আমি আল্লাহর রাসূল; আমি তাঁর নাফরমানি করছি না—তিনিই আমাকে সাহায্য করবেন!' তবুও উমর (রা.) স্থির হতে না পেরে আবু বকর (রা.)-এর কাছে গিয়ে একই প্রশ্ন করলেন—এবং আশ্চর্যের বিষয়, নবীজির ﷺ সাথে পরামর্শ না করেই আবু বকর (রা.) শব্দে শব্দে নবীজির মতোই একই উত্তর দিলেন! (সহিহ বুখারি ২৭৩১, ৩১৮২)।",
+          "contentEn": "Crushed at watching Abu Jandal led away in chains, Umar (RA) hurried to the Prophet ﷺ crying: 'Are you not truly Allah's Messenger? Are we not upon truth? Then why accept humiliation in our religion?' Calmly he replied: 'I am indeed Allah's Messenger; I never disobey Him, and He is my Helper!' Still restless, Umar asked Abu Bakr (RA) the exact same questions—and received word-for-word the exact same answer! (Bukhari 2731, 3182)."
+        },
+        {
+          "pageTitleBn": "১৬. উম্মে সালামাহ (রা.)-এর অমূল্য পরামর্শে কঠিন মুহূর্তের সমাধান",
+          "pageTitleEn": "16. Umm Salamah's (RA) Golden Counsel Leads by Example",
+          "continuityBn": "পৃষ্ঠা ১৫-এর পর সন্ধি সম্পন্ন হওয়ায় সাহাবীদের কোরবানি ও মাথা মুণ্ডনের নির্দেশ",
+          "continuityEn": "Continuing from Page 15: How wise counsel rescued the camp from silent paralysis",
+          "contentBn": "সন্ধি স্বাক্ষরিত হওয়ার পর নবীজি ﷺ ঘোষণা করলেন: 'ওঠো! এখানেই তোমাদের কোরবানি করো এবং মাথা মুণ্ডন করে ইহরাম খোলো।' কিন্তু হতাশা ও দুঃখে কোনো সাহাবীই যেন নড়তে পারছিলেন না—তিনবার বলার পরও কেউ উঠলেন না!\n\nমনঃক্ষুণ্ণ হয়ে নবীজি ﷺ তাঁবুতে ফিরে উম্মুল মুমিনীন উম্মে সালামাহ (রা.)-কে তা জানালেন। বুদ্ধিমতী উম্মে সালামাহ (রা.) বললেন: 'হে আল্লাহর নবী! আপনি কাউকে একটি কথাও না বলে সরাসরি বাইরে গিয়ে নিজে আপনার কোরবানির উট জবাই করুন এবং নাপিত ডেকে আপনার মাথা মুণ্ডন করুন!' নবীজি ﷺ তাই করা মাত্রই সাহাবীরা হুড়মুড় করে উঠে পড়ে এত দ্রুত কোরবানি ও চুল কাটা শুরু করলেন যে একে অপরকে আহত করার উপক্রম হয়েছিল! (সহিহ বুখারি ২৭৩১-২৭৩২)।",
+          "contentEn": "Treaty sealed, the Prophet ﷺ instructed: 'Rise, slaughter your sacrificial animals and shave your heads!' Heartbroken at leaving Makkah unseen, not a single Companion moved—even after three calls! Entering his tent distressed, he consulted Umm Salamah (RA), who advised wisely: 'Do not speak another word to them—simply go out, offer your sacrifice yourself, and summon your barber!' The instant they watched him do so, Companions rushed together so eagerly they nearly nicked each other shaving! (Bukhari 2731-2732)."
+        },
+        {
+          "pageTitleBn": "১৭. ফেরার পথে 'সূরা আল-ফাতহ' নাজিল: 'ইন্না ফাতাহনা লাকা ফাতহান মুবীনা'",
+          "pageTitleEn": "17. Surah al-Fath Revealed: 'Indeed We Have Given You a Clear Victory!'",
+          "continuityBn": "পৃষ্ঠা ১৬-এর পর হুদায়বিয়া থেকে মদিনার পথে ফিরতে ফিরতে আসমানী ঘোষণা",
+          "continuityEn": "Continuing from Page 16: Allah declares the 'concession' an undeniable triumph",
+          "contentBn": "হুদায়বিয়া থেকে মদিনার পথে ফেরার সময় কুদাইদ বা আসফানের কাছে আকাশ থেকে নাজিল হলো পুরো 'সূরা আল-ফাতহ' (৪৮): 'ইন্না ফাতাহনা লাকা ফাতহান মুবীনা—নিশ্চয়ই আমি আপনাকে দান করেছি এক সুস্পষ্ট বিজয়!' (সূরা ৪৮:১)।\n\nউমর (রা.)-কে ডেকে নবীজি ﷺ এই আয়াত পড়ে শোনালে তিনি বিস্ময়ে বললেন: 'হে আল্লাহর রাসূল! এটাই কি বিজয়?' নবীজি ﷺ বললেন: 'হ্যাঁ!' পরবর্তীতে উমর (রা.) নিজের সেই দিনটির তাড়াহুড়ার প্রায়শ্চিত্তের জন্য আজীবন বহু রোজা, সদকা ও নফল ইবাদত করতেন (সহিহ বুখারি ২৭৩১, ৪১৭৭)।",
+          "contentEn": "Riding back toward Madinah, Surah al-Fath descended upon the Prophet ﷺ: 'Indeed, We have given you a clear victory!' (Quran 48:1). Summoning Umar (RA) immediately, Umar asked in awe: 'Is THIS the victory, O Messenger of Allah?' 'Yes!' he beamed—and Umar later offered extra fasts and charity all his life seeking forgiveness for ever questioning that day (Bukhari 2731, 4177)."
+        },
+        {
+          "pageTitleBn": "১৮. মুশরিক নারীদের হিজরত ও সুরাহ আল-মুমতাহিনার বিধান",
+          "pageTitleEn": "18. Surah al-Mumtahanah Protects Female Emigrants",
+          "continuityBn": "পৃষ্ঠা ১৭-এর পর মদিনায় ফেরার পর এক বাস্তব আইনি পরীক্ষা",
+          "continuityEn": "Continuing from Page 17: Handling Makkan women seeking asylum in Madinah",
+          "contentBn": "হুদায়বিয়ার চুক্তিতে লেখা ছিল কোনো 'পুরুষ' (রাজুল) অভিভাবকের অনুমতি ছাড়া মদিনায় এলে ফিরিয়ে দেওয়া হবে। এরপর মক্কা থেকে উম্মে কুলসুম বিনতে উকবা (রা.)সহ মুমিন নারীরা পালিয়ে মদিনায় চলে এলে কুরাইশরা তাদেরও ফেরত চাইল।\n\nতখন আল্লাহ তাআলা সূরা আল-মুমতাহিনাহ (৬০:১০) নাজিল করে মুমিন নারীদের পরীক্ষা নিয়ে তাঁদের সত্যিকার মুমিনা প্রমাণিত হলে আর কাফিরদের হাতে ফেরত দিতে নিষেধ করলেন (শুধু মোহরানা ফিরিয়ে দেওয়ার বিধান দিয়ে)—যা সহিহ বুখারিতে (২৭১১-২৭১২) সংরক্ষিত আছে।",
+          "contentEn": "When Makkan women such as Umm Kulthum bint Uqbah (RA) fled to Madinah seeking faith, Quraysh demanded their extradition too. Quran 60:10 intervened, instructing Muslims to examine migrating women's sincerity and strictly forbidding sending believing women back to disbelievers—returning only dowries (Bukhari 2711-2712)."
+        },
+        {
+          "pageTitleBn": "১৯. আবু বাসীর (রা.)-এর নাটকীয় মুক্তি ও কুরাইশের নিজের থেকেই শর্ত বাতিলের অনুরোধ!",
+          "pageTitleEn": "19. Abu Basir's Escape Forces Quraysh to Beg Cancellation of the Clause",
+          "continuityBn": "পৃষ্ঠা ১৮-এর পাশাপাশি তৃতীয় শর্ত (পলাতকদের ফেরত) কীভাবে কুরাইশের জন্যই বুমেরাং হলো",
+          "continuityEn": "Continuing from Page 18: How the 'harsher' clause unraveled in Allah's wisdom",
+          "contentBn": "চুক্তি অনুযায়ী মক্কা থেকে আবু বাসীর (রা.) মদিনায় পালিয়ে এলে নবীজি ﷺ ওয়াদা রক্ষার্থে তাঁকে কুরাইশের দুই প্রহরীর হাতে ফিরিয়ে দিলেন। পথে 'জুল-হুলাইফা'য় আবু বাসীর (রা.) কৌশলে এক প্রহরীর তলোয়ার ছিনিয়ে নিজের আত্মরক্ষায় একজনকে হত্যা করেন ও অন্যজন পালিয়ে মদিনায় চলে আসে!\n\nমদিনায় থাকা নিরাপদ নয় বুঝে আবু বাসীর (রা.) লোহিত সাগরের উপকূলীয় 'আল-ঈস' অঞ্চলে আশ্রয় নিলেন। ধীরে ধীরে আবু জান্দাল (রা.)সহ প্রায় ৭০ জন মক্কার নির্যাতিত মুসলিম সেখানে জড়ো হয়ে কুরাইশের সিরিয়ার বাণিজ্য পথ পুরোপুরি অবরুদ্ধ করে দিলেন! উপায়ন্তর না দেখে কুরাইশ নিজেরাই নবীজি ﷺ-এর কাছে মিনতি করে ওই ফেরত পাঠানোর শর্তটি বাতিল করতে বাধ্য হলো! (সহিহ বুখারি ২৭৩১-২৭৩২)।",
+          "contentEn": "When Abu Basir (RA) escaped to Madinah, the Prophet ﷺ faithfully honored the pact and handed him back to two Quraysh guards. On the road, defending himself, Abu Basir overpowered his captors and camped on the Red Sea coast at Al-Is—soon joined by Abu Jandal (RA) and dozens of Makkan escapees who choked Quraysh's Syrian trade! Within months Quraysh themselves begged the Prophet ﷺ to cancel that extradition clause and admit the believers into Madinah (Bukhari 2731-2732)!"
+        },
+        {
+          "pageTitleBn": "২০. খালিদ ইবনুল ওয়ালিদ ও আমর ইবনুল আস (রা.)-এর ইসলাম গ্রহণ",
+          "pageTitleEn": "20. Islam's Greatest Strategists Embrace Faith During Peace",
+          "continuityBn": "পৃষ্ঠা ১৯-এর ১০ বছরের যুদ্ধবিরতি খুলে দেওয়া শান্তির জোয়ার",
+          "continuityEn": "Continuing from Page 19: How peaceful dialogue transformed hearts across Arabia",
+          "contentBn": "হুদায়বিয়ার আগে ছিল কেবল যুদ্ধ আর উত্তেজনা—মানুষ কুরআন শোনার সুযোগই পেত না। সন্ধির মাধ্যমে যুদ্ধ থামায় মদিনা ও মক্কার মানুষ স্বাধীনভাবে মেলামেশা, বাণিজ্য ও ইসলাম নিয়ে আলোচনা শুরু করল।\n\nএই শান্তির পরিবেশেই কুরাইশের শ্রেষ্ঠ দুই সমরনায়ক ও কূটনীতিক—খালিদ ইবনুল ওয়ালিদ (রা.) এবং আমর ইবনুল আস (রা.)—নিজেরা বিবেকবুদ্ধি দিয়ে চিন্তা করে মদিনায় গিয়ে স্বেচ্ছায় ইসলাম গ্রহণ করলেন! এবং উহুদ-হুদায়বিয়ায় মুসলিমদের পথ রোধ করা খালিদ (রা.) পরিণত হলেন 'সাইফুল্লাহ' (আল্লাহর তলোয়ার)-এ!",
+          "contentEn": "Before Hudaybiyyah, endless war blocked open conversation; once peace prevailed, Arab tribes mingled freely in Madinah and heard the Quran firsthand. In this calm atmosphere, Quraysh's sharpest minds—Khalid ibn al-Walid and Amr ibn al-As (RA)—voluntarily rode to Madinah to accept Islam, turning past adversaries into the Ummah's greatest champions."
+        },
+        {
+          "pageTitleBn": "২১. বিশ্বনেতাদের প্রতি নবীজির ﷺ চিঠি: হিরাক্লিয়াস, কিসরা ও নাজাশী",
+          "pageTitleEn": "21. Letters Sent to World Emperors During the Truce",
+          "continuityBn": "পৃষ্ঠা ২০-এর পাশাপাশি কুরাইশের সাথে সন্ধির পর আন্তর্জাতিক দাওয়াত",
+          "continuityEn": "Continuing from Page 20: Taking Islam beyond Arabia once Makkah's front fell quiet",
+          "contentBn": "দক্ষিণ দিক (মক্কা) ১০ বছরের জন্য শান্ত ও নিরাপদ হওয়ায় নবীজি ﷺ এবার রুপার আংটি ('মুহাম্মাদুর রাসূলুল্লাহ' খোদাইকৃত) তৈরি করে বিশ্বসম্রাটদের কাছে ইসলামের দাওয়াতপত্র পাঠালেন (সহিহ বুখারি ৭, ২৯৪০)।\n\nরোম সম্রাট হিরাক্লিয়াসের কাছে আবু সুফিয়ানের সেই বিখ্যাত সাক্ষাৎকার ও সত্য স্বীকার (বুখারি ৭), পারস্য সম্রাট কিসরার দম্ভ ও চিঠি ছিঁড়ে ফেলা, আর মিসরের মুকাওকিস ও আবিসিনিয়ার নাজাশীর সম্মান প্রদর্শন—সবই সম্ভব হয়েছিল হুদায়বিয়ার কৌশলগত শান্তির কারণে!",
+          "contentEn": "With Makkah's front stabilized by truce, the Prophet ﷺ engraved a silver seal ('Muhammad Rasul Allah') and dispatched envoys to world rulers—Heraclius of Rome (Bukhari 7), Khosrow of Persia, Al-Muqawqis of Egypt, and the Negus—lifting Islam from a regional struggle into a global message."
+        },
+        {
+          "pageTitleBn": "২২. উমরাতুল ক্বাযা (৭ম হিজরি): ২,০০০ সাহাবীসহ বীরদর্পে কাবায় প্রবেশ",
+          "pageTitleEn": "22. Fulfilled Dream (7 AH): Returning to Makkah 2,000 Strong",
+          "continuityBn": "পৃষ্ঠা ২১-এর এক বছর পর চুক্তির শর্ত অনুযায়ী শান্তিপূর্ণ ওমরাহ পালন",
+          "continuityEn": "Continuing from Page 21: Next year's triumphant three-day Umrah",
+          "contentBn": "ঠিক এক বছর পর ৭ম হিজরির জিলকদে চুক্তি অনুযায়ী নবীজি ﷺ ২,০০০ সাহাবীসহ মক্কায় প্রবেশ করলেন। মুশরিকরা পাহাড়ের চূড়ায় উঠে দেখতে লাগল—কাবা প্রাঙ্গণে ধ্বনিত হচ্ছে 'লাব্বাইক' আর নবীজি ﷺ-এর নেতৃত্বে সাহাবীরা তাওয়াফে 'রমল' (বীরোচিত পদচারণা) করে দেখাচ্ছেন যে মুসলিমরা দুর্বল নয় (সহিহ বুখারি ৪২৫৬)।\n\nবিলাল (রা.) কাবার ছাদে দাঁড়িয়ে আজান দিলেন! তিন দিন পূর্ণ হওয়া মাত্রই ওয়াদা রক্ষায় নবীজি ﷺ এক মুহূর্তও দেরি না করে শান্তিপূর্ণভাবে মক্কা ত্যাগ করলেন—যা কুরাইশের চোখে তাঁর সততা আরও উজ্জ্বল করে তুলল।",
+          "contentEn": "One year later in 7 AH, the Prophet ﷺ fulfilled every detail of his dream, leading two thousand pilgrims into Masjid al-Haram while Quraysh watched from surrounding hills as Bilal (RA) called the Adhan atop the Ka'bah (Bukhari 4256). Precisely after three days, true to his word, the Prophet ﷺ departed peacefully."
+        },
+        {
+          "pageTitleBn": "২৩. ইমাম যুহরী (রহ.)-এর মন্তব্য: 'ইসলামে এর চেয়ে বড় বিজয় আর আসেনি!'",
+          "pageTitleEn": "23. Why Al-Zuhri Called Hudaybiyyah the Greatest Victory",
+          "continuityBn": "পৃষ্ঠা ২২-এর পর সংখ্যার পরিসংখ্যান—মাত্র ২ বছরে যে অভাবনীয় পরিবর্তন ঘটল",
+          "continuityEn": "Continuing from Page 22: Weighing the stunning two-year transformation",
+          "contentBn": "বিখ্যাত তাবেয়ী ও মুহাদ্দিস ইমাম ইবনে শিহাব আয-যুহরী (রহ.) এবং সাহাবী ইবনে মাসউদ (রা.) স্পষ্ট বলেছেন: হুদায়বিয়ার সন্ধিতে ১,৪০০ সাহাবী ছিলেন; অথচ তার মাত্র ২ বছরের মাথায় মক্কা বিজয়ের সময় মুসলিম সেনাদলে যোগ দিয়েছিলেন ১০,০০০ সাহাবী! (সহিহ বুখারি ৪২৭৬)।\n\nঅর্থাৎ দীর্ঘ ১৯ বছরে যত মানুষ ইসলাম গ্রহণ করেছিল, হুদায়বিয়ার মাত্র ২ বছরের শান্তির মধ্যে তার কয়েকগুণ বেশি মানুষ স্বেচ্ছায় ইসলাম কবুল করেছিল! এ কারণেই হুদায়বিয়া ছিল মক্কা বিজয়ের প্রকৃত সোপান।",
+          "contentEn": "As great scholars like Az-Zuhri and Companion Ibn Mas'ud (RA) noted, 1,400 pilgrims stood at Hudaybiyyah—yet barely two years later, 10,000 Muslims marched into Makkah (Bukhari 4276)! More people embraced Islam voluntarily during those two years of peace than in the previous nineteen combined."
+        },
+        {
+          "pageTitleBn": "২৪. সহিহ হাদিসে বারা ইবনে আযিব (রা.)-এর সাক্ষ্য: 'তোমরা মক্কা বিজয়কে বিজয় বলো, আর আমরা হুদায়বিয়াকে!'",
+          "pageTitleEn": "24. Al-Bara's Testimony: 'We Count Hudaybiyyah as the True Conquest!'",
+          "continuityBn": "পৃষ্ঠা ২৩-এর পর সাহাবীদের নিজের দৃষ্টিতে হুদায়বিয়ার মূল্যায়ন",
+          "continuityEn": "Continuing from Page 23: Reading Bukhari 4150 on how Companions viewed that day",
+          "contentBn": "সহিহ বুখারিতে (৪১৫০, ৪১৭৮) প্রবীণ সাহাবী আল-বারা ইবনে আযিব (রা.) পরবর্তী প্রজন্মের ছাত্রদের লক্ষ করে বলেছিলেন: 'তোমরা কেবল মক্কা বিজয়কেই বিজয় মনে করো; হ্যাঁ মক্কা বিজয়ও মহাবিজয় ছিল—কিন্তু আমাদের মতে আসল সুস্পষ্ট বিজয় ছিল বাই‘আতুর রিদওয়ান ও হুদায়বিয়ার সন্ধির দিন!'\n\nকারণ সেদিনই কুরাইশ মুসলিমদেরকে একটি সমকক্ষ স্বাধীন শক্তি হিসেবে কাগজে-কলমে স্বীকৃতি দিতে বাধ্য হয়েছিল!",
+          "contentEn": "In Sahih al-Bukhari (4150, 4178), Veteran Companion Al-Bara ibn Azib (RA) famously told later generations: 'You consider the Conquest of Makkah to be the Victory—and indeed it was—but we consider the true Victory to be the Day of Hudaybiyyah (and Bay'at ar-Ridwan)!' For on that day, Quraysh formally recognized the Muslim community as an equal sovereign power."
+        },
+        {
+          "pageTitleBn": "২৫. হুদায়বিয়ার সন্ধি থেকে কৌশল ও ধৈর্যের পাঁচটি মূল শিক্ষা",
+          "pageTitleEn": "25. Five Strategic Principles From Hudaybiyyah",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর ইতিহাস থেকে বাস্তব জীবনের কৌশলগত পাঠ",
+          "continuityEn": "Continuing from Page 24: Distilling timeless wisdom for individuals and communities",
+          "contentBn": "১. বড় লক্ষ্যের জন্য সাময়িক আপস পরাজয় নয়, বরং কৌশলগত প্রজ্ঞা।\n২. ওহী বা নবীজির ﷺ সুন্নাহ আমাদের আবেগের বিপরীত মনে হলেও সেটাই চূড়ান্ত কল্যাণকর।\n৩. ওয়াদা ভঙ্গ না করে প্রতিশ্রুতি রক্ষা করা শত্রুর হৃদয়কেও জয় করে।\n৪. শান্তি ও দাওয়াতের পরিবেশ যুদ্ধের চেয়ে বহুগুণ বেশি হৃদয় জয় করে।\n৫. নারীদের পরামর্শ ও প্রজ্ঞা (উম্মে সালামাহ রা.) জাতির গভীরতম সংকটও সমাধান করতে পারে।",
+          "contentEn": "Hudaybiyyah teaches five enduring principles: (1) tactical flexibility is not defeat; (2) Allah's decree is wiser than human impatience; (3) honoring treaties even when painful wins moral authority; (4) peace unlocks hearts far faster than conflict; and (5) wise counsel from women like Umm Salamah (RA) can rescue whole communities."
+        },
+        {
+          "pageTitleBn": "২৬. কুরাইশের বিশ্বাসঘাতকতা ও হুদায়বিয়া থেকে মক্কা বিজয়ের পথ",
+          "pageTitleEn": "26. When Quraysh Broke the Treaty, Makkah's Gates Opened",
+          "continuityBn": "পৃষ্ঠা ২৫-এর পর ৮ম হিজরিতে কুরাইশের চুক্তিভঙ্গের সূচনা",
+          "continuityEn": "Bridge to Next Chapter: How Hudaybiyyah's alliance clause led straight to Makkah's liberation",
+          "contentBn": "হুদায়বিয়ার চতুর্থ শর্ত অনুযায়ী বনু খুযাআ নবীজি ﷺ-এর মিত্র ও বনু বকর কুরাইশের মিত্র হয়েছিল। মাত্র দুই বছর পর ৮ম হিজরিতে কুরাইশ অস্ত্র ও লোকবল দিয়ে বনু বকরকে সাহায্য করে রাতের আঁধারে নিরাপদ হারামের ভেতরে বনু খুযাআর নিরীহ মানুষদের হত্যা করে!\n\nচুক্তিভঙ্গের এই অপরাধেই ১০,০০০ সাহাবী নিয়ে কোনো বড় রক্তপাত ছাড়াই ৮ম হিজরিতে মক্কা বিজয় ঘটে—অর্থাৎ হুদায়বিয়ার ধৈর্যই মক্কার রক্তপাতহীন মুক্তি এনে দিয়েছিল।",
+          "contentEn": "Under Hudaybiyyah's fourth clause, Banu Khuza'ah allied with the Prophet ﷺ while Banu Bakr allied with Quraysh. Just two years later, Quraysh secretly armed Banu Bakr in a night massacre inside the Sanctuary against Khuza'ah—shattering the treaty and directly setting off the peaceful 10,000-strong liberation of Makkah!"
+        },
+        {
+          "pageTitleBn": "২৭. ব্যক্তিগত জীবনে 'হুদায়বিয়া মুহূর্ত': পিছিয়ে গিয়ে এগিয়ে যাওয়া",
+          "pageTitleEn": "27. Personal 'Hudaybiyyah Moments': Patience When Doors Close",
+          "continuityBn": "পৃষ্ঠা ২৬-এর পর আমাদের নিজের জীবনে হতাশার সময়ে এ ঘটনার প্রাসঙ্গিকতা",
+          "continuityEn": "Continuing from Page 26: Recognizing closed doors as divine redirection",
+          "contentBn": "অনেক সময় আমরা খুব ভালো কোনো নিয়ত নিয়ে (যেমন সাহাবীরা ওমরাহ করতে বেরিয়েছিলেন!) পথে নামি, কিন্তু মাঝপথে অপ্রত্যাশিত বাধা এসে স্বপ্ন ভেঙে দেয় বলে মনে হয়। তখন মনে হয় সব শেষ হয়ে গেল!\n\nহুদায়বিয়া শেখায়—এক দরজা বন্ধ হলে মন ভাঙবেন না; হতে পারে আল্লাহ আপনাকে এই সাময়িক ফিরিয়ে দেওয়ার পেছনে আরও দশগুণ বড় 'ফাতহুন মুবীন' (সুস্পষ্ট বিজয়) প্রস্তুত করে রেখেছেন!",
+          "contentEn": "Sometimes we set out with pure intentions—just as 1,400 pilgrims set out for Umrah—only to watch every door slam shut. Hudaybiyyah whispers to every disappointed heart: when Allah pauses a good desire you begged for, He may be clearing the stage for a tenfold 'Fathun Mubin' just ahead."
+        },
+        {
+          "pageTitleBn": "২৮. 'বাই‘আতুর রিদওয়ান'-এর সাহাবীদের প্রতি পরকালীন সুসংবাদ",
+          "pageTitleEn": "28. Prophetic Promise to Those Beneath the Tree",
+          "continuityBn": "পৃষ্ঠা ২৭-এর পাশাপাশি গাছের নিচে শপথকারী ১,৪০০ সাহাবীর চিরন্তন মর্যাদা",
+          "continuityEn": "Continuing from Page 27: Sahih Muslim 2496 on the Companions of Hudaybiyyah",
+          "contentBn": "সহিহ মুসলিমে (২৪৯৬) জাবির ইবনে আবদুল্লাহ (রা.) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'যারা সেই গাছের নিচে (হুদায়বিয়ায়) বাই‘আত করেছে, তাদের কেউই ইনশাআল্লাহ জাহান্নামে প্রবেশ করবে না!' এবং হাতিব ইবনে আবি বালতা‘আ-র ঘটনায় বা কুরআনে তাঁদের সবার ঈমানের আন্তরিকতার সনদ স্বয়ং আল্লাহ 'আলিমা মা ফী কুলূবিহিম' (তাদের অন্তরে যা ছিল তা তিনি জানতেন—সূরা ৪৮:১৮) বলে সত্যায়ন করেছেন।",
+          "contentEn": "In Sahih Muslim (2496), Jabir (RA) reported the Prophet ﷺ saying: 'None of those who pledged allegiance beneath the tree shall enter the Fire, Allah willing!' And Allah testified directly to their sincerity in Quran 48:18: 'He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with a near victory.'"
+        },
+        {
+          "pageTitleBn": "২৯. আবেগের ওপর অটল ওহী ও আমিরের আনুগত্যের গুরুত্ব",
+          "pageTitleEn": "29. Obeying Revealed Wisdom Over Short-Sighted Emotion",
+          "continuityBn": "পৃষ্ঠা ২৮-এর পাশাপাশি উমর (রা.)-এর আত্মসমালোচনা থেকে শিক্ষা",
+          "continuityEn": "Continuing from Page 28: Learning humility from Umar's (RA) lifelong reflection",
+          "contentBn": "হুদায়বিয়ায় উমর (রা.)-এর মতো নিষ্ঠাবান সাহাবীর মনেও সাময়িক দ্বিধা এসেছিল কারণ তিনি ফলাফল মানুষের যুক্তিতে মাপছিলেন। কিন্তু যখন সূরা আল-ফাতহ নাজিল হলো, তখন প্রমাণ হয়ে গেল যে নবীজির ﷺ দূরদৃষ্টি আর মানুষের তাৎক্ষণিক আবেগের মধ্যে আসমান-জমিনের পার্থক্য রয়েছে।\n\nএ ঘটনা আজও আমাদের শেখায়—ইসলামি বিধান ও কুরআন-সুন্নাহর নির্দেশ আমাদের সাময়িক বুদ্ধিতে না ধরলেও পরিপূর্ণভাবে মেনে নেওয়াতেই নিহিত আছে চূড়ান্ত কল্যাণ।",
+          "contentEn": "Even towering Umar (RA) temporarily struggled because human emotion measured outcomes on a short horizon, while prophetic revelation saw years ahead. When Surah al-Fath descended, Umar embraced humility for life—reminding us never to exalt quick human impulse above timeless prophetic guidance."
+        },
+        {
+          "pageTitleBn": "৩০. চুক্তি লিখনের সময় শত্রুর শব্দের প্রতিও উদারতা",
+          "pageTitleEn": "30. Looking Beyond Labels to Win Real Substance",
+          "continuityBn": "পৃষ্ঠা ২৯-এর পাশাপাশি নবীজির ﷺ 'রাসূলুল্লাহ' শব্দ মুছে দেওয়ার তাৎপর্য",
+          "continuityEn": "Continuing from Page 29: Why the Prophet ﷺ compromised on titles, never on truth",
+          "contentBn": "নবীজি ﷺ নিজ হাতে কাগজ থেকে 'রাসূলুল্লাহ' শব্দটি মুছে দিতেও দ্বিধা করেননি! কারণ তিনি জানতেন, কোনো অমুসলিম কাগজে লিখল কি না—তাতে তাঁর নবুওয়াত বদলে যাবে না; আসল প্রয়োজন হলো দশ বছরের শান্তি যাতে মানুষ নিরাপদে কুরআন শুনতে পারে।\n\nঅর্থাৎ প্রকৃত দাঈ ও নেতা অহেতুক খেতাব বা আনুষ্ঠানিকতা নিয়ে ঝগড়া করে বড় লক্ষ্য নষ্ট করেন না; বরং সারবস্তু ও মানুষের হেদায়েতকে অগ্রাধিকার দেন।",
+          "contentEn": "Erasing 'Messenger of Allah' from a piece of parchment did not change reality in heaven—only securing ten years of peace mattered so hearts could hear the Quran! Great leaders never sacrifice substance for pride over titles."
+        },
+        {
+          "pageTitleBn": "৩১. হুদায়বিয়ার কূটনীতি ও আল-হাসন-ভিত্তিক ইসলাম প্রচার",
+          "pageTitleEn": "31. Diplomacy Built on Truth & Moral Authority",
+          "continuityBn": "পৃষ্ঠা ৩০-এর পর হুদায়বিয়ার আরেক দিক—ইসলামি রাষ্ট্রের মর্যাদাপূর্ণ কূটনীতি",
+          "continuityEn": "Continuing from Page 30: Seeing how character won over Suhayl's tribe and others",
+          "contentBn": "দূত বুদাইল, উরওয়া এবং সুহাইল—সবাই হুদায়বিয়ার ক্যাম্প থেকে ফিরে মক্কায় মুসলিমদের শৃঙ্খলা, নামাজে দাঁড়ানো, পরস্পরের প্রতি শ্রদ্ধা এবং রাসূলুল্লাহ ﷺ-এর নম্র ও ওয়াদাবদ্ধ চরিত্রের প্রশংসা ছড়িয়ে দিয়েছিলেন।\n\nসুতরাং মুসলমানদের আখলাক ও প্রতিশ্রুতি-রক্ষাই ছিল হুদায়বিয়ার নীরব কিন্তু সবচেয়ে শক্তিশালী দাওয়াহ!",
+          "contentEn": "Every envoy visiting Hudaybiyyah carried back to Makkah awe at the believers' quiet discipline, congregational prayers, gentle speech, and rock-solid honesty. Ultimately, living moral character—not loud slogans—disarmed Quraysh's hostility."
+        },
+        {
+          "pageTitleBn": "৩২. উপসংহার: ধৈর্যশীল শান্তির ভেতরেই লুকিয়ে থাকে মহাবিজয়",
+          "pageTitleEn": "32. Conclusion: True Victory Blooms Inside Patient Peace",
+          "continuityBn": "পৃষ্ঠা ৩১-এর পর সমগ্র হুদায়বিয়ার সন্ধির চূড়ান্ত সারসংক্ষেপ",
+          "continuityEn": "Closing Chapter: From Hudaybiyyah's dusty border to Makkah's open gates",
+          "contentBn": "৬ষ্ঠ হিজরিতে খালি হাতে ফিরে আসতে হওয়ায় যে হুদায়বিয়াকে মানুষ ভেবেছিল পিছু হটা, কুরআন তাকেই ঘোষণা করেছে 'ফাতহুন মুবীন'—সুস্পষ্ট মহাবিজয়! কারণ মাত্র ২৪ মাসের মাথায় সেই শান্তিপূর্ণ চুক্তিই মক্কার বদ্ধ দ্বার চিরতরে উন্মুক্ত করে দিয়েছিল।\n\nঅতএব প্রতিটি মুমিনের মনে রাখা উচিত: আল্লাহর নির্দেশিত পথে ধৈর্য ও সততার সাথে করা প্রতিটি ক্ষুদ্র পদক্ষেপই এক সময় বিরাট বিজয়ের দিগন্ত খুলে দেয়।",
+          "contentEn": "What looked like stepping back empty-handed in 6 AH was named by Allah 'Fathun Mubin'—a clear triumph—because twenty-four short months of honorable peace unlocked Makkah itself! Whenever a believer chooses patience, honesty, and Allah's guidance over impatience, distant gates begin opening unseen."
+        }
+      ]
+    }
+  ]
+}

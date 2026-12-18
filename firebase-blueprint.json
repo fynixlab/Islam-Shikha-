@@ -1,0 +1,438 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Registered Google Sign-In user profile and activity tracking for app user analytics.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the signed-in user."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name from Google profile."
+        },
+        "email": {
+          "type": "string",
+          "description": "User email address (PII, accessible only to owner and admins)."
+        },
+        "appLanguage": {
+          "type": "string",
+          "description": "Selected app language code."
+        },
+        "lastActiveAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of user's last activity."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server timestamp of first sign-in."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest profile update."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "appLanguage",
+        "lastActiveAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized admin UID registry supplementing the bootstrapped admin email.",
+      "type": "object",
+      "properties": {
+        "adminUid": {
+          "type": "string",
+          "description": "Firebase Auth UID granted admin privileges."
+        },
+        "email": {
+          "type": "string",
+          "description": "Admin email address."
+        },
+        "addedBy": {
+          "type": "string",
+          "description": "UID of the admin who added this record."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server timestamp."
+        }
+      },
+      "required": [
+        "adminUid",
+        "email",
+        "addedBy",
+        "createdAt"
+      ]
+    },
+    "CloudHadith": {
+      "title": "CloudHadith",
+      "description": "Admin-managed Hadith synced over Firebase Firestore to all signed-in users.",
+      "type": "object",
+      "properties": {
+        "categoryKey": {
+          "type": "string",
+          "enum": ["fasting", "prayer", "quran", "character", "charity", "dhikr"],
+          "description": "Hadith category key."
+        },
+        "arabic": {
+          "type": "string",
+          "description": "Arabic Hadith text."
+        },
+        "translationBn": {
+          "type": "string",
+          "description": "Bengali translation."
+        },
+        "translationEn": {
+          "type": "string",
+          "description": "English translation."
+        },
+        "narratorBn": {
+          "type": "string",
+          "description": "Bengali narrator attribution."
+        },
+        "narratorEn": {
+          "type": "string",
+          "description": "English narrator attribution."
+        },
+        "reference": {
+          "type": "string",
+          "description": "Primary Hadith book and number reference."
+        },
+        "verificationCode": {
+          "type": "string",
+          "enum": ["verified", "pending_review", "needs_correction", "unverified"],
+          "description": "Editorial verification status code."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether the Hadith is published and visible to users."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "UID of the admin creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation server timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Latest update server timestamp."
+        }
+      },
+      "required": [
+        "categoryKey",
+        "arabic",
+        "translationBn",
+        "translationEn",
+        "narratorBn",
+        "narratorEn",
+        "reference",
+        "verificationCode",
+        "active",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudStatus": {
+      "title": "CloudStatus",
+      "description": "Islamic Status post created in Admin APK and displayed in User App Islamic Status section.",
+      "type": "object",
+      "properties": {
+        "titleBn": {
+          "type": "string",
+          "description": "Bengali title of the status."
+        },
+        "titleEn": {
+          "type": "string",
+          "description": "English title of the status."
+        },
+        "bodyBn": {
+          "type": "string",
+          "description": "Bengali status message body."
+        },
+        "bodyEn": {
+          "type": "string",
+          "description": "English status message body."
+        },
+        "arabicText": {
+          "type": "string",
+          "description": "Optional Arabic text or dua snippet."
+        },
+        "category": {
+          "type": "string",
+          "description": "Status category tag (daily, reminder, jummah, quran, hadith, dua)."
+        },
+        "reference": {
+          "type": "string",
+          "description": "Optional source reference."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether the status post is published to users."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "UID of the admin creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation server timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Latest update server timestamp."
+        }
+      },
+      "required": [
+        "titleBn",
+        "titleEn",
+        "bodyBn",
+        "bodyEn",
+        "arabicText",
+        "category",
+        "reference",
+        "active",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudSponsor": {
+      "title": "CloudSponsor",
+      "description": "Admin-managed sponsor banner or monetization card displayed inside the User App.",
+      "type": "object",
+      "properties": {
+        "sponsorName": {
+          "type": "string",
+          "description": "Name of the sponsor or advertiser."
+        },
+        "titleBn": {
+          "type": "string",
+          "description": "Bengali headline for sponsor banner."
+        },
+        "titleEn": {
+          "type": "string",
+          "description": "English headline for sponsor banner."
+        },
+        "descriptionBn": {
+          "type": "string",
+          "description": "Bengali sponsor message."
+        },
+        "descriptionEn": {
+          "type": "string",
+          "description": "English sponsor message."
+        },
+        "ctaLabelBn": {
+          "type": "string",
+          "description": "Bengali action button label."
+        },
+        "ctaLabelEn": {
+          "type": "string",
+          "description": "English action button label."
+        },
+        "targetUrl": {
+          "type": "string",
+          "description": "HTTPS destination URL for sponsor CTA."
+        },
+        "placement": {
+          "type": "string",
+          "enum": ["home", "hadith", "status"],
+          "description": "Target placement screen."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether the sponsor card is live."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "UID of admin creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation server timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Latest update server timestamp."
+        }
+      },
+      "required": [
+        "sponsorName",
+        "titleBn",
+        "titleEn",
+        "descriptionBn",
+        "descriptionEn",
+        "ctaLabelBn",
+        "ctaLabelEn",
+        "targetUrl",
+        "placement",
+        "active",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudNotification": {
+      "title": "CloudNotification",
+      "description": "Broadcast notification published by Admin (e.g. Ramadan start, Eid, announcements).",
+      "type": "object",
+      "properties": {
+        "titleBn": {
+          "type": "string",
+          "description": "Bengali notification title."
+        },
+        "titleEn": {
+          "type": "string",
+          "description": "English notification title."
+        },
+        "bodyBn": {
+          "type": "string",
+          "description": "Bengali notification body."
+        },
+        "bodyEn": {
+          "type": "string",
+          "description": "English notification body."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["ramadan", "prayer", "hadith", "general"],
+          "description": "Broadcast notification category."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether broadcast notification is active."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "UID of admin creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation server timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Latest update server timestamp."
+        }
+      },
+      "required": [
+        "titleBn",
+        "titleEn",
+        "bodyBn",
+        "bodyEn",
+        "category",
+        "active",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AppConfig": {
+      "title": "AppConfig",
+      "description": "Remote app customization and monetization settings controlled from the Admin APK.",
+      "type": "object",
+      "properties": {
+        "announcementBn": {
+          "type": "string",
+          "description": "Custom Bengali banner/notice shown on Home Dashboard."
+        },
+        "announcementEn": {
+          "type": "string",
+          "description": "Custom English banner/notice shown on Home Dashboard."
+        },
+        "announcementEnabled": {
+          "type": "boolean",
+          "description": "Whether the custom home banner is displayed."
+        },
+        "sponsorBannerEnabled": {
+          "type": "boolean",
+          "description": "Global toggle for sponsor/ad cards in User App."
+        },
+        "featuredStatusBn": {
+          "type": "string",
+          "description": "Custom pinned Bengali Islamic status headline."
+        },
+        "featuredStatusEn": {
+          "type": "string",
+          "description": "Custom pinned English Islamic status headline."
+        },
+        "supportEmail": {
+          "type": "string",
+          "description": "Admin/support contact email displayed in Profile/About."
+        },
+        "updatedBy": {
+          "type": "string",
+          "description": "UID of the admin who updated config."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest update."
+        }
+      },
+      "required": [
+        "announcementBn",
+        "announcementEn",
+        "announcementEnabled",
+        "sponsorBannerEnabled",
+        "featuredStatusBn",
+        "featuredStatusEn",
+        "supportEmail",
+        "updatedBy",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profiles scoped to owner UID or readable by admin for user analytics."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Co-admin UID registry."
+    },
+    "/cloud_hadiths/{hadithId}": {
+      "schema": { "$ref": "#/entities/CloudHadith" },
+      "description": "Remote Hadiths managed by Admin APK and synced to authenticated users."
+    },
+    "/cloud_statuses/{statusId}": {
+      "schema": { "$ref": "#/entities/CloudStatus" },
+      "description": "Remote Islamic Status cards managed by Admin APK and synced to authenticated users."
+    },
+    "/cloud_sponsors/{sponsorId}": {
+      "schema": { "$ref": "#/entities/CloudSponsor" },
+      "description": "Sponsor and monetization cards managed by Admin APK."
+    },
+    "/cloud_notifications/{notifId}": {
+      "schema": { "$ref": "#/entities/CloudNotification" },
+      "description": "Broadcast notifications pushed by Admin APK."
+    },
+    "/app_config/{configId}": {
+      "schema": { "$ref": "#/entities/AppConfig" },
+      "description": "Global app customization document ('main') controlled by Admin APK."
+    }
+  }
+}

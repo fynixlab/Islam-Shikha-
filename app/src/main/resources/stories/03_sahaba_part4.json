@@ -1,0 +1,425 @@
+{
+  "packId": "03_sahaba_part4",
+  "extraStories": [
+    {
+      "storyId": "sahaba_khabbab",
+      "categoryCode": "sahaba",
+      "storyNumber": 8,
+      "titleBn": "খাব্বাব ইবনুল আরাত (রা.): জ্বলন্ত কয়লার ওপর অবিচল ঈমান ও ধৈর্যের শিক্ষা",
+      "titleEn": "Khabbab ibn al-Aratt (RA): Steadfastness on Burning Coals",
+      "descriptionBn": "লোহার বর্ম ও জ্বলন্ত কয়লায় পিঠ ঝলসে যাওয়া সত্ত্বেও ঈমান রক্ষা এবং নবীজির ﷺ কাছে ধৈর্য ও বিজয়ের আশ্বাস লাভের সহিহ হাদিস।",
+      "descriptionEn": "Enduring red-hot coals in Makkah without recanting, and the Prophet's ﷺ promise of coming peace (Bukhari 3612, 3852).",
+      "introBn": "মক্কার নির্যাতিত সাহাবীদের মধ্যে অন্যতম হযরত খাব্বাব ইবনুল আরাত (রা.), যাঁর পিঠ জ্বলন্ত কয়লায় পুড়ে গিয়েছিল তবুও সত্য ছাড়েননি।",
+      "introEn": "Among Makkah's earliest and most severely tortured believers, Khabbab ibn al-Aratt (RA) bore lifelong scars on his back for holding onto Tawhid (Bukhari 3612, 3852).",
+      "fullStoryBn": "ষষ্ঠ মুসলিম হিসেবে ইসলাম গ্রহণকারী খাব্বাব (রা.) কর্মকারের কাজ করতেন। মনিব উম্মে আনমার লোহা গরম করে তাঁর পিঠে ও মাথায় ছ্যাঁকা দিত এবং জ্বলন্ত কয়লার ওপর শুইয়ে দিত—পিঠের চর্বি ও রক্তে আগুন নিভত! একবার ক্লান্ত হয়ে নবীজির ﷺ কাছে দোয়া চাইলে নবীজি ﷺ চাদর বিছিয়ে উঠে বসে পূর্ববর্তী নবীদের উম্মতের পরীক্ষা স্মরণ করিয়ে ধৈর্য ধরতে বললেন এবং সুসংবাদ দিলেন যে একদিন ইয়েমেন থেকে হাজরামাউত পর্যন্ত মানুষ নির্ভয়ে ভ্রমণ করবে।",
+      "fullStoryEn": "Working as a blacksmith in Makkah, Khabbab (RA) endured hot iron brands and burning coals until his back bore deep white craters. When he begged the Prophet ﷺ to pray for relief, the Prophet ﷺ reminded him of past believers sawn in half without recanting, promising Islam would soon bring complete security across Arabia (Bukhari 3612).",
+      "lengthType": "medium",
+      "arabicOriginalText": "وَاللَّهِ لَيُتِمَّنَّ هَذَا الْأَمْرُ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ لَا يَخَافُ إِلَّا اللَّهَ",
+      "translationBn": "আল্লাহর কসম! আল্লাহ অবশ্যই এ দ্বীনকে পূর্ণতা দান করবেন—এমনকি একজন আরোহী সান‘আ থেকে হাজরামাউত পর্যন্ত নির্ভয়ে ভ্রমণ করবে, আল্লাহ ছাড়া আর কাউকে ভয় করবে না!",
+      "translationEn": "By Allah, this religion will surely prevail until a rider travels from Sana'a to Hadhramawt fearing none except Allah!",
+      "narratorName": "খাব্বাব ইবনুল আরাত (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি ও সহিহ মুসলিম",
+      "hadithNumber": "সহিহ বুখারি ১২৭৬, ৩৬১২, ৩৮৫২, ৪৩৬৭; তিরমিযী ৩৬০৮",
+      "hadithAuthenticity": "সহিহ (সহিহ আল-বুখারি)",
+      "lessonsBn": [
+        "ঈমানের পথে তাড়াহুড়ো না করে দীর্ঘ ধৈর্য ধরলে আল্লাহর সাহায্য অবশ্যই আসে।",
+        "সুখের দিনে অতীতের কষ্ট ভুলে না গিয়ে অসহায় মানুষের প্রতি কৃতজ্ঞ থাকা।",
+        "ভুল পথের ওপর কখনো আপস না করে নির্যাতনের মুখেও তাওহীদ আঁকড়ে ধরা।"
+      ],
+      "lessonsEn": [
+        "Stay patient in hardship without losing hope in Allah's promise.",
+        "Remember earlier sacrifices with humility when ease and prosperity arrive.",
+        "Stand firm upon Tawhid regardless of pressure."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 1276, 3612, 3852, 4367",
+      "pages": [
+        {
+          "pageTitleBn": "১. মক্কার কর্মকার খাব্বাব ও প্রারম্ভিক ইসলাম গ্রহণ",
+          "pageTitleEn": "1. The Makkan Blacksmith Among the Earliest Believers",
+          "continuityBn": "সূচনা: ক্রীতদাস হিসেবে মক্কায় আগমন ও ষষ্ঠ মুসলিম হিসেবে ঈমান",
+          "continuityEn": "Opening: Accepting Islam secretly in the earliest years of revelation",
+          "contentBn": "খাব্বাব ইবনুল আরাত (রা.) শৈশবে অপহৃত হয়ে মক্কায় উম্মে আনমার নামক এক নারীর কাছে দাস হিসেবে বিক্রি হন এবং তলোয়ার ও লোহার কাজ (কর্মকার) শিখে জীবিকা নির্বাহ করতেন। ইসলামের একদম প্রথম দিকে—মাত্র পাঁচ-ছয়জন মুসলিম থাকা অবস্থায়ই—তিনি ঈমান আনেন।\n\nএমনকি ফাতিমা বিনতে খাত্তাব (উমর রা.-এর বোন)-এর ঘরে গিয়ে তিনিই কুরআন শেখাতেন—যাঁর তিলাওয়াত শুনে পরবর্তীতে উমর (রা.) ইসলাম গ্রহণ করেন।",
+          "contentEn": "Enslaved in childhood and working as a skilled blacksmith in Makkah, Khabbab (RA) embraced Islam among the very first six believers—secretly teaching Quran inside Makkah's homes, including the house of Umar's sister Fatimah (RA)."
+        },
+        {
+          "pageTitleBn": "২. জ্বলন্ত কয়লার ওপর নির্যাতন ও পিঠের অমোচনীয় দাগ",
+          "pageTitleEn": "2. Pressed Down Upon Red-Hot Coals",
+          "continuityBn": "পৃষ্ঠা ১-এর পর মনিবের কাছে তাঁর ইসলাম প্রকাশ পাওয়ার ভয়াবহ পরিণতি",
+          "continuityEn": "Continuing from Page 1: Scars that amazed Caliph Umar (RA) decades later",
+          "contentBn": "তাঁর ইসলামের খবর ছড়িয়ে পড়লে কুরাইশের গুণ্ডারা তাঁকে ধরে ময়দানে জ্বলন্ত কাঠকয়লার স্তূপ জ্বালাত, তারপর তাঁর গায়ের জামা খুলে চিৎ করে শুইয়ে বুকের ওপর পাথর চেপে ধরত! খাব্বাব (রা.) জানান: 'আমার পিঠের মাংস গলে রক্ত-চর্বি বের হয়ে সেই আগুন নিভিয়ে দিয়েছিল!' (হিলইয়া ও ইবনে সা‘দ; বুখারির সনদ)।\n\nবহু বছর পর খলিফা উমর (রা.)-কে তিনি পিঠ দেখালে উমর (রা.) শিউরে উঠে বললেন: 'এমন ভয়াবহ ক্ষত আমি আর কারো পিঠে দেখিনি!'",
+          "contentEn": "When Quraysh discovered his faith, tormentors lit piles of glowing coals, stripped his shirt, and pinned his bare back onto the embers until blood and melted tissue extinguished the fire. Decades later, Caliph Umar (RA) stared in awe at the deep white hollows across Khabbab's back: 'I have never seen wounds like these on anyone!'"
+        },
+        {
+          "pageTitleBn": "৩. কাবার ছায়ায় নবীজির ﷺ কাছে ব্যাকুল আবেদন ও সান্ত্বনা",
+          "pageTitleEn": "3. Seeking Relief in the Shade of the Ka'bah",
+          "continuityBn": "পৃষ্ঠা ২-এর চরম নির্যাতনে একদিন ক্লান্ত হয়ে নবীজির ﷺ কাছে ছুটে যাওয়া",
+          "continuityEn": "Continuing from Page 2: Bukhari 3612—'Will you not pray for us?'",
+          "contentBn": "অত্যাচার সহ্য করতে না পেরে একদিন তিনি কাবার ছায়ায় চাদর বালিশ করে বিশ্রামরত নবী করীম ﷺ-এর কাছে গিয়ে ব্যাকুল হয়ে বললেন: 'হে আল্লাহর রাসূল! আপনি কি আমাদের জন্য আল্লাহর কাছে সাহায্য চাইবেন না? দোয়া করবেন না?'\n\nনবীজি ﷺ মুখ লাল করে উঠে বসে বললেন: 'তোমাদের পূর্ববর্তী যুগে এমন মুমিন ছিলেন যাঁদের মাটিতে গর্ত করে পুঁতে মাথায় করাত চালিয়ে দুই টুকরা করা হতো এবং লোহার চিরুনি দিয়ে হাড় থেকে মাংস খসিয়ে ফেলা হতো—তবুও তা তাঁদের দ্বীন থেকে ফেরাতে পারেনি! কিন্তু তোমরা তাড়াহুড়ো করছো!' (সহিহ বুখারি ৩৬১২, ৩৮৫২)।",
+          "contentEn": "Exhausted by relentless torture, Khabbab approached the Prophet ﷺ resting on his cloak in the Ka'bah's shade and pleaded: 'Will you not ask Allah for help and pray for us?' Sitting up flushed with emotion, the Prophet ﷺ reminded him of past believers sawn in two and combed with iron combs down to the bone without abandoning faith—cautioning: 'You are being hasty!' (Bukhari 3612, 3852)."
+        },
+        {
+          "pageTitleBn": "৪. আস-ইবনে ওয়ায়িলের উপহাস ও সূরা মারইয়ামের আয়াত নাজিল",
+          "pageTitleEn": "4. Al-As ibn Wa'il's Debt Mockery & Revelation of Quran 19:77",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর অর্থনৈতিক বয়কট ও কাফের নেতার ঠাট্টা",
+          "continuityEn": "Continuing from Page 3: Bukhari 2091, 4733—Mocking Resurrection",
+          "contentBn": "খাব্বাব (রা.) মক্কার ধনী মুশরিক আস ইবনে ওয়ায়িলের জন্য তলোয়ার তৈরি করে দিয়ে নিজের ন্যায্য পাওনা চাইতে গেলে সে বিদ্রূপ করে বলল: 'তুমি যতক্ষণ মুহাম্মাদকে অস্বীকার না করছো ততক্ষণ পাওনা দেব না!'\n\nখাব্বাব (রা.) দৃঢ়ভাবে বললেন: 'তোমার মৃত্যু হয়ে আবার পুনরুত্থিত হওয়া পর্যন্তও আমি তা করব না!' আস হেসে বলল: 'তাহলে পুনরুত্থানের পর আমার অনেক ধন-সন্তান থাকবে—তখন দেব!' তখনই আল্লাহ সূরা মারইয়ামের (১৯:৭৭-৮০) আয়াত নাজিল করে জালিমের দম্ভ চূর্ণ করেন (সহিহ বুখারি ২০৯১, ৪৭৩৩)।",
+          "contentEn": "When Khabbab (RA) asked pagan leader Al-As ibn Wa'il to pay for forged swords, Al-As mocked: 'I won't pay until you disbelieve in Muhammad!' Khabbab refused firmly, and Al-As laughed: 'Then wait until I'm resurrected with wealth and children!' Immediately Allah revealed Quran 19:77-80 condemning his arrogance (Bukhari 2091, 4733)."
+        },
+        {
+          "pageTitleBn": "৫. মদিনায় সচ্ছলতা ও পূর্বের শহিদদের স্মরণে কান্না",
+          "pageTitleEn": "5. Prosperity Later in Life & Weeping for Early Martyrs",
+          "continuityBn": "পৃষ্ঠা ৪-এর নির্যাতন শেষে নবীজির ﷺ ভবিষ্যদ্বাণী পূর্ণ হওয়ার যুগ",
+          "continuityEn": "Continuing from Page 4: Bukhari 1276—fearing earthly comfort exhausted his reward",
+          "contentBn": "নবীজি ﷺ-এর ভবিষ্যদ্বাণী অক্ষরে অক্ষরে সত্য হলো: ইসলাম মদিনা থেকে পারস্য-শামে ছড়িয়ে পড়ল এবং খাব্বাব (রা.)-ও সচ্ছল হলেন। জীবনের শেষ দিকে কুফায় অসুস্থ অবস্থায় তিনি ঘরের ৪০ হাজার দিরহামের পাত্র দেখিয়ে কেঁদে বললেন:\n\n'আমাদের মুসআব ইবনে উমাইরের মতো সাথীরা দুনিয়া থেকে কিছুই ভোগ না করেই চলে গেছেন—ওহুদে তাঁর একখানা ছোট চাদর ছাড়া কাফনের কাপড়ও ছিল না! আর আমরা দুনিয়ায় এত সচ্ছলতা পেলাম—ভয় হয় দুনিয়াতেই না আমাদের নেক আমলের প্রতিদান দিয়ে দেওয়া হয়!' (সহিহ বুখারি ১২৭৬, ৪০৪৭)।",
+          "contentEn": "As the Prophet's ﷺ prophecy came true and Muslims thrived across Iraq and Syria, dying Khabbab (RA) wept looking at comfortable household savings in Kufah: 'Companions like Mus'ab ibn Umayr departed eating nothing of this world—barely finding a shroud to cover head and feet! I fear our reward has been hastened to us in this world!' (Bukhari 1276, 4047)."
+        },
+        {
+          "pageTitleBn": "৬. সমাপনী শিক্ষা: আগুনের পরীক্ষায় পোড়া খাঁটি সোনা",
+          "pageTitleEn": "6. Conclusion: Steadfastness Forged in Fire",
+          "continuityBn": "পৃষ্ঠা ৫-এর অশ্রু ও ৩৭ হিজরিতে কুফায় বিদায়ের পর আমাদের শিক্ষা",
+          "continuityEn": "Continuing from Page 5: Remembered lovingly by Ali (RA) at his grave",
+          "contentBn": "৩৭ হিজরিতে কুফায় তাঁর ইন্তেকাল হলে খলিফা আলী (রা.) তাঁর কবরের পাশে দাঁড়িয়ে দোয়া করে বললেন: 'আল্লাহ খাব্বাবের ওপর রহম করুন—তিনি স্বেচ্ছায় ইসলাম গ্রহণ করেছেন, অনুগত হয়ে হিজরত করেছেন এবং পরীক্ষায় অবিচল ছিলেন!' (ইবনে সা‘দ)।\n\nখাব্বাব (রা.) শেখান: কঠিন পরিস্থিতিতেও ধৈর্য ও ঈমান ধরে রাখলে আল্লাহর ওয়াদা একদিন পূর্ণ হয়েই থাকে।",
+          "contentEn": "Passing away in Kufah in 37 AH, Caliph Ali (RA) prayed tenderly beside his grave: 'May Allah have mercy on Khabbab—he embraced Islam eagerly, migrated obediently, and lived contentedly!' His life assures every struggling believer that patience through fire is never forgotten by Allah."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_suhayb_rumi",
+      "categoryCode": "sahaba",
+      "storyNumber": 9,
+      "titleBn": "সুহাইব আর-রুমি (রা.): সমগ্র সম্পদ বিলিয়ে জান্নাত ক্রয়ের সওদা",
+      "titleEn": "Suhayb ar-Rumi (RA): Trading All Earthly Wealth for Paradise",
+      "descriptionBn": "হিজরতের পথে কুরাইশের সামনে নিজের সমস্ত সোনা-রুপার ভাণ্ডার ছেড়ে দিয়ে আল্লাহর সন্তুষ্টি ও 'রাবেহাল বাইউ ইয়া আবা ইয়াহইয়া' সুসংবাদ লাভ।",
+      "descriptionEn": "Surrendering every coin of Makkan savings to migrate to the Prophet ﷺ, earning Quran 2:207 and 'A profitable trade, O Abu Yahya!'",
+      "introBn": "হিজরতের পথে সব ধনসম্পদ কুরাইশদের হাতে ছেড়ে দিয়ে খালি হাতে মদিনায় পৌঁছে যিনি 'সফল ব্যবসায়ী' উপাধি পেয়েছিলেন, তিনি হযরত সুহাইব আর-রুমি (রা.)।",
+      "introEn": "Giving away every coin of hard-earned wealth to escape Makkah for Madinah, Suhayb ar-Rumi (RA) earned eternal Quranic praise for selling himself to seek Allah's pleasure.",
+      "fullStoryBn": "শৈশবে রোমান বন্দিত্ব থেকে মক্কায় এসে ব্যবসা করে বিপুল সম্পদের মালিক হন সুহাইব (রা.)। হিজরতের সময় কুরাইশরা তাঁর সম্পদ নিতে বাধা দিলে তিনি বলেন—সব সম্পদ রেখে আমাকে ছাড়ো! খালি হাতে কুবায় পৌঁছালে নবীজি ﷺ খুশি হয়ে বলেন: 'রাবেহাল বাইউ—হে আবু ইয়াহইয়া, তোমার ব্যবসা লাভজনক হয়েছে!' এবং সূরা বাকারার ২০৭ নম্বর আয়াত নাজিল হয়।",
+      "fullStoryEn": "Having built substantial wealth in Makkah after childhood captivity in Byzantium, Suhayb (RA) was stopped on his Hijrah road by Quraysh. Offering them every hidden treasure in exchange for free passage, he reached Madinah empty-handed only to be greeted by the Prophet ﷺ: 'Your trade has profited, O Abu Yahya!' as Quran 2:207 descended.",
+      "lengthType": "medium",
+      "arabicOriginalText": "وَمِنَ النَّاسِ مَن يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ ۗ وَاللَّهُ رَءُوفٌ بِالْعِبَادِ",
+      "translationBn": "এবং মানুষের মধ্যে এমন ব্যক্তিও আছে, যে আল্লাহর সন্তুষ্টি লাভের আশায় নিজেকেই বিক্রয় করে দেয়; আর আল্লাহ তাঁর বান্দাদের প্রতি অত্যন্ত দয়ালু।",
+      "translationEn": "And of the people is he who sells himself, seeking means to the approval of Allah. And Allah is kind to [His] servants.",
+      "narratorName": "সুহাইব (রা.), আনাস (রা.) ও সাঈদ ইবনুল মুসাইয়্যিব (রহ.)",
+      "referenceBook": "আল-কুরআন (সূরা আল-বাকারা), সহিহ মুসলিম ও আল-বিদায়াহ",
+      "hadithNumber": "মুসলিম ১৮১ (সাক্ষ্য), তাবাকাত ও মুস্তাদরাকে হাকিম ৫৭৮৪ (সহিহ)",
+      "hadithAuthenticity": "আল-কুরআন (২:২০৭) ও সহিহ সিরাত বর্ণনা",
+      "quranSurah": "সূরা আল-বাকারা (২:২০৭)",
+      "quranAyahReference": "২:২০৭",
+      "lessonsBn": [
+        "দ্বীন ও ঈমান রক্ষার জন্য পার্থিব সম্পদ বিসর্জন দেওয়া কখনো ক্ষতি নয়, বরং চূড়ান্ত লাভ।",
+        "হালাল রিজিকের মাধ্যমে নিজের দক্ষতায় স্বাবলম্বী হওয়া এবং দানশীলতায় অগ্রগামী থাকা।",
+        "আল্লাহর জন্য ত্যাগ স্বীকার করলে তিনি আখিরাতে বহুগুণ ফিরিয়ে দেন।"
+      ],
+      "lessonsEn": [
+        "Sacrificing material wealth for faith is the most profitable investment.",
+        "Build self-reliant honest livelihood and generous hospitality.",
+        "Allah honors sincere sacrifice in the Quran until Judgment Day."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 2:207; Al-Mustadrak al-Hakim 5784; Tafsir Ibn Kathir; Sahih Muslim 181",
+      "pages": [
+        {
+          "pageTitleBn": "১. রোম সাম্রাজ্যের বন্দিত্ব থেকে মক্কায় সফল ব্যবসা",
+          "pageTitleEn": "1. From Byzantine Captivity to Makkan Prosperity",
+          "continuityBn": "সূচনা: আরব বংশোদ্ভূত সুহাইবের শৈশবে বন্দি হয়ে 'আর-রুমি' উপাধি পাওয়া",
+          "continuityEn": "Opening: How an Arab child raised in Roman lands reached Makkah",
+          "contentBn": "সুহাইব ইবনে সিনান (রা.) ছিলেন মূলত ইরাক অঞ্চলের আরব, কিন্তু শৈশবে রোমান (বাইজান্টাইন) সৈন্যদের হাতে বন্দি হয়ে দীর্ঘকাল রোমান শহরে বড় হওয়ায় তাঁর কথায় কিছুটা রোমান টান এসে গিয়েছিল—তাই তিনি 'সুহাইব আর-রুমি' নামে পরিচিত হন।\n\nমক্কায় আব্দুল্লাহ ইবনে জুদআনের গৃহে এসে তিনি সততা ও ব্যবসায়িক মেধায় বিপুল ধন-সম্পদের মালিক হয়ে ওঠেন।",
+          "contentEn": "Born to an Arab family near Mosul but captured young in Byzantine raids, Suhayb ibn Sinan (RA) grew up speaking Greek-accented Arabic—earning the name 'Suhayb ar-Rumi.' Freed in Makkah, his honesty built him substantial commercial wealth."
+        },
+        {
+          "pageTitleBn": "২. দারুল আরকামে আম্মারের (রা.) সাথে একই দিনে ইসলাম গ্রহণ",
+          "pageTitleEn": "2. Entering Islam Beside Ammar ibn Yasir (RA)",
+          "continuityBn": "পৃষ্ঠা ১-এর সম্পদের মাঝে দারুল আরকামে গিয়ে সত্য খুঁজে পাওয়া",
+          "continuityEn": "Continuing from Page 1: Embracing Islam when believers were under thirty",
+          "contentBn": "রাসূলুল্লাহ ﷺ-এর দাওয়াতের সূচনায় আম্মার ইবনে ইয়াসির (রা.) ও সুহাইব (রা.) একই সাথে দারুল আরকামের দরজায় গিয়ে ইসলাম গ্রহণ করেন। তখনো মক্কায় মুসলমানের সংখ্যা ছিল ত্রিশের কিছু বেশি!\n\nকিন্তু নিজের মক্কী আত্মীয়গোত্র না থাকায় কুরাইশরা তাঁর ওপরেও অত্যাচার চালিয়েছে, তবুও তিনি ঈমান ছাড়েননি।",
+          "contentEn": "At the very dawn of Da'wah, Suhayb (RA) met Ammar ibn Yasir (RA) outside Dar al-Arqam—and both stepped inside together to accept Islam when believers numbered barely thirty, enduring harassment steadfastly."
+        },
+        {
+          "pageTitleBn": "৩. হিজরতের রাস্তায় তীরন্দাজ সুহাইবের শর্ত: 'সব সম্পদ নাও, পথ ছাড়ো!'",
+          "pageTitleEn": "3. Facing Quraysh's Pursuit: 'Take All My Gold, Let Me Go!'",
+          "continuityBn": "পৃষ্ঠা ২-এর পর মদিনায় হিজরতের পথে কুরাইশদের অবরোধ",
+          "continuityEn": "Continuing from Page 2: Trading every dinar saved in Makkah for Hijrah",
+          "contentBn": "নবীজি ﷺ মদিনায় হিজরত করার পর সুহাইব (রা.)-ও রওনা হলেন। পথে মক্কার একদল সশস্ত্র যুবক তাঁকে আটকে বলল: 'তুমি খালি হাতে দরিদ্র হয়ে মক্কায় এসেছিলে, এখন আমাদের শহরে সম্পদ বানিয়ে নিয়ে চলে যাবে? তা হতে দেব না!'\n\nসুহাইব (রা.) তীর-ধনুক বের করে বললেন: 'আমার তূণের প্রতিটি তীর তোমাদের একেকজনকে বিদ্ধ করবে! তবুও যদি তোমরা আমার সম্পদ চাও, তবে মক্কায় আমার ঘরের অমুক জায়গায় লুকানো সমস্ত সোনা-রুপা আর সম্পদের ঠিকানা দিচ্ছি—সব নিয়ে নাও, আমাকে যেতে দাও!' লোভী কুরাইশরা সম্পদ নিতে রাজি হয়ে পথ ছেড়ে দিল (তাবাকাত ও মুস্তাদরাকে হাকিম ৫৭৮৪)।",
+          "contentEn": "As Suhayb (RA) slipped out toward Madinah, armed Makkans caught up: 'You arrived poor and destitute—now you'll carry your riches away?' Drawing his quiver, Suhayb replied: 'You know I am among the sharpest archers! Yet if wealth is what you want, I will reveal where every dinar of my treasure lies hidden in Makkah—take it all and let me pass!' Eagerly they agreed, and he rode away penniless."
+        },
+        {
+          "pageTitleBn": "৪. কুবায় নবীজির ﷺ অভ্যর্থনা: 'রাবেহাল বাইউ ইয়া আবা ইয়াহইয়া!'",
+          "pageTitleEn": "4. 'A Profitable Trade, O Abu Yahya!' & Revelation of Quran 2:207",
+          "continuityBn": "পৃষ্ঠা ৩-এ সব হারিয়ে ক্ষুধার্ত অবস্থায় কুবায় নবীজির ﷺ সামনে উপস্থিতি",
+          "continuityEn": "Continuing from Page 3: Before Suhayb even speaks, Jibril brings the news",
+          "contentBn": "রিক্ত হস্তে, ক্ষুধার্ত অবস্থায় চোখে প্রদাহ নিয়ে সুহাইব (রা.) মদিনার কুবায় পৌঁছে দেখেন নবীজি ﷺ আবু বকর ও উমর (রা.)-এর সাথে খেজুর খাচ্ছেন। সুহাইব (রা.) কিছু বলার আগেই ওহির মাধ্যমে সব জেনে নবীজি ﷺ আনন্দিত মুখে বললেন:\n\n'রাবেহাল বাইউ ইয়া আবা ইয়াহইয়া—হে আবু ইয়াহইয়া, তোমার ব্যবসা চরম লাভজনক হয়েছে!' এবং সেদিনই অবতীর্ণ হয় সূরা বাকারার (২:২০৭) মহিমান্বিত আয়াত: 'মানুষের মধ্যে এমন লোকও আছে, যে আল্লাহর সন্তুষ্টি লাভের আশায় নিজেকে বিক্রি করে দেয়!' (হাকিম ৫৭৮৪, তাফসিরে ইবনে কাসীর)।",
+          "contentEn": "Arriving in Quba hungry and dusty with sore eyes, Suhayb (RA) sat down to eat dates beside the Prophet ﷺ—who smiled warmly before Suhayb said a word: 'Your trade has turned a mighty profit, O Abu Yahya!' That moment revealed Quran 2:207 honoring those who sell all they own for Allah's pleasure."
+        },
+        {
+          "pageTitleBn": "৫. উমর (রা.)-এর শাহাদাতের পর তিন দিনের ইমামতি",
+          "pageTitleEn": "5. Leading Masjid an-Nabawi During the Shura Election",
+          "continuityBn": "পৃষ্ঠা ৪-এর সম্মানের পর ২৩ হিজরিতে উমর (রা.)-এর পরম আস্থার প্রমাণ",
+          "continuityEn": "Continuing from Page 4: Trusted by Caliph Umar (RA) in Bukhari 3700",
+          "contentBn": "একবার উমর (রা.) তাঁর অতিরিক্ত দানশীলতা দেখে জিজ্ঞেস করলে সুহাইব (রা.) জবাব দিয়েছিলেন—'আমার দান তো কেবল হকদারদের ওপর ব্যয় করি।' খলিফা উমর (রা.) তাঁকে এতটাই ভালোবাসতেন ও বিশ্বাস করতেন যে ২৩ হিজরিতে ছুরিকাহত হয়ে মৃত্যুশয্যায় ছয়জনের শূরাকে ৩ দিনের মধ্যে খলিফা নির্বাচনের সময় সুহাইব (রা.)-কে মসজিদে নববীর ইমামতির দায়িত্ব দিয়ে যান (সহিহ বুখারি ৩৭০০)!",
+          "contentEn": "So deeply respected was Suhayb (RA) for integrity and generosity that when dying Caliph Umar (RA) convened the six-man electoral Shura, Umar appointed Suhayb (RA) to lead Masjid an-Nabawi's prayers during the three-day transition (Bukhari 3700)."
+        },
+        {
+          "pageTitleBn": "৬. সমাপনী শিক্ষা: দুনিয়া দিয়ে আখিরাত কেনার চিরন্তন প্রেরণা",
+          "pageTitleEn": "6. Conclusion: Investing Earthly Gold for Eternal Bliss",
+          "continuityBn": "পৃষ্ঠা ৫-এর মর্যাদার পর ৩৮ হিজরিতে মদিনায় তাঁর বিদায় ও শিক্ষা",
+          "continuityEn": "Continuing from Page 5: Remembered forever in Quran 2:207",
+          "contentBn": "৩৮ হিজরিতে মদিনায় ৭০ বছর বয়সে তিনি ইন্তেকাল করেন ও জান্নাতুল বাকীতে শায়িত হন। রাসূলুল্লাহ ﷺ-এর ভাষায় তাঁর বর্ণিত জান্নাতের সর্বোচ্চ নিয়ামত—'জান্নাতে আল্লাহর দীদার লাভ' (সহিহ মুসলিম ১৮১)—আজও আমাদের হৃদয়ে আশা জাগায়।\n\nসুহাইব (রা.) আমাদের শেখান: যদি দ্বীন ও দুনিয়ার সম্পদের মধ্যে একটিকে বেছে নিতে হয়, তবে সম্পদ দিয়ে দ্বীন কেনাই হলো পৃথিবীর সবচেয়ে বুদ্ধিমানের ব্যবসা!",
+          "contentEn": "Passing away around 38 AH in Madinah—and forever preserving the Sahih Muslim (181) Hadith describing believers gazing upon Allah in Paradise—Suhayb ar-Rumi (RA) teaches one timeless rule: trading perishable gold for Allah's pleasure is never a loss, but the wisest bargain a believer can ever strike."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_abdullah_masud",
+      "categoryCode": "sahaba",
+      "storyNumber": 10,
+      "titleBn": "আবদুল্লাহ ইবনে মাসউদ (রা.): রাখাল বালক থেকে কুরআনের শ্রেষ্ঠ আলেম",
+      "titleEn": "Abdullah ibn Mas'ud (RA): From Shepherd Boy to Master of the Quran",
+      "descriptionBn": "শিশু রাখাল অবস্থায় নবীজির ﷺ সাথে সাক্ষাৎ, কাবা চত্বরে কুরআনের প্রথম প্রকাশ্য তিলাওয়াত এবং নবীজির ﷺ জবানে 'চারজন শ্রেষ্ঠ ক্বারীর একজন' হওয়ার বিবরণ।",
+      "descriptionEn": "Meeting the Prophet ﷺ as a shepherd boy, reciting Surah Ar-Rahman openly at the Ka'bah, and becoming one of the four foremost authorities on Quran (Bukhari 3760, 4999).",
+      "introBn": "শীর্ণকায় দেহ ও দুটো চিকন পা—অথচ ওহুদ পাহাড়ের চেয়েও ভারী যার পাল্লা! মেষের রাখাল থেকে ইসলামের শ্রেষ্ঠ কুরআন-বিশারদ হয়ে ওঠা সাহাবী আবদুল্লাহ ইবনে মাসউদ (রা.)।",
+      "introEn": "Frail in build yet heavier on Allah's Scale than Mount Uhud, Abdullah ibn Mas'ud (RA) rose from herding sheep to becoming one of the Prophet's ﷺ four foremost teachers of the Quran (Bukhari 3760, 4999).",
+      "fullStoryBn": "মক্কার প্রান্তরে মেষ চরানোর সময় নবীজি ﷺ ও আবু বকর (রা.)-কে দেখে ও অলৌকিক দুধের মোজেজা প্রত্যক্ষ করে ইসলাম গ্রহণ করেন আবদুল্লাহ ইবনে মাসউদ (রা.)। কাবার সামনে সাহস করে সর্বপ্রথম উচ্চস্বরে সূরা আর-রাহমান তিলাওয়াত করে মার খান। তিনি ৭০টিরও বেশি সূরা সরাসরি নবীজির ﷺ মুখ থেকে শেখেন এবং তাঁর সরু পা দুটোকে মিজানের পাল্লায় উহুদ পাহাড়ের চেয়েও ভারী ঘোষণা করা হয়।",
+      "fullStoryEn": "Converted while herding sheep after witnessing the Prophet's honesty and miracle of milk, Ibn Mas'ud (RA) became the first Companion to recite the Quran aloud before Quraysh at the Ka'bah. Memorizing over seventy surahs straight from the Prophet's ﷺ lips, his slender shins were declared heavier on the Scale than Mount Uhud.",
+      "lengthType": "medium",
+      "arabicOriginalText": "خُذُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ...",
+      "translationBn": "তোমরা চারজন সাহাবীর কাছ থেকে কুরআন গ্রহণ করো—তাঁদের প্রথমজন হলেন আবদুল্লাহ ইবনে মাসউদ!",
+      "translationEn": "Learn the Quran from four people—starting with Abdullah ibn Mas'ud!",
+      "narratorName": "আবদুল্লাহ ইবনে মাসউদ ও আবদুল্লাহ ইবনে আমর (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি, সহিহ মুসলিম ও মুসনাদ আহমদ",
+      "hadithNumber": "সহিহ বুখারি ৩৭৬০, ৩৭৬১, ৪৯৯৯, ৫০০০, ৫০০৪; মুসলিম ২৪৬৪",
+      "hadithAuthenticity": "মুত্তাফাকুন আলাইহি (সহিহ বুখারি ও মুসলিম)",
+      "quranSurah": "সূরা আর-রাহমান (৫৫:১-৫)",
+      "lessonsBn": [
+        "মানুষের প্রকৃত সম্মান দেহের স্থূলতা বা অর্থে নয়, বরং কুরআন ও ইলমের নৈকট্যে।",
+        "আমানতদারি—অন্যের জিনিস (যেমন মেষের দুধ) অনুমতি ছাড়া স্পর্শ না করা।",
+        "সুন্দর কণ্ঠে ও হৃদয় দিয়ে কুরআন তিলাওয়াত করার ফজিলত।"
+      ],
+      "lessonsEn": [
+        "True weight before Allah comes from faith and Quran, never physical stature.",
+        "Trustworthiness even as a poor shepherd opens doors to divine guidance.",
+        "Recite the Quran with tenderness, reflection, and courage."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 3760, 4999, 5000; Sahih Muslim 2464; Musnad Ahmad 3991",
+      "pages": [
+        {
+          "pageTitleBn": "১. মক্কার প্রান্তরে মেষের রাখাল ও আমানতদারির পরীক্ষা",
+          "pageTitleEn": "1. The Faithful Young Shepherd & Miracle of Milk",
+          "continuityBn": "সূচনা: মক্কায় উকবা ইবনে আবি মুআইতের মেষ চরানোর সময় প্রথম সাক্ষাৎ",
+          "continuityEn": "Opening: Refusing to give away another man's milk without permission",
+          "contentBn": "আবদুল্লাহ ইবনে মাসউদ (রা.) মক্কার বাইরে উকবা ইবনে আবি মুআইতের ছাগল-ভেড়া চরাতেন। একদিন রাসূলুল্লাহ ﷺ ও আবু বকর (রা.) সেদিক দিয়ে যাওয়ার সময় পানি-দুধ চাইলে তরুণ রাখাল বললেন: 'আমি মালিক নই, কেবল আমানতদার—অনুমতি ছাড়া দুধ দিতে পারব না!'\n\nনবীজি ﷺ তাঁর আমানতদারিতে খুশি হয়ে একটি বন্ধ্যা বা দুধহীন ছাগলছানা আনতে বললেন। নবীজি ﷺ হাত বুলিয়ে দোয়া করতেই ছাগলটির স্তন দুধে ভরে উঠল! সবাই পান করার পর নবীজি ﷺ নির্দেশ দিলে দুধ আবার অদৃশ্য হয়ে গেল—যা দেখে কিশোর ইবনে মাসউদ ইসলাম গ্রহণ করলেন ও বললেন: 'আমাকে এ কালাম শিক্ষা দিন!' (মুসনাদ আহমদ ৩৫৯৮, সহিহ)।",
+          "contentEn": "Tending Uqbah ibn Abi Mu'ayt's flocks outside Makkah, young Ibn Mas'ud (RA) met the Prophet ﷺ and Abu Bakr (RA). Asked for milk, he replied honestly: 'I am only a trustee—I cannot give what is not mine!' Pleased by his integrity, the Prophet ﷺ asked for a dry young ewe, stroked her udder with a prayer until milk poured freely, quenched their thirst, and restored it as before—prompting the shepherd boy to embrace Islam immediately (Musnad Ahmad 3598)."
+        },
+        {
+          "pageTitleBn": "২. কাবার চত্বরে প্রথম প্রকাশ্য কুরআন তিলাওয়াত!",
+          "pageTitleEn": "2. First Companion to Recite Quran Aloud at the Ka'bah",
+          "continuityBn": "পৃষ্ঠা ১-এ ইসলাম গ্রহণের পরপরই মক্কার কাফেরদের সামনে সাহসী ঘোষণা",
+          "continuityEn": "Continuing from Page 1: Reciting Surah Ar-Rahman despite beatings",
+          "contentBn": "সে সময় কুরাইশ নেতারা কাবার পাশে বসে থাকা অবস্থায় কেউ প্রকাশ্যে কুরআন শোনানোর সাহস পেত না। শীর্ণকায় ইবনে মাসউদ (রা.) বললেন: 'আল্লাহ আমাকে রক্ষা করবেন, আজ আমি তাদের কুরআন শোনাব!' মাকামে ইবরাহিমের কাছে দাঁড়িয়ে তিনি সুরেলা কণ্ঠে পড়লেন: 'বিসমিল্লাহির রাহমানির রাহিম... আর-রাহমান, আল্লামাল কুরআন!'\n\nমক্কাবাসী চমকে উঠে তাঁর মুখে ঘুষি মারতে শুরু করল—তবুও তিনি তিলাওয়াত থামালেন না! রক্তাক্ত অবস্থায় ফিরে এসে পরদিন আবার পড়তে যেতে চাইলে সাহাবীরা থামালেন (সীরাতে ইবনে হিশাম ও হাকিম, হাসান)।",
+          "contentEn": "Noticing Quraysh's chiefs had never heard the Quran recited publicly beside the Ka'bah, slender Ibn Mas'ud (RA) volunteered: 'Allah will protect me!' Standing at Maqam Ibrahim, he lifted his sweet voice in Surah Ar-Rahman. Quraysh leaders leaped up beating his face until it bled, yet he kept reciting—eager to go back the very next day!"
+        },
+        {
+          "pageTitleBn": "৩. জুতা ও মিসওয়াকের সেবক: 'যাকে পর্দা ছাড়া প্রবেশের অনুমতি দেওয়া হতো'",
+          "pageTitleEn": "3. Servant of the Prophet's Sandals & Household Insider",
+          "continuityBn": "পৃষ্ঠা ২-এর পর নবীজির ﷺ ঘনিষ্ঠতম ব্যক্তিগত খাদেম হওয়া",
+          "continuityEn": "Continuing from Page 2: Bukhari 3761—often mistaken for family due to closeness",
+          "contentBn": "মদিনায় ইবনে মাসউদ (রা.) নবী করীম ﷺ-এর জুতা, ওযুর পানি ও মিসওয়াক বহনের সেবা করতেন; নবীজি ﷺ নামাজে দাঁড়ালে জুতা রাখতেন ও নামাজ শেষে পরিয়ে দিতেন। এমনকি ইয়েমেন থেকে আসা আবু মূসা আশ‘আরী (রা.) প্রথম দিকে মনে করেছিলেন ইবনে মাসউদ ও তাঁর মা বুঝি নবীজির ﷺ নিজ পরিবারেরই সদস্য (সহিহ বুখারি ৩৭৬১)!\n\nনবীজি ﷺ তাঁকে বলেছিলেন: 'তুমি যখন চাও আমার ঘরে আসার অনুমতি আছে—এবং আমার পর্দা ওঠাই তোমার জন্য নিদর্শন!' (সহিহ মুসলিম ২১৬৯)।",
+          "contentEn": "Carrying the Prophet's ﷺ Siwak, water for Wudu, and sandals in Madinah, Ibn Mas'ud (RA) enjoyed unrestricted entry to his home—so much so that newcomers like Abu Musa (RA) assumed Ibn Mas'ud and his mother belonged to the Prophet's own family (Bukhari 3761; Muslim 2169)."
+        },
+        {
+          "pageTitleBn": "৪. ৭০টি সূরা সরাসরি নবীজির ﷺ মুখ থেকে: 'সদ্য নাজিলের মতো পড়ো!'",
+          "pageTitleEn": "4. Learning Seventy Surahs Straight From the Prophet's Lips",
+          "continuityBn": "পৃষ্ঠা ৩-এর ঘনিষ্ঠ সাহচর্যের ফসল: কুরআনের শ্রেষ্ঠ চার শিক্ষকের প্রথমজন",
+          "continuityEn": "Continuing from Page 3: Bukhari 4999 & 5000—making the Prophet ﷺ weep",
+          "contentBn": "ইবনে মাসউদ (রা.) বলেন: 'আমি স্বয়ং রাসূলুল্লাহ ﷺ-এর পবিত্র মুখ থেকে ৭০টিরও বেশি সূরা সরাসরি শিখেছি!' (সহিহ বুখারি ৫০০০)। একবার নবীজি ﷺ তাঁকে বললেন: 'আমাকে কুরআন পড়ে শোনাও!' তিনি অবাক হয়ে বললেন: 'আপনার ওপরই তো কুরআন নাজিল হয়েছে!' নবীজি ﷺ বললেন: 'আমি অন্যের মুখ থেকে শুনতে ভালোবাসি!' তিনি সূরা আন-নিসা পড়তে পড়তে ৪১ নম্বর আয়াতে পৌঁছলে নবীজির ﷺ দুই চোখ দিয়ে অশ্রু গড়িয়ে পড়ল (সহিহ বুখারি ৪৫৮২, ৫০৫০)!\n\nনবীজি ﷺ ঘোষণা দেন: 'যেভাবে সদ্য নাজিল হয়েছে ঠিক সেভাবে কুরআন পড়তে চাইলে ইবনে মাসউদের তিলাওয়াতের মতো পড়ো!' (ইবনে মাজাহ ১৩৮, সহিহ) ও 'চারজনের থেকে কুরআন নাও—প্রথমে ইবনে মাসউদ!' (বুখারি ৪৯৯৯)।",
+          "contentEn": "Memorizing over seventy surahs directly from the Prophet's lips (Bukhari 5000), Ibn Mas'ud once recited Surah An-Nisa upon request until the Prophet ﷺ whispered 'Enough!' with tears streaming down his cheeks (Bukhari 4582, 5050). The Prophet ﷺ praised him among the four top authorities of Quran (Bukhari 4999), urging believers to savor recitation as fresh as Ibn Mas'ud's."
+        },
+        {
+          "pageTitleBn": "৫. 'উহুদ পাহাড়ের চেয়েও ভারী দুটি চিকন পা!'",
+          "pageTitleEn": "5. 'His Slender Legs Are Heavier Than Mount Uhud!'",
+          "continuityBn": "পৃষ্ঠা ৪-এর আধ্যাত্মিক মর্যাদার আরেক অনন্য প্রমাণ: সহিহ মুসনাদে হাদিস",
+          "continuityEn": "Continuing from Page 4: Correcting superficial mockery of physical appearance",
+          "contentBn": "একদিন গাছে উঠে মিসওয়াকের ডাল ভাঙার সময় বাতাস বইলে সাহাবীরা ইবনে মাসউদ (রা.)-এর অত্যন্ত চিকন পা দেখে হেসে উঠলেন। তখন রাসূলুল্লাহ ﷺ গম্ভীর হয়ে বললেন:\n\n'তোমরা কি তাঁর চিকন পা দেখে হাসছো? যাঁর হাতে আমার প্রাণ, সেই আল্লাহর কসম! কিয়ামতের দিন মিজানের পাল্লায় তাঁর এই দুটি পা ওহুদ পাহাড়ের চেয়েও বেশি ভারী হবে!' (মুসনাদ আহমদ ৯২০, ৩৯৯১; সহিহ সনদে)।",
+          "contentEn": "When wind blew aside his cloak while climbing an arak tree for Siwak and onlookers smiled at his thin shins, the Prophet ﷺ corrected them memorably: 'Do you laugh at the slenderness of his legs? By Him in Whose hand is my soul, those two legs will weigh heavier on the Scale of Judgment than Mount Uhud!' (Musnad Ahmad 3991, authentic)."
+        },
+        {
+          "pageTitleBn": "৬. কুফায় ফিকহের বাতিঘর ও সমাপনী শিক্ষা",
+          "pageTitleEn": "6. Founder of Kufah's Scholarship & Conclusion",
+          "continuityBn": "পৃষ্ঠা ৫-এর পর উমর (রা.)-এর খিলাফতে কুফার প্রধান শিক্ষক হিসেবে প্রেরণ",
+          "continuityEn": "Continuing from Page 5: Shaping centuries of Islamic jurisprudence",
+          "contentBn": "উমর (রা.) তাঁকে কুফায় ইলমের শিক্ষক ও বায়তুল মালের দায়িত্বশীল করে পাঠিয়ে কুফাবাসীকে চিঠিতে লেখেন: 'আমি নিজের চেয়ে তোমাদের অগ্রাধিকার দিয়ে আবদুল্লাহ ইবনে মাসউদকে পাঠালাম!' তাঁর শিষ্য আলকামাহ, আসওয়াদ, মাসরুক হয়ে সেই ইলমের ধারা ইমাম আবু হানিফা (রহ.) পর্যন্ত পৌঁছেছে।\n\n৩২ হিজরিতে মদিনায় তাঁর ইন্তেকাল হয়। তাঁর জীবন প্রমাণ করে—চেহারা বা বংশ নয়, আল্লাহর কিতাবের প্রতি ভালোবাসাই মানুষকে পাহাড়সম মর্যাদায় পৌঁছে দেয়।",
+          "contentEn": "Sent by Caliph Umar (RA) to teach in Kufah—'I have preferred you over myself by sending Ibn Mas'ud!'—his students carried his Quranic and legal scholarship down to Imam Abu Hanifah. Passing peacefully in 32 AH, he proves forever that devotion to the Quran elevates the humblest shepherd above mountains."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_saad_abi_waqqas",
+      "categoryCode": "sahaba",
+      "storyNumber": 11,
+      "titleBn": "সা‘দ ইবনে আবি ওয়াক্কাস (রা.): মায়ের অশোভন চাপ প্রত্যাখ্যান ও কবুল দোয়ার বরকত",
+      "titleEn": "Sa'd ibn Abi Waqqas (RA): Honoring Parents While Upholding Tawhid",
+      "descriptionBn": "১৭ বছর বয়সে ইসলাম গ্রহণ, মায়ের অনশন ধর্মঘটে অটল থাকায় সূরা লুকমান নাজিল, প্রথম তীরন্দাজ ও কাদিসিয়ার বিজয়ের বিবরণ।",
+      "descriptionEn": "Embracing Islam at seventeen, resisting his mother's hunger strike with gentleness (Quran 31:14-15), and earning a guaranteed answered Dua.",
+      "introBn": "নবী করীম ﷺ-এর মামা, আল্লাহর পথে প্রথম তীর নিক্ষেপকারী, কবুল দোয়ার অধিকারী এবং পারস্য-জয়ী আশারায়ে মুবাশশারাহ সাহাবী হযরত সা‘দ ইবনে আবি ওয়াক্কাস (রা.)।",
+      "introEn": "First to shoot an arrow in Islam, praised with 'My father and mother be sacrificed for you!' at Uhud, and victor of Qadisiyyah—Sa'd ibn Abi Waqqas (RA) also inspired Quran 31:15 (Muslim 1748, 2411).",
+      "fullStoryBn": "১৭ বছর বয়সে ইসলাম গ্রহণ করলে তাঁর মা হামনাহ ছেলেকে মুরতাদ বানাতে আমরণ অনশন শুরু করেন; তবুও সা‘দ (রা.) শিরকে ফিরে যাননি, তখন আল্লাহ পিতামাতার সাথে ভালো ব্যবহারের পাশাপাশি শিরক অমান্যের আয়াত নাজিল করেন। ওহুদে নবীজি ﷺ তাঁকে নিজের তূণ থেকে তীর দেন এবং তাঁর দোয়া কবুলের দোয়া করেন। তিনি অর্ধ-বেলুচ-পারস্য বিজয় করেন এবং নবীজির ﷺ এক-তৃতীয়াংশ অসিয়তের হাদিস তাঁর মাধ্যমেই এসেছে।",
+      "fullStoryEn": "When seventeen-year-old Sa'd (RA) accepted Islam, his mother swore neither to eat nor seek shade until he recanted—yet he stood firm in Tawhid while treating her tenderly, prompting Quran 31:15. Honored at Uhud and blessed with answered prayers, he led the historic victory of Qadisiyyah.",
+      "lengthType": "medium",
+      "arabicOriginalText": "وَإِن جَاهَدَاكَ عَلَىٰ أَن تُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا",
+      "translationBn": "আর তারা যদি তোমাকে আমার সাথে এমন কিছু শরিক করতে চাপ দেয় যার কোনো জ্ঞান তোমার নেই, তবে তাদের কথা মানবে না; তবে দুনিয়ায় তাদের সাথে সদাচার করে যাবে।",
+      "translationEn": "But if they endeavor to make you associate with Me that of which you have no knowledge, do not obey them but accompany them in [this] world with appropriate kindness.",
+      "narratorName": "সা‘দ ইবনে আবি ওয়াক্কাস (রা.)",
+      "referenceBook": "আল-কুরআন (সূরা লুকমান), সহিহ বুখারি ও সহিহ মুসলিম",
+      "hadithNumber": "সহিহ বুখারি ২৭৪২, ৩৭২৮, ৪০৫৯; সহিহ মুসলিম ১৭৪৮, ২৪১১",
+      "hadithAuthenticity": "আল-কুরআন ও মুত্তাফাকুন আলাইহি",
+      "quranSurah": "সূরা লুকমান (৩১:১৪-১৫)",
+      "quranAyahReference": "৩১:১৫",
+      "lessonsBn": [
+        "পিতামাতার প্রতি পূর্ণ শ্রদ্ধা রাখলেও আল্লাহর বিধান ও তাওহীদের বিপরীতে আনুগত্য করা যায় না।",
+        "অসুস্থতায় বা মৃত্যুশয্যায় সন্তানদের হক নষ্ট করে এক-তৃতীয়াংশের বেশি সম্পদ দান না করা।",
+        "হালাল উপার্জন ও তাকওয়া দোয়া কবুলের প্রধান শর্ত।"
+      ],
+      "lessonsEn": [
+        "Kindness to parents never ends, yet obedience belongs to Allah first.",
+        "Leave your heirs well-provided; charity by will is capped at one-third (Bukhari 2742).",
+        "Lawful earnings and sincerity open the doors to answered prayers."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Quran 31:14-15; Sahih al-Bukhari 2742, 3728, 4059; Sahih Muslim 1748, 2411",
+      "pages": [
+        {
+          "pageTitleBn": "১. ১৭ বছর বয়সে ঈমান ও মায়ের প্রতি কোমল অথচ দৃঢ় অবস্থান",
+          "pageTitleEn": "1. Faith at Seventeen & His Mother's Hunger Strike",
+          "continuityBn": "সূচনা: আবু বকর (রা.)-এর দাওয়াতে শুরুর দিকে ইসলাম গ্রহণ ও পারিবারিক পরীক্ষা",
+          "continuityEn": "Opening: Sahih Muslim 1748—Quran 31:15 revealed over Sa'd's stand",
+          "contentBn": "সা‘দ (রা.) ছিলেন মায়ের প্রতি ভীষণ বাধ্য ও ভালোবাসাপূর্ণ সন্তান। মাত্র ১৭ বছর বয়সে তিনি ইসলাম গ্রহণ করলে তাঁর মা হামনাহ বললেন: 'তুমি মুহাম্মাদের ধর্ম না ছাড়া পর্যন্ত আমি রোদে বসে থাকব, ছায়ায় যাব না এবং কোনো খাবার বা পানি স্পর্শ করব না—মানুষ তোমাকে মাতৃহন্তা বলবে!'\n\nদুদিন অনশনের পর মায়ের অবস্থা খারাপ হলে সা‘দ (রা.) শ্রদ্ধাভরে বললেন: 'হে মা! আপনার যদি একশটা প্রাণও থাকত আর একে একে বেরিয়ে যেত, তবুও আমি এ সত্য দ্বীন ছাড়ব না—চাইলে খান বা না খান!' এ দৃঢ়তা দেখে মা অনশন ভাঙেন এবং আল্লাহ তাআলা সূরা লুকমানের ১৫ নম্বর আয়াত নাজিল করে চিরন্তন বিধান দেন (সহিহ মুসলিম ১৭৪৮, ২৪১২)।",
+          "contentEn": "Deeply devoted to his mother, seventeen-year-old Sa'd (RA) faced an agonizing test when she swore to starve in the open sun until he abandoned Islam. Gently yet firmly, he told her: 'Mother, even if you had a hundred souls and each departed one by one, I will never abandon my faith!' Moved by his certainty, she ate—and Allah revealed Quran 31:15 commanding respect without compromising Tawhid (Muslim 1748)."
+        },
+        {
+          "pageTitleBn": "২. প্রথম তীরন্দাজ ও ওহুদে নবীজির ﷺ পিতা-মাতা কুরবানের ঘোষণা",
+          "pageTitleEn": "2. First Archer of Islam & Honored at Uhud",
+          "continuityBn": "পৃষ্ঠা ১-এর পর আল্লাহর পথে তীরন্দাজি ও নবীজির ﷺ প্রশংসা",
+          "continuityEn": "Continuing from Page 1: Bukhari 2905, 3728, 4059",
+          "contentBn": "ইসলামের ইতিহাসে সর্বপ্রথম আল্লাহর পথে তীর নিক্ষেপকারী ছিলেন সা‘দ ইবনে আবি ওয়াক্কাস (রা.)—যেদিন তিনি সাহাবীদের সাথে মক্কার পথে শুকনো লতাপাতা খেয়েও ধৈর্য ধরেছিলেন (সহিহ বুখারি ৩৭২৮)।\n\nআর ওহুদ যুদ্ধে যখন শত্রুরা ঘিরে ধরেছিল, তখন নবীজি ﷺ নিজের তূণ থেকে তীর বের করে সা‘দকে দিয়ে বলেছিলেন: 'ইরমি ইয়া সা‘দ ফিদাকা আবী ওয়া উম্মী—তীর ছোড়ো হে সা‘দ, আমার পিতা-মাতা তোমার ওপর কুরবান হোক!' আলী (রা.) বলেন: নবীজি ﷺ সা‘দ ছাড়া আর কারো জন্য পিতা-মাতা কুরবানের কথা বলেননি (বুখারি ২৯০৫, ৪০৫৯)।",
+          "contentEn": "First Muslim to loose an arrow in defense of faith (Bukhari 3728), Sa'd (RA) stood beside the Prophet ﷺ during Uhud's darkest moments—handed arrows from the Prophet's own quiver with words Ali (RA) never heard given to another: 'Shoot, O Sa'd—may my father and mother be sacrificed for you!' (Bukhari 2905, 4059)."
+        },
+        {
+          "pageTitleBn": "৩. নবীজির ﷺ বিশেষ দোয়া: 'হে আল্লাহ, সা‘দের দোয়া কবুল করুন!'",
+          "pageTitleEn": "3. Blessed With Unfailing Answered Prayers",
+          "continuityBn": "পৃষ্ঠা ২-এর নৈকট্যের পাশাপাশি নবীজির ﷺ পক্ষ থেকে বিশেষ উপহার",
+          "continuityEn": "Continuing from Page 2: Tirmidhi 3751 & Muslim 2411",
+          "contentBn": "রাসূলুল্লাহ ﷺ সা‘দ (রা.)-এর জন্য বিশেষ দোয়া করেছিলেন: 'আল্লাহুম্মা সাদ্দিদ রামইয়াতাহু ওয়া আজিব দা‘ওয়াতাহু—হে আল্লাহ! সা‘দের তীরকে লক্ষ্যভেদী করুন এবং তাঁর দোয়া কবুল করুন!' (মুস্তাদরাকে হাকিম ৬১১৩, তিরমিযী ৩৭৫১—সহিহ)।\n\nতাঁর দোয়ার বরকতের কারণে সাহাবী ও তাবিঈরা তাঁকে ভয় ও শ্রদ্ধার চোখে দেখতেন; আর তিনি নিজেও কখনো মিথ্যা বা হারাম খাবার স্পর্শ করেননি যাতে দোয়া কবুলের শর্ত অক্ষুণ্ণ থাকে!",
+          "contentEn": "The Prophet ﷺ prayed specifically for him: 'O Allah, direct Sa'd's arrow straight to its mark and answer his supplication whenever he calls upon You!' (Tirmidhi 3751, Al-Hakim). Guarding strictly lawful food and honesty, Sa'd's (RA) prayers became famously answered."
+        },
+        {
+          "pageTitleBn": "৪. বিদায় হজে অসুস্থতা ও 'এক-তৃতীয়াংশ অসিয়ত'-এর বিশ্ববিখ্যাত হাদিস",
+          "pageTitleEn": "4. Farewell Pilgrimage Illness & The One-Third Rule of Wills",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর ১০ম হিজরিতে মক্কায় মারাত্মক অসুস্থতা থেকে ফিকহের ভিত্তি",
+          "continuityEn": "Continuing from Page 3: Bukhari 1295, 2742—'Leave your heirs well-off'",
+          "contentBn": "বিদায় হজে মক্কায় সা‘দ (রা.) এত অসুস্থ হলেন যে মৃত্যুর আশঙ্কা দেখা দিল। নবীজি ﷺ দেখতে এলে তিনি বললেন: 'আমার অঢেল সম্পদ আছে আর একমাত্র কন্যা ছাড়া কোনো ওয়ারিশ নেই—আমি কি আমার সমস্ত বা অর্ধেক সম্পদ দান করে দেব?'\n\nনবীজি ﷺ নিষেধ করে বললেন: 'এক-তৃতীয়াংশই অনেক ('আস-সুলুস কাসির')! তোমার উত্তরাধিকারীদের ধনী রেখে যাওয়া মানুষের কাছে হাত পাতা অবস্থায় রেখে যাওয়ার চেয়ে উত্তম—আর তুমি স্ত্রীর মুখে যে এক লোকমা খাবার তুলে দাও, তাতেও সদকার সওয়াব পাও!' (সহিহ বুখারি ১২৯৫, ২৭৪২; মুসলিম ১৬২৮)।",
+          "contentEn": "Critically ill in Makkah during the Farewell Hajj, Sa'd (RA) asked whether he should bequeath all or half his wealth to charity, having only one daughter. Limiting wills strictly to one-third, the Prophet ﷺ taught golden family wisdom: 'It is better to leave your heirs wealthy than dependent begging from people—and whatever you spend sincerely, even a morsel lifted to your wife's mouth, brings you reward!' (Bukhari 1295, 2742)."
+        },
+        {
+          "pageTitleBn": "৫. কাদিসিয়ার বিজয় ও দজলা নদী পারাপার",
+          "pageTitleEn": "5. Victory at Al-Qadisiyyah & Opening Persia",
+          "continuityBn": "পৃষ্ঠা ৪-এর পর খলিফা উমর (রা.)-এর যুগে পারস্য অভিযানের সর্বাধিনায়ক",
+          "continuityEn": "Continuing from Page 4: Leading Muslim forces safely across the Tigris",
+          "contentBn": "১৫ হিজরিতে খলিফা উমর (রা.) সা‘দ ইবনে আবি ওয়াক্কাস (রা.)-কে পারস্যের কাদিসিয়ায় প্রধান সেনাপতি করে পাঠান। তীব্র লড়াইয়ের সময় শরীরে ফোড়া থাকায় ঘোড়ায় চড়তে না পেরেও ছাদ থেকে প্রজ্ঞার সাথে তিনি সেনাবাহিনী পরিচালনা করেন এবং বিশাল পারস্য বাহিনীকে পরাজিত করেন!\n\nঅতঃপর দজলা (টাইগ্রিস) নদীর স্রোতে নৌকা না পেয়েও আল্লাহ ও তাঁর সাহায্যের ওপর ভরসা করে ঘোড়া চালিয়ে নিরাপদে নদী পার হয়ে পারস্যের রাজধানী মাদায়েন জয় করেন (তাবারি ও আল-বিদায়াহ)।",
+          "contentEn": "Chosen by Caliph Umar (RA) to command Muslim armies at Qadisiyyah (15 AH), Sa'd (RA) led strategically despite painful boils preventing him from riding, shattering Sassanid power before crossing the Tigris river unscathed to open Persia's capital Al-Mada'in."
+        },
+        {
+          "pageTitleBn": "৬. ফিতনা থেকে দূরে থাকা ও সমাপনী শিক্ষা",
+          "pageTitleEn": "6. Avoiding Civil Discord & Peaceful Conclusion",
+          "continuityBn": "পৃষ্ঠা ৫-এর বিজয়ের পর শেষ বয়সে গৃহযুদ্ধ থেকে দূরে থাকার শিক্ষা",
+          "continuityEn": "Continuing from Page 5: Passing away around 55 AH in Al-Aqiq",
+          "contentBn": "পরবর্তীতে মুসলিমদের অভ্যন্তরীণ গৃহযুদ্ধ দেখা দিলে নবীজির ﷺ উপদেশ মেনে সা‘দ (রা.) কোনো মুসলিমের বিরুদ্ধে অস্ত্র ধরেননি; বরং আকীক উপত্যকায় নির্জনে ইবাদতে মগ্ন ছিলেন। ৫৫ হিজরিতে আশারায়ে মুবাশশারাহদের সর্বশেষ ব্যক্তি হিসেবে তিনি ইন্তেকাল করেন—আর তাঁর ওসিয়ত অনুযায়ী বদরের দিন পরা সেই পুরোনো পশমি জুব্বাতেই তাঁকে কাফন দেওয়া হয় (সহিহ মুসলিম ২৯৬৬-এর পূর্বে ও তাবাকাত)!\n\nতাঁর জীবন শেখায়: পরিবারকে ভালোবাসো কিন্তু তাওহীদে অটল থাকো; হালাল রুজি খাও এবং মুসলিমদের ঐক্য নষ্টকারী ঝগড়া থেকে দূরে থাকো।",
+          "contentEn": "Refusing to draw a sword during later civil strife, Sa'd (RA) lived peacefully at Al-Aqiq until becoming the last of the Ten Promised Paradise to pass around 55 AH—buried as he requested in the very worn wool cloak he had worn at Badr. His life joins filial tenderness, fearless Tawhid, and principled restraint."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_abu_dharr",
+      "categoryCode": "sahaba",
+      "storyNumber": 12,
+      "titleBn": "আবু যার আল-গিফারী (রা.): নির্ভীক সত্যবাদিতা, 'রাবাযার একাকী মৃত্যু' ও সরল জীবন",
+      "titleEn": "Abu Dharr al-Ghifari (RA): Fearless Truthfulness & Solitary Departure",
+      "descriptionBn": "একাকী মক্কায় এসে সত্যের সন্ধান, কাবায় রক্তাক্ত হওয়া, দাসদের প্রতি সদ্ব্যবহারের শিক্ষা এবং নবীজির ﷺ ভবিষ্যদ্বাণী অনুযায়ী রাবাযায় একাকী ইন্তেকালের বিবরণ।",
+      "descriptionEn": "Traveling alone to Makkah to find the Prophet ﷺ, learning equality toward workers (Bukhari 30), and fulfilling the prophecy of dying alone in Ar-Rabadhah.",
+      "introBn": "নবী করীম ﷺ যাঁর সম্পর্কে বলেছেন—আকাশের নিচে ও জমিনের ওপরে আবু যাররের চেয়ে অধিক সত্যবাদী কেউ নেই, তিনি দুনিয়াবিমুখ মহান সাহাবী আবু যার আল-গিফারী (রা.)।",
+      "introEn": "Praised by the Prophet ﷺ for unmatched truthfulness and fearless simplicity, Abu Dharr (RA) stood uncompromisingly against arrogance, greed, and mistreatment of the poor (Bukhari 30, 3861).",
+      "fullStoryBn": "লুটেরা গিফার গোত্রে জন্ম নিয়েও মূর্তিপূজা ঘৃণা করতেন জুনদুব ইবনে জুনাদাহ (আবু যার রা.)। মক্কায় এসে গোপনে আলী (রা.)-এর সহায়তায় নবীজির ﷺ দেখা পেয়ে ইসলাম গ্রহণ করেই কাবার সামনে প্রকাশ্যে কালিমা পড়ে মার খান। মদিনায় কাজের মানুষের প্রতি সমতার হাদিস তাঁর মাধ্যমেই এসেছে। শেষ বয়সে নবীজির ﷺ ভবিষ্যদ্বাণী অনুযায়ী রাবাযা মরুভূমিতে একাকী ইন্তেকাল করেন।",
+      "fullStoryEn": "Rejecting idolatry before ever hearing of Islam, Abu Dharr (RA) journeyed quietly to Makkah, embraced Islam before the Prophet ﷺ, and loudly proclaimed his Shahadah at the Ka'bah. Through him we received the golden rule of treating servants like brothers (Bukhari 30), before he fulfilled a prophecy dying alone in the desert of Ar-Rabadhah.",
+      "lengthType": "medium",
+      "arabicOriginalText": "إِخْوَانُكُمْ خَوَلُكُمْ جَعَلَهُمُ اللَّهُ تَحْتَ أَيْدِيكُمْ",
+      "translationBn": "তোমাদের অধীনস্থ সেবক-কর্মীরা তোমাদেরই ভাই; আল্লাহ তাদেরকে তোমাদের অধীন করেছেন। অতএব তোমরা যা খাও তাদেরও তা-ই খাওয়াও, তোমরা যা পরো তাদেরও তা-ই পরাও।",
+      "translationEn": "Your servants are your brothers whom Allah has placed under your authority; so feed them what you eat and clothe them as you clothe yourselves.",
+      "narratorName": "আবু যার আল-গিফারী (রা.) ও ইবনে আব্বাস (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি, সহিহ মুসলিম ও তিরমিযী",
+      "hadithNumber": "সহিহ বুখারি ৩০, ৩৫২২, ৩৮৬১; সহিহ মুসলিম ১৬৬১, ২৪৭৩",
+      "hadithAuthenticity": "মুত্তাফাকুন আলাইহি (সহিহ বুখারি ও মুসলিম)",
+      "lessonsBn": [
+        "কর্মচারী, গৃহকর্মী ও অধীনস্থদের সাথে মানবিক সমতা বজায় রাখা এবং গায়ের রঙ নিয়ে খোঁটা না দেওয়া।",
+        "বিলাসিতা ও সম্পদ জমানোর মোহ ত্যাগ করে সহজ-সরল ও সত্যনিষ্ঠ জীবনযাপন।",
+        "পরিস্থিতি যেমনই হোক, সত্য কথা নির্ভীকভাবে বলা।"
+      ],
+      "lessonsEn": [
+        "Treat employees and domestic helpers with full brotherly dignity (Bukhari 30).",
+        "Live simply without hoarding wealth at the expense of the needy.",
+        "Speak the truth courageously without fearing blame."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 30, 3522, 3861; Sahih Muslim 1661, 2473",
+      "pages": [
+        {
+          "pageTitleBn": "১. দস্যু গোত্রে তাওহীদের সন্ধান ও মক্কার পথে একাকী যাত্রা",
+          "pageTitleEn": "1. Rejecting Idols Before Meeting the Prophet ﷺ",
+          "continuityBn": "সূচনা: গিফার গোত্রে জুনদুব (আবু যার)-এর জন্ম ও তিন বছর আগেই নামাজ শুরু",
+          "continuityEn": "Opening: Bukhari 3861—traveling secretly to Makkah in search of truth",
+          "contentBn": "মক্কা-সিরিয়া বাণিজ্য পথে দস্যুতার জন্য পরিচিত গিফার গোত্রে জন্ম নিলেও জুনদুব ইবনে জুনাদাহ (আবু যার রা.) ছিলেন সম্পূর্ণ ভিন্ন! ইসলাম গ্রহণের তিন বছর আগেই তিনি মূর্তিপূজা ত্যাগ করে এক আল্লাহর দিকে ফিরে নামাজ পড়া শুরু করেছিলেন!\n\nমক্কায় এক নবীর আগমনের খবর পেয়ে ভাই উনাইসকে পাঠিয়ে খবর নেওয়ার পর নিজেই সামান্য খাবার নিয়ে মক্কায় চলে এলেন—এবং নবীজির ﷺ খোঁজ নিতে গিয়ে কুরাইশদের ভয়ে মুখ না খুলে কাবার জমজম পানি খেয়ে রাত কাটাতেন (সহিহ বুখারি ৩৫২২, ৩৮৬১; মুসলিম ২৪৭৩)।",
+          "contentEn": "Born in a tribe notorious for desert raids, Abu Dharr (RA) abandoned idols and prayed to the One True Creator three years before meeting the Prophet ﷺ! Hearing rumors of a Messenger in Makkah, he slipped quietly into the city, surviving for days near the Ka'bah solely on Zamzam water until spotting a trustworthy guide (Bukhari 3522, 3861)."
+        },
+        {
+          "pageTitleBn": "২. আলী (রা.)-এর সাহায্যে সাক্ষাৎ ও কাবায় প্রকাশ্য কালিমা ঘোষণা",
+          "pageTitleEn": "2. Proclaiming the Shahadah Loudly Inside the Ka'bah",
+          "continuityBn": "পৃষ্ঠা ১-এ তিন দিন জমজম পানের পর আলী (রা.)-এর অতিথি হওয়া",
+          "continuityEn": "Continuing from Page 1: Beaten unconscious twice until Abbas (RA) intervenes",
+          "contentBn": "তৃতীয় রাতে আলী (রা.) এই ভিনদেশী মুসাফিরকে দেখে ঘরে নিয়ে যান এবং পরদিন নবী করীম ﷺ-এর কাছে পৌঁছে দেন। ইসলাম গ্রহণ করেই নবীজির ﷺ 'সাবধানে গোপনে ফেরো' পরামর্শ সত্ত্বেও আবু যার বললেন: 'কসম আল্লাহর! আমি তাদের মাঝখানে গিয়ে উচ্চস্বরে ঘোষণা না দিয়ে ফিরব না!'\n\nমসজিদে হারামে ঢুকে চিৎকার করে শাহাদাত পড়তেই কুরাইশরা পিটিয়ে মাটিতে ফেলে দিল—আব্বাস (রা.) এসে বাঁচালেন: 'ওহে! তোমরা গিফার গোত্রের লোককে মারছো? তোমাদের সিরিয়ার বাণিজ্য পথ তো ওদের এলাকার ওপর দিয়েই!' পরদিন আবার একইভাবে তিনি ঘোষণা দিয়ে সাহসিকতা দেখান (সহিহ বুখারি ৩৮৬১)।",
+          "contentEn": "Guided quietly to the Prophet ﷺ by Ali (RA), Abu Dharr (RA) accepted Islam immediately—and despite being advised to return discreetly, strode into the Sacred Mosque proclaiming the Shahadah at the top of his lungs! Beaten bloody until Abbas ibn Abd al-Muttalib warned Quraysh of Al-Ghifar blocking their Syrian trade route, Abu Dharr returned the very next day to repeat his proclamation (Bukhari 3861)."
+        },
+        {
+          "pageTitleBn": "৩. পুরো গিফার ও আসলাম গোত্রের ইসলাম গ্রহণ!",
+          "pageTitleEn": "3. Guiding His Entire Tribe to Islam",
+          "continuityBn": "পৃষ্ঠা ২-এর পর স্বগ্রামে ফিরে নিজের গোত্রকে তাওহীদের দাওয়াত দেওয়া",
+          "continuityEn": "Continuing from Page 2: Bukhari 3517—'May Allah forgive Ghifar!'",
+          "contentBn": "নিজ গোত্রে ফিরে আবু যার (রা.)-এর স্পষ্ট সত্যবাদিতার প্রভাবে কেবল তাঁর মা ও ভাই উনাইসই নন, বরং গিফার গোত্রের অর্ধেক মানুষ সাথে সাথে ইসলাম গ্রহণ করে নিল—বাকিরা নবীজি ﷺ মদিনায় এলে এসে ইসলাম গ্রহণ করে!\n\nতাঁদের আন্তরিকতা দেখে পাশের 'আসলাম' গোত্রও ইসলাম গ্রহণ করলে নবীজি ﷺ খুশি হয়ে দোয়া করেন: 'গিফার গোত্রকে আল্লাহ ক্ষমা করুন, এবং আসলাম গোত্রকে আল্লাহ শান্তি দিন!' (সহিহ বুখারি ৩৫১৭, মুসলিম ২৫১৫)।",
+          "contentEn": "Returning home, Abu Dharr's transparent sincerity converted half the entire Ghifar tribe on the spot, with the rest entering Islam when the Prophet ﷺ reached Madinah—inspiring neighboring Banu Aslam too, earning the prophetic blessing: 'May Allah forgive Ghifar, and grant peace to Aslam!' (Bukhari 3517, Muslim 2515)."
+        },
+        {
+          "pageTitleBn": "৪. বিলাল (রা.)-কে বর্ণ-খোঁটা, অনুশোচনা ও শ্রমিকদের সমতার হাদিস",
+          "pageTitleEn": "4. Repenting to Bilal (RA) & Championing Workers' Rights",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর মদিনায় এসে এক ভুলের পর সারাজীবনের পরিবর্তন",
+          "continuityEn": "Continuing from Page 3: Bukhari 30—'Put your cheek on the dust, O Bilal!'",
+          "contentBn": "মদিনায় একবার রাগের মাথায় আবু যার (রা.) বিলাল (রা.)-কে তাঁর মায়ের বংশ/রঙ তুলে কথা বলে ফেললেন! নবীজি ﷺ শুনে প্রচণ্ড ব্যথিত হয়ে বললেন: 'হে আবু যার! তুমি কি তাঁকে তাঁর মায়ের ব্যাপারে খোঁটা দিলে? নিশ্চয়ই তোমার মধ্যে এখনো জাহেলিয়াতের স্বভাব রয়ে গেছে!'\n\nআবু যার (রা.) এতই লজ্জিত ও অনুতপ্ত হলেন যে মাটিতে নিজের গাল পেতে দিয়ে বললেন: 'হে বিলাল! আমার গালে পা না রাখা পর্যন্ত আমি মাথা তুলব না!'—এবং আজীবন তাঁর অধীনস্থ দাস-সেবকদের ঠিক নিজের মতোই দামি পোশাক পরাতেন (সহিহ বুখারি ৩০, মুসলিম ১৬৬১)।",
+          "contentEn": "Once in Madinah, Abu Dharr (RA) lost his temper and insulted Bilal (RA) over his mother's ancestry. Deeply hurt, the Prophet ﷺ rebuked him sternly: 'You are a man who still carries traces of Jahiliyyah!' Overwhelmed with remorse, Abu Dharr pressed his cheek onto the dirt, refusing to rise until Bilal (RA) pardoned him—and forever dressed his servants identically to himself (Bukhari 30, Muslim 1661)."
+        },
+        {
+          "pageTitleBn": "৫. তাবুকের একাকী উট: 'একাকী হাঁটবে, একাকী মরবে ও একাকী উঠবে!'",
+          "pageTitleEn": "5. Catching Up Alone at Tabuk & A Solemn Prophecy",
+          "continuityBn": "পৃষ্ঠা ৪-এর পর ৯ম হিজরির তাবুক অভিযানে দুর্বল উটের কারণে পিছিয়ে পড়া",
+          "continuityEn": "Continuing from Page 4: 'May Allah have mercy on Abu Dharr!'",
+          "contentBn": "তাবুকের দীর্ঘ ও কঠিন সফরে আবু যার (রা.)-এর দুর্বল উট বসে পড়ায় তিনি পিছিয়ে পড়লেন; তবুও পিছু না হটে নিজেই বোঝা কাঁধে তুলে মরুভূমিতে হেঁটে রওনা হলেন! দূরে ধুলো উড়িয়ে একাকী একজনকে আসতে দেখে নবীজি ﷺ বললেন: 'কুন আবা যার—হয়তো এ আবু যার!'\n\nতাঁকে দেখে নবীজি ﷺ দোয়া করে ভবিষ্যদ্বাণী করলেন: 'আল্লাহ আবু যাররের ওপর রহম করুন! সে একাকী হাঁটে, একাকী মৃত্যুবরণ করবে এবং কিয়ামতের দিন একাকীই পুনরুত্থিত হবে!' (মুস্তাদরাকে হাকিম ৫৫৮৯, সীরাতে ইবনে হিশাম)।",
+          "contentEn": "When his exhausted camel collapsed on the brutal march to Tabuk, Abu Dharr (RA) refused to turn back—slinging his pack across his own shoulders to trudge alone through blistering sand! Spotting a lone silhouette approaching camp, the Prophet ﷺ hoped aloud 'Be Abu Dharr!' and spoke a quiet prophecy: 'May Allah have mercy on Abu Dharr—he walks alone, he will die alone, and he will be raised alone!'"
+        },
+        {
+          "pageTitleBn": "৬. রাবাযা মরুভূমিতে একাকী ইন্তেকাল ও সমাপনী শিক্ষা",
+          "pageTitleEn": "6. Dying Alone in Ar-Rabadhah & Eternal Simplicity",
+          "continuityBn": "পৃষ্ঠা ৫-এর ভবিষ্যদ্বাণী ৩২ হিজরিতে অক্ষরে অক্ষরে বাস্তবায়িত হওয়া",
+          "continuityEn": "Continuing from Page 5: Ibn Mas'ud's caravan arrives right on time",
+          "contentBn": "উসমান (রা.)-এর খিলাফতকালে আবু যার (রা.) দুনিয়ার বিলাসিতা ও বিতর্ক এড়িয়ে মদিনার অদূরে নির্জন 'রাবাযা' মরুভূমিতে স্বেচ্ছায় নির্জনবাস বেছে নিলেন। ৩২ হিজরিতে মৃত্যুশয্যায় তাঁর স্ত্রী ও মেয়ে কাঁদতে থাকলে—যেহেতু কাফন দেওয়ার লোক ছিল না—তিনি হাসিমুখে নবীজির ﷺ সেই কথা স্মরণ করিয়ে বললেন: 'কাঁদবে না! রাস্তার দিকে তাকিয়ে থাকো, আল্লাহর কসম আমার জানাজায় ঈমানদার একটি কাফেলা অবশ্যই এসে পৌঁছাবে!'\n\nতাঁর ইন্তেকালের পরপরই ইরাক থেকে ইবনে মাসউদ (রা.)-এর কাফেলা সেখানে এসে পড়ল—অশ্রুসিক্ত চোখে ইবনে মাসউদ (রা.) নবীজির ﷺ সেই কথা স্মরণ করে তাঁর জানাজা পড়ালেন! (আল-বিদায়াহ ও তাবাকাত)।",
+          "contentEn": "Choosing peaceful solitude at Ar-Rabadhah in 32 AH away from growing luxury, dying Abu Dharr (RA) comforted his weeping wife and daughter who feared no one was near to bury him: 'Do not weep—watch the road, for the Messenger of Allah ﷺ told me a company of believers will pass by!' Scarcely had his soul departed when Ibn Mas'ud's (RA) caravan rode over the dune, weeping as he recalled the Prophet's words and leading the funeral prayer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "packId": "02_seerah_part6",
+  "pageOverrides": [
+    {
+      "storyId": "seerah_conquest_makkah",
+      "lengthType": "long",
+      "pages": [
+        {
+          "pageTitleBn": "১. হুদায়বিয়ার চুক্তিভঙ্গ: বনু খুযাআর ওপর রাতের নৃশংস হামলা",
+          "pageTitleEn": "1. Quraysh Breaks the Treaty With a Night Massacre",
+          "continuityBn": "সূচনা: ৬ষ্ঠ হিজরির সন্ধি ভেঙে ৮ম হিজরিতে মক্কা বিজয়ের প্রেক্ষাপট",
+          "continuityEn": "Opening: How Quraysh violated the peace treaty of Hudaybiyyah in 8 AH",
+          "contentBn": "হুদায়বিয়ার ১০ বছর মেয়াদি সন্ধির ফলে আরবে শান্তি বিরাজ করছিল। ওই সন্ধি অনুযায়ী বনু খুযাআ গোত্র নবীজি ﷺ-এর মিত্র এবং বনু বকর কুরাইশের মিত্র হয়েছিল। কিন্তু মাত্র দুই বছরের মাথায় ৮ম হিজরিতে কুরাইশ পুরোনো শত্রুতার সুযোগ নিয়ে গোপনে অস্ত্র, ঘোড়া ও লোকবল দিয়ে বনু বকরকে সাহায্য করে।\n\nফলে তারা রাতের অন্ধকারে 'আল-ওয়াতীর' জলাশয়ের পাশে ঘুমন্ত বনু খুযাআর নিরস্ত্র মানুষদের ওপর অতর্কিত হামলা চালায়—এমনকি পবিত্র হারাম শরিফের ভেতরে ঢুকে আশ্রয় নেওয়া মানুষদেরও নির্মমভাবে হত্যা করে!",
+          "contentEn": "Under the ten-year Hudaybiyyah pact, Banu Khuza'ah allied with the Prophet ﷺ while Banu Bakr allied with Quraysh. Yet barely two years later in 8 AH, Quraysh chiefs secretly supplied arms and men to Banu Bakr for a brutal night ambush against sleeping Khuza'ah families—pursuing and slaughtering refugees even inside the sacred boundaries of Makkah."
+        },
+        {
+          "pageTitleBn": "২. আমর ইবনে সালিমের মদিনায় আর্তনাদ ও নবীজির ﷺ সাহায্যের শপথ",
+          "pageTitleEn": "2. Amr ibn Salim's Plea Reaches Masjid an-Nabawi",
+          "continuityBn": "পৃষ্ঠা ১-এর নৃশংস হামলার পর প্রাণে বেঁচে মদিনায় নালিশ নিয়ে ছুটে আসা",
+          "continuityEn": "Continuing from Page 1: Survivors race to Madinah seeking justice",
+          "contentBn": "মৃত্যুপুরী থেকে বেঁচে যাওয়া বনু খুযাআর নেতা আমর ইবনে সালিম আল-খুযাঈ একদল মিত্রসহ দ্রুত উট ছুটিয়ে মদিনায় মসজিদে নববীতে উপস্থিত হলেন। নবীজি ﷺ সাহাবীদের মাঝে বসা অবস্থায় আমর হৃদয়বিদারক কবিতায় ফরিয়াদ জানালেন—কীভাবে হারামের ভেতরে সিজদারত ও রুকু অবস্থায় থাকা মানুষদের বিশ্বাসঘাতকভাবে হত্যা করা হয়েছে!\n\nশুনে নবীজি ﷺ-এর চেহারা মর্মবেদনায় গম্ভীর হয়ে উঠল এবং তিনি দাঁড়িয়ে প্রতিজ্ঞা করলেন: 'আমি নিজেকে যেভাবে রক্ষা করি, সেভাবেই তোমাদের রক্ষা করব—হে আমর ইবনে সালিম, তুমি অবশ্যই সাহায্যপ্রাপ্ত হবে!' (সহিহ বুখারি ও ইবনে হিশাম)।",
+          "contentEn": "Surviving chiefs led by Amr ibn Salim al-Khuza'i galloped to Masjid an-Nabawi and stood before the Prophet ﷺ reciting urgent verses of the night betrayal even against worshippers inside the Sanctuary. Deeply moved, the Prophet ﷺ rose and pledged faithfully: 'You shall be aided, O Amr ibn Salim!'—binding himself to defend his wronged allies."
+        },
+        {
+          "pageTitleBn": "৩. নবীজির ﷺ শর্ত ও কুরাইশের পতন: তিনটি বিকল্প প্রস্তাব",
+          "pageTitleEn": "3. Three Terms Offered to Quraysh Before Marching",
+          "continuityBn": "পৃষ্ঠা ২-এর সাহায্যের প্রতিশ্রুতির পর রক্তপাত এড়াতে কুরাইশের কাছে দূত প্রেরণ",
+          "continuityEn": "Continuing from Page 2: Giving Quraysh a fair chance to make amends",
+          "contentBn": "নবীজি ﷺ সরাসরি যুদ্ধ ঘোষণা না করে কুরাইশের কাছে তিনটি ন্যায্য বিকল্প পাঠালেন: ১. নিহত বনু খুযাআবাসীর রক্তপণ (দিয়াত) পরিশোধ করো; ২. অথবা বনু বকরের অপরাধীদের থেকে নিজেদের দায়মুক্ত ঘোষণা করো; ৩. অথবা হুদায়বিয়ার সন্ধি ভেঙে গেছে বলে স্বীকার করো।\n\nকুরাইশের অহংকারী নেতা কারাতাহ ইবনে উমর বলে বসল: 'তৃতীয়টি—সন্ধি ভেঙে গেছে!' পরে অবশ্য কুরাইশ নিজেদের ভুল বুঝতে পেরে আতঙ্কিত হয়ে পড়ে।",
+          "contentEn": "Before mobilizing, the Prophet ﷺ sent Quraysh three fair options: pay blood-money for slain Khuza'ah, disavow Banu Bakr's treachery, or declare the Hudaybiyyah treaty void. Brashly, a Quraysh spokesman opted to declare the treaty void—only for Makkah's elders to immediately panic at the consequences."
+        },
+        {
+          "pageTitleBn": "৪. আবু সুফিয়ানের মদিনা সফর ও নিজের কন্যা উম্মে হাবীবার বিছানা গোটানো",
+          "pageTitleEn": "4. Abu Sufyan's Fruitless Mission to Madinah",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর আতঙ্কিত কুরাইশের আবু সুফিয়ানকে সন্ধি নবায়নের জন্য মদিনায় পাঠানো",
+          "continuityEn": "Continuing from Page 3: Makkah's chief hurries to mend the broken truce",
+          "contentBn": "চুক্তি ভঙ্গের ভয়াবহ পরিণতি আঁচ করতে পেরে আবু সুফিয়ান ছুটে মদিনায় এলেন সন্ধি নবায়ন করতে। প্রথমেই তিনি নিজের কন্যা ও উম্মুল মুমিনীন উম্মে হাবীবা (রা.)-এর গৃহে গিয়ে নবীজি ﷺ-এর চাদরের ওপর বসতে চাইলে কন্যা সাথে সাথে তা গুটিয়ে সরিয়ে নিলেন! বিস্মিত পিতা বললেন: 'মেয়ে, বিছানাটা কি আমার চেয়ে উত্তম, না আমি এর যোগ্য নই?' কন্যা দৃঢ়ভাবে বললেন: 'এটি আল্লাহর রাসূলের ﷺ পবিত্র বিছানা, আর আপনি মুশরিক!'\n\nঅতঃপর নবীজি ﷺ, আবু বকর, উমর, উসমান ও আলী (রা.)—সবার কাছে গিয়ে তিনি ব্যর্থ হয়ে শূন্য হাতে মক্কায় ফিরে যান।",
+          "contentEn": "Alarmed, Makkah's chief Abu Sufyan hurried to Madinah to salvage the treaty. Stopping first at the home of his daughter Umm Habibah (RA), now the Prophet's ﷺ wife, he went to sit on the Prophet's mat—only for her to fold it away immediately! 'It is the Messenger's mat, and you are an unclean polytheist,' she declared firmly. Turned away from renewing the pact by every leader, Abu Sufyan rode back to Makkah empty-handed."
+        },
+        {
+          "pageTitleBn": "৫. কঠোর গোপনীয়তা ও নবীজির ﷺ দোয়া: 'মক্কার চোখ ও কান অন্ধ করে দিন!'",
+          "pageTitleEn": "5. Complete Secrecy to Prevent Bloodshed in Makkah",
+          "continuityBn": "পৃষ্ঠা ৪-এ আবু সুফিয়ান ফিরে যাওয়ার পর মদিনায় নীরব যুদ্ধপ্রস্তুতি",
+          "continuityEn": "Continuing from Page 4: Mobilizing quietly so Makkah cannot dig in for slaughter",
+          "contentBn": "রাসূলুল্লাহ ﷺ চেয়েছিলেন পবিত্র মক্কায় যেন কোনো রক্তক্ষয়ী যুদ্ধ না হয়—অতর্কিত মহাশক্তি দেখে কুরাইশ যেন বিনা যুদ্ধে আত্মসমর্পণ করে! এজন্য তিনি মদিনা ও মিত্র গোত্রগুলোতে প্রস্তুতির নির্দেশ দিয়েও গন্তব্য সম্পূর্ণ গোপন রাখলেন এবং দোয়া করলেন:\n\n'হে আল্লাহ! আপনি কুরাইশের চোখ ও গোয়েন্দাদের অন্ধ করে দিন, যাতে আমরা আকস্মিকভাবে তাদের দেশে পৌঁছে যেতে পারি!' মদিনার সব রাস্তা পাহারা দিয়ে বন্ধ করে দেওয়া হলো (ইবনে হিশাম ও মুসনাদ)।",
+          "contentEn": "Above all, the Prophet ﷺ wanted the Sacred City liberated without a bloody street battle—hoping overwhelming sudden arrival would make resistance impossible. Keeping the destination strictly classified even while summoning allied tribes, he prayed: 'O Allah, keep spies and reports from Quraysh until we arrive suddenly at their gates!'"
+        },
+        {
+          "pageTitleBn": "৬. হাতিব ইবনে আবি বালতা‘আ (রা.)-এর চিঠি ফাঁস ও নবীজির ﷺ অসাধারণ ক্ষমা",
+          "pageTitleEn": "6. Hatib's Intercepted Letter & The Honor of Badr",
+          "continuityBn": "পৃষ্ঠা ৫-এর কঠোর গোপনীয়তার মাঝে একজন সাহাবীর মানবিক দুর্বলতা",
+          "continuityEn": "Continuing from Page 5: A secret message caught on the road to Makkah",
+          "contentBn": "রওনা হওয়ার আগে বদরী সাহাবী হাতিব ইবনে আবি বালতা‘আ (রা.) মক্কায় নিজের স্ত্রী-সন্তানের নিরাপত্তার চিন্তায় কুরাইশকে অভিযান সম্পর্কে সতর্ক করে এক নারীর হাতে গোপন চিঠি পাঠান! সাথে সাথেই জিবরীল (আ.) ওহীর মাধ্যমে তা নবীজি ﷺ-কে জানিয়ে দেন। আলী ও মিকদাদ (রা.) 'রওদাতু খাখ' থেকে চিঠিটি উদ্ধার করেন (সহিহ বুখারি ৩০০৭, ৪২৭৪)।\n\nউমর (রা.) ক্রোধে হত্যা করতে চাইলেও নবীজি ﷺ হাতিবের ওজর শুনে বললেন: 'হাতিব সত্য বলেছে! সে তো বদরে অংশ নিয়েছিল; আর তুমি কী জানো—হয়তো আল্লাহ বদরবাসীদের দিকে তাকিয়ে বলেছেন: তোমরা যা ইচ্ছা করো, আমি তোমাদের ক্ষমা করে দিয়েছি!' এ ঘটনায় সূরা আল-মুমতাহিনার (৬০:১) সূচনা নাজিল হয়।",
+          "contentEn": "Anxious about his defenseless family in Makkah, Badr veteran Hatib ibn Abi Balta'ah (RA) sent a secret note warning Quraysh through a woman courier. Revelation alerted the Prophet ﷺ instantly; Ali (RA) intercepted the letter at Rawdat Khakh (Bukhari 3007, 4274). When Umar (RA) demanded execution for treason, the Prophet ﷺ accepted Hatib's sincere explanation and said gently: 'He witnessed Badr! Perhaps Allah looked upon the people of Badr and said: Do as you wish, for I have forgiven you!'"
+        },
+        {
+          "pageTitleBn": "৭. ১০,০০০ সাহাবীর বিশাল কাফেলা নিয়ে রমজানে যাত্রা",
+          "pageTitleEn": "7. Ten Thousand Believers March in Ramadan (8 AH)",
+          "continuityBn": "পৃষ্ঠা ৬-এর পর ১০ই রমজান মদিনা থেকে ১০ হাজার মুজাহিদের অভিযাত্রা",
+          "continuityEn": "Continuing from Page 6: Setting out in Ramadan 8 AH",
+          "contentBn": "৮ম হিজরির ১০ই রমজান (জানুয়ারি ৬৩০ খ্রি.) নবীজি ﷺ ১০,০০০ সাহাবীর বিশাল, সুশৃঙ্খল বাহিনী নিয়ে মক্কা অভিমুখে যাত্রা করলেন (সহিহ বুখারি ৪২৭৬)। পথে সুলাইম, মুযায়না ও গিফার গোত্রগুলোও যোগ দেয়।\n\nপথিমধ্যে 'আল-কুদাইদ' স্থানে পৌঁছে গরমের তীব্র কষ্ট দেখে নবীজি ﷺ সব সাহাবীকে রোজা ভেঙে পানি পান করার অনুমতি দিলেন ও নিজে প্রকাশ্যে পান করে উদারতার দৃষ্টান্ত স্থাপন করলেন—যাতে সবাই সুস্থ থাকেন (সহিহ বুখারি ১৯৪৪, ৪২৭৫)।",
+          "contentEn": "On the 10th of Ramadan, 8 AH, the Prophet ﷺ marched out of Madinah with ten thousand believers—growing along the road as allied tribes joined (Bukhari 4276). Seeing travelers suffering in fierce heat near Al-Kudayd, he openly lifted a cup of water in front of all to break his fast and ease his followers' burden (Bukhari 1944, 4275)."
+        },
+        {
+          "pageTitleBn": "৮. জুহফায় চাচা আব্বাস (রা.)-এর হিজরত ও মুসলিম দলে যোগদান",
+          "pageTitleEn": "8. Uncle Abbas (RA) Joins as the Last Makkan Emigrant",
+          "continuityBn": "পৃষ্ঠা ৭-এর মক্কা-পথে কুদাইদ ও জুহফায় চাচা আব্বাস (রা.)-এর সাক্ষাৎ",
+          "continuityEn": "Continuing from Page 7: Meeting his uncle migrating out of Makkah",
+          "contentBn": "জুহফা নামক স্থানে পৌঁছালে নবীজি ﷺ-এর চাচা আল-আব্বাস ইবনে আবদুল মুত্তালিব (রা.) সপরিবারে মক্কা থেকে হিজরত করে মদিনার পথে আসছিলেন! নবীজি ﷺ তাঁকে সাদরে গ্রহণ করে বললেন: 'হে চাচা! আপনি আমার শেষ মুহাজির, যেমন আমি শেষ নবী!'\n\nআব্বাস (রা.) মক্কার অসহায় মানুষদের প্রতি গভীর মমতা পোষণ করতেন—তাই তিনিও মক্কার অনিবার্য রক্তপাত ঠেকাতে ব্যাকুল হয়ে নবীজি ﷺ-এর সাথে চললেন।",
+          "contentEn": "At Al-Juhfah, they met the Prophet's own uncle Al-Abbas ibn Abd al-Muttalib (RA) riding north with his family to migrate! Greeting him warmly, the Prophet ﷺ remarked: 'Uncle, you are the last of the emigrants, just as I am the last of the Prophets!' Together they looked for a way to spare Makkah any bloodshed."
+        },
+        {
+          "pageTitleBn": "৯. 'মাররুয যাহরান'-এ রাতের আকাশ আলোকিত করা ১০,০০০ মশাল",
+          "pageTitleEn": "9. Ten Thousand Campfires Light the Night at Marr az-Zahran",
+          "continuityBn": "পৃষ্ঠা ৮-এর পর মক্কার ঠিক এক মনজিল দূরে শত্রুকে ভীত করার মনস্তাত্ত্বিক কৌশল",
+          "continuityEn": "Continuing from Page 8: Camping unseen just miles outside Makkah",
+          "contentBn": "মক্কার অদূরে 'মাররুয যাহরান' উপত্যকায় রাতের আঁধারে শিবির গাড়ল ১০,০০০ সাহাবীর বাহিনী। নবীজি ﷺ এক অভিনব নির্দেশ দিলেন: প্রত্যেক সৈনিক আলাদা আলাদা করে আগুন জ্বালাবে!\n\nফলে অন্ধকার মরুভূমিতে একসাথে ১০,০০০ মশাল জ্বলে উঠে মক্কার দিগন্ত আলোকিত করে ফেলল! আর কুরাইশরা তখনো জানে না তাদের শহরের দোরগোড়ায় কী অবিশ্বাস্য শক্তি এসে দাঁড়িয়েছে!",
+          "contentEn": "Reaching Marr az-Zahran just outside Makkah under nightfall, the Prophet ﷺ ordered every single soldier to light his own separate campfire. Instantly, ten thousand flames illuminated the desert sky—an overwhelming sight designed to break Quraysh's will to fight before dawn."
+        },
+        {
+          "pageTitleBn": "১০. খচ্চরের পিঠে আব্বাস (রা.) ও অন্ধকারে আবু সুফিয়ানের আত্মসমর্পণ",
+          "pageTitleEn": "10. Abbas (RA) Finds Abu Sufyan Scouting in the Dark",
+          "continuityBn": "পৃষ্ঠা ৯-এর দশ হাজার আগুনের লেলিহান শিখা দেখে মক্কা থেকে বের হওয়া আবু সুফিয়ান",
+          "continuityEn": "Continuing from Page 9: Stunned by the sea of fires, Abu Sufyan ventures out to investigate",
+          "contentBn": "রাতের আকাশে ১০,০০০ আগুনের আলো দেখে স্তম্ভিত আবু সুফিয়ান ও বুদাইল বের হয়ে এলেন খোঁজ নিতে। এদিকে আব্বাস (রা.) নবীজি ﷺ-এর সাদা খচ্চরে চড়ে মক্কাকে সতর্ক করে শান্তির দূত খুঁজতে বেরিয়েছিলেন। হঠাৎ তিনি অন্ধকারে আবু সুফিয়ানের কণ্ঠ চিনে ডাক দিলেন!\n\nআব্বাস (রা.) বললেন: 'আবু হানযালা! রাসূলুল্লাহ ﷺ এমন বাহিনী নিয়ে এসেছেন যাদের মোকাবিলা করার ক্ষমতা তোমাদের নেই—আমার খচ্চরের পেছনে উঠে বসো, নইলে সকালবেলা প্রাণ বাঁচানো যাবে না!' আব্বাস (রা.) তাঁকে শিবির পেরিয়ে সরাসরি নবীজি ﷺ-এর তাঁবুতে নিয়ে গেলেন।",
+          "contentEn": "Dazzled by endless campfires, Abu Sufyan slipped out into the dark to scout—and nearly collided with Al-Abbas (RA), who had ridden out on the Prophet's white mule hoping to warn a Makkan elder into surrender. Recognizing Abu Sufyan's voice, Abbas urged him onto the back of his mule and escorted him straight past sentries to the Prophet's tent."
+        },
+        {
+          "pageTitleBn": "১১. আবু সুফিয়ানের সকাল: 'লা ইলাহা ইল্লাল্লাহ' ও ইসলামের চূড়ান্ত নিরাপত্তা",
+          "pageTitleEn": "11. Abu Sufyan Accepts Islam at Dawn & Receives Amnesty",
+          "continuityBn": "পৃষ্ঠা ১০-এ রাতভর নবীজির ﷺ তাঁবুতে থাকার পর ভোরের সাক্ষাৎ",
+          "continuityEn": "Continuing from Page 10: Morning dialogue between the Prophet ﷺ and Makkah's leader",
+          "contentBn": "ফজরের সময় সাহাবীদের ওযু, নামাজ ও ভক্তি দেখে আবু সুফিয়ান অভিভূত হয়ে গেলেন। নবীজি ﷺ তাঁকে জিজ্ঞেস করলেন: 'হে আবু সুফিয়ান! এখনো কি সময় হয়নি যে তুমি জানবে আল্লাহ ছাড়া কোনো উপাস্য নেই এবং আমি আল্লাহর রাসূল?' আবু সুফিয়ান কালিমায়ে শাহাদাত পাঠ করে ইসলাম গ্রহণ করলেন!\n\nআব্বাস (রা.) অনুরোধ করলেন আবু সুফিয়ান সম্মানপ্রিয় মানুষ—তাঁকে বিশেষ মর্যাদা দিন। তখনই মমতাময় নবীজি ﷺ ঘোষণা করলেন: 'যে ব্যক্তি আবু সুফিয়ানের ঘরে প্রবেশ করবে সে নিরাপদ; যে মসজিদুল হারামে প্রবেশ করবে সে নিরাপদ; আর যে নিজের ঘরের দরজা বন্ধ করে থাকবে সে-ও নিরাপদ!' (সহিহ মুসলিম ১৭৮০)।",
+          "contentEn": "At dawn, watching ten thousand believers rise simultaneously in orderly prayer awed Abu Sufyan. Asked gently if it was not yet time to recognize the truth, Abu Sufyan testified to Allah's Oneness and Muhammad's ﷺ Prophethood! To secure bloodless entry, the Prophet ﷺ proclaimed an unprecedented general amnesty: 'Whoever enters Abu Sufyan's house is safe; whoever enters Masjid al-Haram is safe; and whoever shuts his own door is safe!' (Muslim 1780)."
+        },
+        {
+          "pageTitleBn": "১২. সা‘দ ইবনে উবাদার ক্রোধ ও আলী (রা.)-কে ক্ষমার পতাকা দান",
+          "pageTitleEn": "12. 'Today Is the Day of Mercy': Replacing the Banner",
+          "continuityBn": "পৃষ্ঠা ১১-এ নিরাপত্তা ঘোষণার পর মক্কায় প্রবেশের কৌশল ও সা‘দের উক্তি সংশোধন",
+          "continuityEn": "Continuing from Page 11: Ensuring no Companion enters Makkah seeking vengeance",
+          "contentBn": "চারটি দিক থেকে শৃঙ্খলার সাথে মক্কায় প্রবেশের পূর্বে পাহাড়ি চূড়ায় দাঁড়িয়ে আব্বাস (রা.) আবু সুফিয়ানকে একের পর এক মুসলিম গোত্রগুলোর কুচকাওয়াজ দেখালেন। এমন সময় আনসারদের পতাকাবাহী সা‘দ ইবনে উবাদা (রা.) আবেগে বলে ফেললেন: 'আজ রক্তপাতের দিন! আজ কাবার (প্রতিশোধ)-এর দিন!'\n\nআবু সুফিয়ানের মুখে কথাটি শোনা মাত্রই নবীজি ﷺ অসন্তুষ্ট হয়ে ঘোষণা করলেন: 'সা‘দ ভুল বলেছে! বরং আজ তো কাবার সম্মান বৃদ্ধির দিন, আজ তো ক্ষমা ও দয়ার দিন ('আল-ইয়াওম ইয়াওমুল মারহামাহ')!'—এবং সা‘দের হাত থেকে পতাকা নিয়ে তাঁর পুত্র কায়েস বা আলী (রা.)-কে দিয়ে সম্পূর্ণ রক্তপাতহীন নির্দেশ জারি করলেন (সহিহ বুখারি ৪২৮০)।",
+          "contentEn": "As divisions paraded past Abu Sufyan into the valley, one commander, Sa'd ibn Ubadah (RA), cried in excitement: 'Today is the day of great slaughter!' Hearing that, the Prophet ﷺ immediately rejected vengeance: 'Sa'd spoke wrongly—rather, today is the day of mercy (Yawm al-Marhamah), the day Allah honors the Ka'bah!' And he transferred the banner so only forgiveness entered Makkah (Bukhari 4280)."
+        },
+        {
+          "pageTitleBn": "১৩. বিনয়ের চূড়ান্ত দৃশ্য: উটের পিঠে মাথা নত করে সূরা ফাতহ তিলাওয়াত",
+          "pageTitleEn": "13. Unmatched Humility: Entering Makkah With Bowed Head",
+          "continuityBn": "পৃষ্ঠা ১২-এ ক্ষমার নির্দেশের পর মক্কার ভেতরে বিজয়ীবেশে প্রবেশের মুহূর্ত",
+          "continuityEn": "Continuing from Page 12: How the Conqueror ﷺ entered the city that expelled him",
+          "contentBn": "ইতিহাসের কোনো দিগ্বিজয়ী সম্রাট শহরের ভেতর ঢোকেন দাম্ভিক ঘোড়ায় বুক ফুলিয়ে। অথচ মক্কায়—যে শহর তাঁকে ৮ বছর আগে তাড়িয়ে দিয়েছিল—প্রবেশের মুহূর্তে রাসূলুল্লাহ ﷺ নিজের উটের পিঠে মাথা এতটা নিচু করে রেখেছিলেন যে তাঁর পবিত্র দাড়ি প্রায় কুজার সাথে লেগে যাচ্ছিল! (ইবনে হিশাম ও মুসনাদ)।\n\nমুখে কোনো অহংকার নয়, বরং ধীর-মধুর কম্পিত কণ্ঠে তিনি 'তারজি' (সুর) করে সূরা আল-ফাতহ তিলাওয়াত করছিলেন (সহিহ বুখারি ৪২৮১, ৫০৪৭)—নিজের সমস্ত বিজয়কে একমাত্র আল্লাহর অনুগ্রহ হিসেবে নিবেদন করে!",
+          "contentEn": "Conquerors normally ride into fallen capitals erect with pride. Entering Makkah—the city that starved his family and plotted his murder—Muhammad ﷺ bowed his head so low upon his camel that his beard nearly touched the saddle, reciting Surah al-Fath in soft, humble gratitude (Bukhari 4281, 5047), attributing every atom of triumph to Allah alone."
+        },
+        {
+          "pageTitleBn": "১৪. খালিদ ইবনুল ওয়ালিদের দিকে সামান্য সংঘর্ষ ও সাধারণ ক্ষমার নিষেধাজ্ঞা",
+          "pageTitleEn": "14. Strict Orders Against Fighting Except in Self-Defense",
+          "continuityBn": "পৃষ্ঠা ১৩-এর চার দিক থেকে প্রবেশের সময় দক্ষিণ প্রান্তে ছোট্ট প্রতিরোধ",
+          "continuityEn": "Continuing from Page 13: Three divisions enter silently; only one meets resistance",
+          "contentBn": "নবীজি ﷺ প্রতিটি সেনাপতিকে কঠোর আদেশ দিয়েছিলেন: 'কেউ যেন অস্ত্র না চালায়, কেবল যে আক্রমণ করবে তাকে ছাড়া!' তিনটি দিক থেকে বিনাবাধায় প্রবেশ সম্পন্ন হয়। কেবল দক্ষিণ দিকে খালিদ ইবনুল ওয়ালিদ (রা.)-এর বাহিনীর সামনে ইকরিমা ও সাফওয়ান কিছু উগ্র যুবক নিয়ে তীর ছুড়লে সামান্য সংঘর্ষে ১২-১৩ জন আক্রমণকারী ও ২-৩ জন মুসলিম শহীদ হন—বাকি ৯৯.৯% মক্কা একটি তলোয়ারের আঁচড় ছাড়াই বিজিত হয়! (সহিহ মুসলিম ১৭৮০)।",
+          "contentEn": "Every commander held strict orders: 'Do not fight anyone unless they attack you!' Three columns entered Makkah in absolute peace; only in the lower valley did a handful of diehards under Ikrimah and Safwan shoot arrows at Khalid ibn al-Walid's column, quickly dispersing with minimal casualties—delivering a virtually bloodless liberation (Muslim 1780)."
+        },
+        {
+          "pageTitleBn": "১৫. কাবার চারপাশের ৩৬০ মূর্তি অপসারণ: 'জাআল হাক্কু ওয়া যাহাকাল বাতিল'",
+          "pageTitleEn": "15. Clearing 360 Idols From the Ka'bah",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর মসজিদুল হারামে প্রবেশ করে মূর্তিমুক্ত তাওহীদ প্রতিষ্ঠা",
+          "continuityEn": "Continuing from Page 14: Purifying Allah's Sacred House",
+          "contentBn": "রাসূলুল্লাহ ﷺ মসজিদুল হারামে প্রবেশ করে প্রথমে হজরে আসওয়াদে লাঠি দিয়ে ইশারা করে চুম্বন দিয়ে তাওয়াফ শুরু করলেন। কাবার চারপাশে তখন সীসা দিয়ে গাঁথা ছিল ৩৬০টি মূর্তি! নবীজি ﷺ হাতে থাকা ধনুকের প্রান্ত দিয়ে প্রতিটি মূর্তিকে স্পর্শ করছিলেন আর উচ্চারণ করছিলেন কুরআনের চিরন্তন বাণী:\n\n'জাআল হাক্কু ওয়া যাহাকাল বাতিলু, ইন্নাল বাতিলা কানা যাহূকা—সত্য এসেছে এবং মিথ্যা বিলুপ্ত হয়েছে; নিশ্চয়ই মিথ্যা বিলুপ্ত হওয়ারই ছিল!' (সূরা বনী ইসরাঈল ১৭:৮১)। সাথে সাথেই মূর্তিগুলো মুখ থুবড়ে ভেঙে পড়ছিল (সহিহ বুখারি ২৪৭৮, ৪২৮৭)।",
+          "contentEn": "Entering Masjid al-Haram, the Prophet ﷺ touched the Black Stone with his staff, circled the Ka'bah, and confronted the 360 idols anchored in lead around its courtyard. Pointing his bow at each idol, he recited Quran 17:81—'Truth has come, and falsehood has perished; indeed falsehood is ever bound to perish!'—and one by one they crashed down (Bukhari 2478, 4287)."
+        },
+        {
+          "pageTitleBn": "১৬. কাবার ভেতরে সালাত ও চাবি রক্ষক উসমান ইবনে তালহার প্রতি ন্যায়বিচার",
+          "pageTitleEn": "16. Praying Inside the Ka'bah & Returning Its Key Forever",
+          "continuityBn": "পৃষ্ঠা ১৫-এ কাবার বাইরের মূর্তি পরিষ্কার করার পর ভেতরে প্রবেশ",
+          "continuityEn": "Continuing from Page 15: Purifying inside the Ka'bah and honoring trusts",
+          "contentBn": "কাবার বাইরের মূর্তি পরিষ্কারের পর নবীজি ﷺ কাবার তত্ত্বাবধায়ক উসমান ইবনে তালহার কাছ থেকে চাবি নিয়ে দরজা খুললেন, ভেতরের অঙ্কিত ছবিগুলো মুছে ফেলতে বললেন এবং কাবার ভেতরে (উসামা ও বিলাল রা.-কে নিয়ে) দুটি স্তম্ভের মাঝে দাঁড়িয়ে সালাত আদায় করলেন (সহিহ বুখারি ২৯৮৮, ৪৪০০)।\n\nঅতঃপর আলী (রা.) বা আব্বাস (রা.) কাবার চাবির দায়িত্ব চাইলেও সূরা আন-নিসার (৪:৫৮) আমানতের আয়াত অনুযায়ী নবীজি ﷺ চাবিটি স্থায়ীভাবে আগের রক্ষক উসমান ইবনে তালহার হাতেই ফিরিয়ে দিলেন—যে চাবি আজও কিয়ামত পর্যন্ত তাঁদের বংশের হাতেই সংরক্ষিত আছে!",
+          "contentEn": "Inside the Ka'bah, after ordering all murals erased, the Prophet ﷺ prayed between two pillars alongside Bilal and Usamah (RA) (Bukhari 2988, 4400). When relatives asked to hold the prestigious key to the Ka'bah, revelation commanded returning trusts to their rightful keepers (Quran 4:58)—so he returned the key permanently to Uthman ibn Talhah and his family, who hold it to this very day!"
+        },
+        {
+          "pageTitleBn": "১৭. কাবার দরজায় দাঁড়িয়ে পরাজিত কুরাইশের উদ্দেশ্যে ঐতিহাসিক প্রশ্ন",
+          "pageTitleEn": "17. At the Ka'bah Door: 'What Do You Think I Will Do With You?'",
+          "continuityBn": "পৃষ্ঠা ১৬-এ কাবার ভেতরের সালাত শেষে কুরাইশের অগণিত জনতার মুখোমুখি হওয়া",
+          "continuityEn": "Continuing from Page 16: Stepping onto the threshold before silent Quraysh",
+          "contentBn": "সারা মক্কার মানুষ তখন রুদ্ধশ্বাসে কাবা প্রাঙ্গণে জড়ো হয়ে কাঁপছে! যারা ১৩ বছর তাঁকে অত্যাচার করেছে, খাব্বাব-বিলালকে পিষ্ট করেছে, খাদিজা-সুহাইবদের সর্বস্ব লুটেছে এবং উহুদ-খন্দকে তাঁর রক্ত ঝরিয়েছে—তারা সবাই আজ অসহায় বন্দি!\n\nকাবার চৌকাঠে দাঁড়িয়ে নবীজি ﷺ হামদ-সানা পাঠ করে প্রশ্ন করলেন: 'হে কুরাইশ সম্প্রদায়! আজ আমি তোমাদের সাথে কেমন আচরণ করব বলে তোমরা মনে করো?' ভীতসন্ত্রস্ত জনতা মাথা নত করে বলল: 'আমরা কেবল কল্যাণের আশা করি! আপনি তো সম্মানিত ভাই এবং সম্মানিত ভাইয়ের সন্তান!'",
+          "contentEn": "Now all of Makkah stood trembling in the courtyard—the very chiefs who mocked him, tortured Bilal and Sumayyah, starved his clan, and fought him at Uhud and Khandaq. Framing the Ka'bah's doorframe, the Prophet ﷺ asked: 'O people of Quraysh, what do you think I am about to do to you?' In hushed dread they murmured: 'Only good—you are a noble brother, son of a noble brother!'"
+        },
+        {
+          "pageTitleBn": "১৮. 'লা তাছরীবা আলাইকুমুল ইয়াওম—যাও, তোমরা সবাই মুক্ত!'",
+          "pageTitleEn": "18. 'No Blame Upon You Today—Go, You Are All Free!'",
+          "continuityBn": "পৃষ্ঠা ১৭-এ ভীত কুরাইশদের উত্তরের পর মানব-ইতিহাসের সর্বশ্রেষ্ঠ ক্ষমার ঘোষণা",
+          "continuityEn": "Continuing from Page 17: Speaking the exact mercy of Prophet Yusuf (AS)",
+          "contentBn": "পৃথিবীর অন্য যেকোনো বিজয়ী হলে সেদিন প্রতিশোধের রক্তনদী বইয়ে দিত! কিন্তু রাহমাতুল্লিল আলামীন রাসূলুল্লাহ ﷺ হযরত ইউসুফ (আ.)-এর সেই পবিত্র বাণীই উচ্চারণ করলেন:\n\n'আজ তোমাদের বিরুদ্ধে কোনো ভর্ৎসনা বা অভিযোগ নেই! আল্লাহ তোমাদের ক্ষমা করুন—তিনিই সর্বশ্রেষ্ঠ দয়ালু! (সূরা ইউসুফ ১২:৯২)। ইযহাবু ফাআনতুমুত তুলাকা—যাও, তোমরা সবাই আজ মুক্ত!' (সিরাতে ইবনে হিশাম ও বায়হাকি)। একটি বাক্যে শত বছরের শত্রুতা সেদিন গলে পানি হয়ে গেল এবং শত্রুরা ইসলামের প্রেমে পাগল হয়ে গেল!",
+          "contentEn": "In a moment when any earthly ruler would have unleashed retribution, the Messenger of Mercy echoed Yusuf's exact words from Quran 12:92: 'No blame upon you today! May Allah forgive you, for He is the Most Merciful of the merciful. Go—for you are all free (At-Tulaqa)!' In one immortal sentence, decades of hatred dissolved into astonishment and love."
+        },
+        {
+          "pageTitleBn": "১৯. কাবার ছাদে বিলাল (রা.)-এর আজান: সাম্য ও তাওহীদের বিজয় ঘোষণা",
+          "pageTitleEn": "19. Bilal (RA) Calls the Adhan Atop the Holy Ka'bah",
+          "continuityBn": "পৃষ্ঠা ১৮-এ সাধারণ ক্ষমার পর জোহরের নামাজের সময় কাবার চূড়ায় আরোহণ",
+          "continuityEn": "Continuing from Page 18: A former slave ascends Islam's holiest sanctuary",
+          "contentBn": "যে হাবশী ক্রীতদাস বিলাল (রা.)-কে একসময় এই মক্কারই তপ্ত বালুতে শুইয়ে পাথর চাপা দেওয়া হতো 'আহাদ' বলার অপরাধে—ঠিক সেই জোহরের সময় নবীজি ﷺ তাঁকে নির্দেশ দিলেন পবিত্র কাবা ঘরের ছাদে উঠে আজান দিতে!\n\nমক্কার বাতাস কাঁপিয়ে বিলাল (রা.)-এর দরাজ কণ্ঠে ধ্বনিত হলো: 'আল্লাহু আকবার, আল্লাহু আকবার... আশহাদু আল্লা ইলাহা ইল্লাল্লাহ...'! কুরাইশের দাম্ভিক বর্ণবাদ চিরতরে পদদলিত হলো এবং প্রতিষ্ঠিত হলো তাকওয়াভিত্তিক সাম্য।",
+          "contentEn": "Minutes later, at Dhuhr, the Prophet ﷺ turned to Bilal ibn Rabah (RA)—once dragged in chains and pinned under scorching sand in this very city—and commanded him to climb atop the Ka'bah itself! As Bilal's booming 'Allahu Akbar!' echoed across Makkah's hills, every barrier of race, class, and pride shattered forever."
+        },
+        {
+          "pageTitleBn": "২০. ফাতিহ মক্কা ও আনসারদের মদিনা ফিরে যাওয়া নিয়ে নবীজির ﷺ ভালোবাসা",
+          "pageTitleEn": "20. Reassuring the Ansar: 'My Life & Death Are With You!'",
+          "continuityBn": "পৃষ্ঠা ১৯-এর পর আনসারদের মনে এক কোমল ভয় ও নবীজির ﷺ আবেগময় উত্তর",
+          "continuityEn": "Continuing from Page 19: Will the Prophet ﷺ leave Madinah now that Makkah is free?",
+          "contentBn": "সাফা পাহাড়ে দাঁড়িয়ে নবীজি ﷺ যখন দোয়া করছিলেন, তখন মদিনার আনসার সাহাবীদের মনে এক মৃদু দুঃখ ও ভয় জাগল—আহারে, আল্লাহ তো নিজ জন্মভূমি মক্কা বিজয় করিয়ে দিলেন; নবীজি ﷺ কি তবে আর মদিনায় ফিরবেন না, মক্কাতেই থেকে যাবেন?\n\nসহিহ মুসলিমে (১৭৮০) বর্ণিত হয়েছে, আনসারদের মনের কথা বুঝে নবীজি ﷺ সাথে সাথে ঘোষণা দিলেন: 'ম‘আযাল্লাহ! (আল্লাহ না করুন!) আমার জীবন তোমাদের সাথে, এবং আমার মৃত্যুও তোমাদের সাথেই (মদিনাতেই) হবে!'—একটি ওয়াদাও তিনি ভোলেননি।",
+          "contentEn": "Watching him pray on Mount Safa, Madinah's Ansar quietly feared: 'Now that Allah has given him back his homeland, will he remain in Makkah?' Reading their worry, the Prophet ﷺ vowed immediately: 'God forbid! My life is with you, and my death is with you!' (Muslim 1780)—never abandoning those who stood by him in exile."
+        },
+        {
+          "pageTitleBn": "২১. ইকরিমা ইবনে আবি জাহলের পলায়ন ও নবীজির ﷺ অবিশ্বাস্য মায়া",
+          "pageTitleEn": "21. Forgiving Even Bitterest Foes Like Ikrimah & Hind",
+          "continuityBn": "পৃষ্ঠা ২০-এর পাশাপাশি হাতেগোনা কয়েকজন অপরাধীর মধ্যেও তওবাকারীদের প্রতি ক্ষমা",
+          "continuityEn": "Continuing from Page 20: How mercy reached even Abu Jahl's son and Hind",
+          "contentBn": "সবাইকে ক্ষমা করলেও হাতেগোনা কয়েকজন ভয়ংকর যুদ্ধাপরাধী (যাঁরা নিরীহ মুসলিম বা দূতদের নির্মমভাবে হত্যা করেছিল) মৃত্যুভয়ে পালিয়ে যাচ্ছিল। অথচ তাঁদের মধ্যেও যারা অনুতপ্ত হয়ে ফিরে এলো—নবীজি ﷺ এক মুহূর্তে সব ক্ষমা করে দিলেন!\n\nআবু জাহলের পুত্র ইকরিমা ইয়েমেন পালিয়ে যাচ্ছিলেন; তাঁর স্ত্রী উম্মে হাকিম ইসলাম গ্রহণ করে নবীজি ﷺ-এর কাছে নিরাপত্তা এনে ইয়েমেনের সাগরতীর থেকে ইকরিমাকে ফিরিয়ে আনেন। ইকরিমা আসা মাত্রই নবীজি ﷺ চাদর ফেলে আনন্দে উঠে দাঁড়ালেন এবং সাহাবীদের সতর্ক করলেন: 'কেউ ইকরিমার সামনে তাঁর মৃত পিতা আবু জাহলকে গালি দেবে না—মৃতকে গালি দিলে জীবিতরা কষ্ট পায়!' (হাকিম/তিরমিযী)।",
+          "contentEn": "Even among a tiny handful excluded for past atrocities, whoever returned in repentance received instant grace! When Abu Jahl's son Ikrimah fled toward Yemen, his newly Muslim wife secured pardon and brought him back. Seeing Ikrimah approach, the Prophet ﷺ leaped up joyfully—and forbade anyone from insulting his dead father Abu Jahl in his presence! Even Hind, who mutilated Hamzah (RA), and Wahshi received life-changing pardon."
+        },
+        {
+          "pageTitleBn": "২২. উম্মে হানি (রা.)-এর আশ্রয় ও নারী-মর্যাদার স্বীকৃতি",
+          "pageTitleEn": "22. Honoring Umm Hani's Pledge & Saftey Guarantees",
+          "continuityBn": "পৃষ্ঠা ২১-এর ক্ষমার পাশাপাশি চাচাতো বোন উম্মে হানি (রা.)-এর গৃহের ঘটনা",
+          "continuityEn": "Continuing from Page 21: Upholding a Muslim woman's protection pledge",
+          "contentBn": "বিজয়ের দিন নবীজি ﷺ তাঁর চাচাতো বোন উম্মে হানি (রা.)-এর গৃহে গিয়ে আট রাকাত 'সালাতুদ দুহা' (চাশতের নফল বিজয় নামাজ) আদায় করেন (সহিহ বুখারি ১১৭৬, ৩১৭১)। সে সময় উম্মে হানি তাঁর অমুসলিম শ্বশুরবাড়ির দুই আত্মীয়কে আশ্রয় দিয়েছিলেন; কিন্তু ভাই আলী (রা.) তা না মানতে চাইলে উম্মে হানি নবীজি ﷺ-এর কাছে অভিযোগ করেন।\n\nনবীজি ﷺ স্পষ্ট ঘোষণা দেন: 'হে উম্মে হানি! তুমি যাঁকে আশ্রয় দিয়েছ, আমিও তাঁকে আশ্রয় দিলাম!' এর মাধ্যমে ইসলামের একজন সাধারণ নারীর দেওয়া রাষ্ট্রীয় আশ্রয়কেও পূর্ণ স্বীকৃতি দেওয়া হলো।",
+          "contentEn": "At the home of his cousin Umm Hani (RA), the Prophet ﷺ offered eight Rak'ats of gratitude prayer (Duha) (Bukhari 1176, 3171). When she reported that her brother Ali (RA) wanted to punish two men she had sheltered, the Prophet ﷺ upheld her word immediately: 'Whomever you have given sanctuary, O Umm Hani, we too grant sanctuary!'—confirming women's equal standing in civic protection."
+        },
+        {
+          "pageTitleBn": "২৩. সাফা পাহাড়ে মক্কাবাসীদের গণ-বাই‘আত (ইসলামের অঙ্গীকার)",
+          "pageTitleEn": "23. Masses Pledge Allegiance Upon Mount Safa",
+          "continuityBn": "পৃষ্ঠা ২২-এর পর যে সাফা পাহাড়ে একদিন গালি খেয়েছিলেন সেখানেই সমগ্র মক্কার বাই‘আত",
+          "continuityEn": "Continuing from Page 22: Full circle—from rejection at Safa to universal welcome",
+          "contentBn": "যে সাফা পাহাড়ের চূড়ায় দাঁড়িয়ে একদিন আবু লাহাব পাথর হাতে তাঁকে অভিশাপ দিয়েছিল, ঠিক সেই সাফা পাহাড়ে এবার এসে বসলেন রাসূলুল্লাহ ﷺ! আর মক্কার হাজার হাজার পুরুষ ও নারী দলে দলে এসে ইসলাম গ্রহণ করে তাঁর হাতে আনুগত্যের বাই‘আত গ্রহণ করলেন—শিরক না করা, চুরি-ব্যভিচার না করা, সন্তান হত্যা ও অপবাদ না দেওয়ার শপথে (সূরা আল-মুমতাহিনাহ ৬০:১২)।\n\nনারীদের সাথে তিনি হাত স্পর্শ না করে কেবল মৌখিক অঙ্গীকারের মাধ্যমে বাই‘আত গ্রহণ করেন (সহিহ বুখারি ৪৮৯১)।",
+          "contentEn": "Upon the very Mount Safa where Abu Lahab had once cursed him, the Prophet ﷺ now sat as thousands of Makkan men and women surged forward to embrace Islam—pledging to abandon idolatry, theft, cruelty, and slander (Quran 60:12). For women, he took the pledge purely verbally without physical handclasp (Bukhari 4891)."
+        },
+        {
+          "pageTitleBn": "২৪. মক্কার চারপাশের অন্যান্য শিরক আস্তানা ধ্বংস ও খুন না করার সতর্কতা",
+          "pageTitleEn": "24. Removing Remaining Idols Around Makkah Without Excess",
+          "continuityBn": "পৃষ্ঠা ২৩-এ মক্কার গণ-ইসলাম গ্রহণের পর আশপাশের প্রাচীন মূর্তি অপসারণ",
+          "continuityEn": "Continuing from Page 23: Cleansing surrounding shrines such as Al-Uzza and Manat",
+          "contentBn": "মক্কার ভেতরে তাওহীদ প্রতিষ্ঠার পর নবীজি ﷺ আশপাশের অঞ্চলের বড় মূর্তিগুলো—যেমন নাখলায় 'আল-উযযা', কুদাইদে 'মানাত' ও সুওয়া—অপসারণের জন্য খালিদ ইবনুল ওয়ালিদ, সা‘দ ইবনে যায়দ ও আমর ইবনুল আস (রা.)-কে পাঠালেন (নাসায়ী ও ইবনে হিশাম)।\n\nএকবার বনী জাযিমা গোত্রে ভুলবশত খালিদ (রা.) কয়েকজন বন্দিকে হত্যা করলে নবীজি ﷺ আকাশের দিকে হাত তুলে দুবার বলেছিলেন: 'হে আল্লাহ! খালিদ যা করেছে আমি তা থেকে আপনার কাছে দায়মুক্ত ঘোষণা করছি!' এবং সাথে সাথেই আলী (রা.)-কে পাঠিয়ে নিহতদের পরিবারকে পূর্ণ ক্ষতিপূরণ পরিশোধ করেন (সহিহ বুখারি ৪৩৩৯, ৭১৮৯)!",
+          "contentEn": "After Makkah's shrines were cleansed, squads were sent to dismantle neighboring shrines of Al-Uzza and Manat—strictly forbidding bloodshed. When Khalid ibn al-Walid (RA) mistakenly executed some prisoners of Banu Jadhimah due to a linguistic misunderstanding, the Prophet ﷺ raised both hands twice crying: 'O Allah, I am free of responsibility for what Khalid did!'—and immediately sent Ali (RA) with full financial compensation for every victim (Bukhari 4339, 7189)."
+        },
+        {
+          "pageTitleBn": "২৫. মক্কার পবিত্রতা (হুরমাত) চিরদিনের জন্য পুনঃঘোষণা",
+          "pageTitleEn": "25. Reaffirming the Eternal Sanctity of Makkah",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর বিজয়ের পরদিন মক্কার পবিত্র মর্যাদা ঘোষণা",
+          "continuityEn": "Continuing from Page 24: Protecting Makkah's peace for all future ages",
+          "contentBn": "মক্কা বিজয়ের পরদিন খুতবায় রাসূলুল্লাহ ﷺ ঘোষণা করলেন: 'আল্লাহ আসমান ও জমিন সৃষ্টির দিন থেকেই মক্কাকে পবিত্র (হারাম) করেছেন! আমার পূর্বে কারো জন্য এখানে যুদ্ধ করা বৈধ ছিল না এবং আমার পরেও কিয়ামত পর্যন্ত কারো জন্য বৈধ হবে না—আমার জন্য কেবল দিনের এক সামান্য মুহূর্ত বৈধ করা হয়েছিল, এখন তা আবার আগের মতোই হারাম হয়ে গেছে!'\n\nতিনি আরও ঘোষণা করলেন: 'এখানকার কাঁটাগাছও কাটা যাবে না, শিকার তাড়ানো যাবে না এবং পড়ে থাকা হারানো বস্তু কেবল প্রচারকারী ছাড়া কেউ তুলবে না!' (সহিহ বুখারি ১৩৪৯, ১৮৩৪)।",
+          "contentEn": "The next morning, the Prophet ﷺ delivered a historic reminder: 'Allah made Makkah sacred the day He created the heavens and earth! Fighting here was made lawful for me only for a single hour of one day; right now it has returned as sacred until the Day of Resurrection—neither its thorns may be cut, nor its game hunted, nor lost property claimed!' (Bukhari 1349, 1834)."
+        },
+        {
+          "pageTitleBn": "২৬. এক-দিনের মক্কাবাসী 'ফাদালা'র গল্প: হৃদয়ের বিদ্বেষকে ভালোবাসায় রূপান্তর",
+          "pageTitleEn": "26. Fadalah's Secret Plot Turned Into Pure Devotion",
+          "continuityBn": "পৃষ্ঠা ২৫-এর পর তাওয়াফকালে মক্কার এক শত্রু যুবকের হৃদয় পরিবর্তনের অদ্ভুত ঘটনা",
+          "continuityEn": "Continuing from Page 25: A real-life example of mercy melting hidden hate",
+          "contentBn": "মক্কা বিজয়ের পর নবীজি ﷺ কাবায় তাওয়াফ করছিলেন—তখন 'ফাদালা ইবনে উমাইর' জামার নিচে ধারালো খঞ্জর লুকিয়ে কাছে এসেছিল পিছন থেকে আঘাত করবে বলে! কাছে আসতেই নবীজি ﷺ ফিরে মুচকি হেসে জিজ্ঞেস করলেন: 'ফাদালা নাকি?'\n\nসে থতমত খেয়ে বলল: 'হ্যাঁ, আমি!' নবীজি ﷺ বললেন: 'মনের ভেতরে কী ভাবছিলে?' ফাদালা বলল: 'কিছু না, আল্লাহর জিকির করছিলাম!' নবীজি ﷺ হেসে তার বুকে হাত রেখে বললেন: 'আসতাগফিরুল্লাহ—আল্লাহর কাছে ক্ষমা চাও!' ফাদালা নিজেই বলেছেন: 'নবীজি ﷺ আমার বুক থেকে হাত সরাতে না সরাতেই পৃথিবীতে আমার কাছে তাঁর চেয়ে প্রিয় মানুষ আর কেউ ছিল না!' (ইবনে হিশাম)।",
+          "contentEn": "During those days while circling the Ka'bah, a young Makkan named Fadalah crept close hiding a dagger beneath his robe, plotting assassination. Turning gently, the Prophet ﷺ smiled: 'Is that Fadalah? What were you whispering to yourself?' Stuttering 'Nothing—just remembering Allah,' the Prophet ﷺ smiled and placed his hand gently over Fadalah's chest saying, 'Seek Allah's forgiveness.' Fadalah later testified: 'Before he lifted his hand from my chest, no soul on earth was dearer to me than him!'"
+        },
+        {
+          "pageTitleBn": "২৭. বদর থেকে মক্কা বিজয়: ৮ বছরের অবিশ্বাস্য নৈতিক বিপ্লব",
+          "pageTitleEn": "27. Eight Years From Exile to Peaceful Triumph",
+          "continuityBn": "পৃষ্ঠা ২৬-এর পর মক্কা ছাড়া ও মক্কায় ফেরার ৮ বছরের সংযোগরেখা",
+          "continuityEn": "Continuing from Page 26: Reflecting on how 8 years reshaped Arabia",
+          "contentBn": "ভেবে দেখুন: মাত্র ৮ বছর আগে রাতের আঁধারে সাওর গুহায় লুকিয়ে যে নগরী ছাড়তে হয়েছিল, যে নগরীর মানুষ নবীজি ﷺ-এর মাথায় ১০০ উট পুরস্কার ঘোষণা করেছিল—মাত্র আট বছর পর ১০,০০০ সাহাবী নিয়ে এসেও তিনি কারো ঘরবাড়ি ভাঙেননি, কারো সম্পদ দখল করেননি, কাউকে জোর করে ধর্মান্তরিত করেননি!\n\nকেননা ইসলাম অস্ত্র দিয়ে মানুষের দেহ জয় করতে আসেনি; ইসলাম এসেছিল ক্ষমা, সত্য ও ভালোবাসা দিয়ে মানুষের হৃদয় জয় করতে!",
+          "contentEn": "Pause and reflect: eight years after fleeing at midnight with a hundred-camel bounty on his head, Muhammad ﷺ returned leading ten thousand loyal Companions—and confiscated zero property, destroyed zero homes, and forced zero conversions! Because Islam conquers hearts through truth and grace, never terror."
+        },
+        {
+          "pageTitleBn": "২৮. সূরা আন-নাসর নাজিল: 'ইযা জাআ নাসরুল্লাহি ওয়াল ফাতহ'",
+          "pageTitleEn": "28. Surah an-Nasr: Victory Calls for Forgiveness & Praise",
+          "continuityBn": "পৃষ্ঠা ২৭-এর পর এই মহাবিজয়ের প্রতিক্রিয়ায় নাযিল হওয়া সূরা নাসর",
+          "continuityEn": "Continuing from Page 27: The Quran's surprising instruction after victory",
+          "contentBn": "এই বিশাল বিজয় ও দলে দলে মানুষের ইসলাম গ্রহণের প্রেক্ষাপটে আল্লাহ নাজিল করলেন সূরা আন-নাসর (১১০:১-৩): 'যখন আল্লাহর সাহায্য ও বিজয় আসবে এবং আপনি দেখবেন মানুষ দলে দলে আল্লাহর দ্বীনে প্রবেশ করছে, তখন আপনি আপনার প্রতিপালকের সপ্রশংস তাসবিহ পাঠ করুন এবং তাঁর কাছে ক্ষমা প্রার্থনা করুন!'\n\nআবদুল্লাহ ইবনে আব্বাস (রা.) বুঝেছিলেন যে এ সূরাটি নবীজি ﷺ-এর মিশনের পূর্ণতা ও নিকটবর্তী বিদায়ের ইঙ্গিত (সহিহ বুখারি ৪৯৭০)। বিজয়ের পরও উৎসব-অহংকার নয়, বরং 'ইস্তিগফার'—এটাই ইসলাম!",
+          "contentEn": "In the wake of Makkah's triumph as tribes poured into Islam in crowds, Allah revealed Surah an-Nasr (110:1-3): 'When the victory of Allah comes and the conquest, and you see people entering the religion of Allah in multitudes—then glorify the praises of your Lord and ask His forgiveness!' Even at history's peak of success, the Quran taught humility and Istighfar—which wise Ibn Abbas (RA) recognized also signaled the completion of his earthly mission (Bukhari 4970)."
+        },
+        {
+          "pageTitleBn": "২৯. বিজয়ের পর মদিনার বুকে ফিরে যাওয়া ও হুনাইনের দিকে যাত্রা",
+          "pageTitleEn": "29. Two Weeks in Makkah Before Facing Hawazin at Hunayn",
+          "continuityBn": "পৃষ্ঠা ২৮-এর পর মক্কায় সংক্ষিপ্ত অবস্থান ও আশপাশের হুমকি মোকাবিলা",
+          "continuityEn": "Continuing from Page 28: How newly freed Makkah joined the next test",
+          "contentBn": "মক্কায় মাত্র পনেরো-উনিশ দিন অবস্থান করে (সহিহ বুখারি ১০৮০—যেখানে তিনি কসর নামাজ পড়েছিলেন) শহরটিকে ইসলামিক শিক্ষায় সুসংগঠিত করেন এবং তরুণ, মেধাবী সাহাবী আত্তাব ইবনে আসীদ (রা.)-কে মক্কার গভর্নর ও মু‘আয ইবনে জাবাল (রা.)-কে শিক্ষক নিযুক্ত করেন।\n\nএরপরই পার্শ্ববর্তী হাওয়াযিন ও সাকিফ গোত্র মক্কার বিরুদ্ধে বিশাল সৈন্য জমায়েত করলে সেই একই ১০,০০০ সাহাবীর সাথে নব্য মুসলিম মক্কাবাসীরাও (মোট ১২,০০০) হুনাইনের পথে বের হন।",
+          "contentEn": "Staying less than three weeks in Makkah while offering shortened traveler's prayers (Bukhari 1080), the Prophet ﷺ appointed young Attab ibn Asid (RA) as governor and Mu'adh ibn Jabal (RA) as resident scholar-teacher—before marching east to meet the sudden coalition of Hawazin at Hunayn."
+        },
+        {
+          "pageTitleBn": "৩০. মক্কাবাসীর 'মনের জোড়া': জু‘রানায় নব্য মুসলিমদের বিশাল দান",
+          "pageTitleEn": "30. Winning Newly Freed Hearts With Generosity",
+          "continuityBn": "পৃষ্ঠা ২৯-এর হুনাইন যুদ্ধের পর মক্কার নব্য মুসলিমদের প্রতি উদারতা",
+          "continuityEn": "Continuing from Page 29: Reconciling recent foes completely through generosity",
+          "contentBn": "হুনাইনের গনিমত বণ্টনের সময় নবীজি ﷺ মক্কার সদ্য-মুসলিম নেতা আবু সুফিয়ান, সাফওয়ান ইবনে উমাইয়া ও হাকীম ইবনে হিযামকে শয়ে শয়ে উট দিয়ে তাঁদের হৃদয়ের সমস্ত পুরোনো ক্ষত ধুয়ে দেন (মু‘আল্লাফাতুল কুলূব—সহিহ মুসলিম ১০৫৯)।\n\nফলে যাঁরা এক মাস আগেও ছিল কট্টর বিরোধী, তাঁরা ঘরে ফিরে ঘোষণা দিলেন: 'মুহাম্মাদ ﷺ এমন দান করেন যেন তিনি কখনো দারিদ্র্যের ভয়ই করেন না!'",
+          "contentEn": "After Hunayn, he showered newly embraced Makkans—like Abu Sufyan, Safwan ibn Umayyah, and Hakim ibn Hizam—with generous gifts of camels (Muslim 1059) to heal old wounds and anchor their faith. Returning astonished, Safwan told everyone: 'He gives like one who has zero fear of poverty!'"
+        },
+        {
+          "pageTitleBn": "৩১. বদরী শহীদ ও পূর্ববর্তী ত্যাগীদের স্মরণ: খুন ছাড়া বিজয়ের শর্ত",
+          "pageTitleEn": "31. Remembering Those Who Sacrificed Before Conquest",
+          "continuityBn": "পৃষ্ঠা ৩০-এর পাশাপাশি মক্কা বিজয়ের দিনে নবীজির ﷺ হৃদয়ে প্রিয়জনদের স্মৃতি",
+          "continuityEn": "Continuing from Page 30: Remembering Khadijah (RA) and early martyrs upon return",
+          "contentBn": "বিজয়ের পর মক্কার মানুষ যখন আনন্দে ভাসছে, নবীজি ﷺ বাড়িতে উঠলেন না! সাহাবীরা জিজ্ঞেস করলেন: 'হে আল্লাহর রাসূল, আপনি নিজের মক্কার বাড়িতে থাকবেন না?'—হিজরতের পর আকিল তাঁর বাড়ি বিক্রি করে দিয়েছিলেন! নবীজি ﷺ শান্তভাবে বললেন: 'আকিল কি আমাদের জন্য কোনো ঘর রেখেছে?'\n\nতিনি জুবাইর ইবনুল আওয়াম-সহ হাজুন পাহাড়ের পাদদেশে—ঠিক প্রিয়তমা খাদিজা (রা.)-এর কবরের কাছাকাছি 'জান্নাতুল মুআল্লা' প্রান্তরে একটি সাধারণ তাঁবুতে অবস্থান করেছিলেন (সহিহ বুখারি ১৫৮৮, ৪২৮২)! নবুওয়াতের প্রথম দিনের সাথীর প্রতি কী অতুলনীয় ভালোবাসা!",
+          "contentEn": "Offered lavish quarters, the Prophet ﷺ asked gently: 'Did Aqil leave us any house?'—referring to his confiscated home in Makkah. Instead, he pitched a humble tent at Al-Hajun beside the graveyard of Al-Mu'alla near the resting place of beloved Khadijah (RA), who had comforted him when he first returned trembling from Cave Hira (Bukhari 1588, 4282)!"
+        },
+        {
+          "pageTitleBn": "৩২. মক্কার বিজয়ে 'আল্লাহর সাহায্য'-এর পাঁচটি রহস্য",
+          "pageTitleEn": "32. Five Keys Behind the Peaceful Liberation of Makkah",
+          "continuityBn": "পৃষ্ঠা ৩১-এর ঐতিহাসিক দৃশ্যপট বিশ্লেষণ—কেন কোনো যুদ্ধ ছাড়াই মক্কা মুক্ত হলো",
+          "continuityEn": "Continuing from Page 31: Analyzing how bloodless victory became possible",
+          "contentBn": "১. হুদায়বিয়ায় নৈতিক শ্রেষ্ঠত্ব: কুরাইশই চুক্তি ভেঙে অপরাধী প্রমাণিত হয়েছিল।\n২. চরম গোপনীয়তা ও দ্রুত গতি: প্রতিরক্ষার কোনো সময় কুরাইশ পায়নি।\n৩. সাধারণ ক্ষমার আশ্বাস: আবু সুফিয়ানের ঘর ও কাবাকে নিরাপদ ঘোষণা করায় মানুষ লড়ার কারণ হারিয়ে ফেলে।\n৪. মনস্তাত্ত্বিক প্রভাব: ১০,০০০ মশাল ও শৃঙ্খলা দেখে বিনা যুদ্ধেই সাহস ভেঙে যায়।\n৫. অতুলনীয় ক্ষমাশীলতা ('লা তাছরীবা আলাইকুমুল ইয়াওম'): যা পরাজিতদের শত্রুতা থেকে চিরবন্ধুতে পরিণত করে।",
+          "contentEn": "Why did Makkah fall almost without a sword? (1) Moral clarity—Quraysh undeniably broke the treaty; (2) total operational secrecy; (3) smart psychological scale with 10,000 campfires; (4) guaranteed amnesty inside homes and the Ka'bah; and (5) sweeping forgiveness ('Go, you are free') that instantly won over conquered hearts."
+        },
+        {
+          "pageTitleBn": "৩৩. সহিহ হাদিসে 'মক্কা বিজয়ের পর আর হিজরত নেই'-এর তাৎপর্য",
+          "pageTitleEn": "33. 'No More Hijrah After Conquest—Only Sincerity & Good Intention'",
+          "continuityBn": "পৃষ্ঠা ৩২-এর পর মক্কা বিজয়ের মাধ্যমে হাদিসগ্রন্থের আরেক বিখ্যাত বিধান",
+          "continuityEn": "Continuing from Page 32: Understanding Bukhari 2783 on Makkah becoming an abode of Islam",
+          "contentBn": "মক্কা বিজয়ের পরপরই নবীজি ﷺ ঘোষণা করেন: 'লা হিজরাতা বা‘দাল ফাতহি, ওয়া লাকিন জিহাদুন ওয়া নিয়্যাতুন—মক্কা বিজয়ের পর আর (মক্কা থেকে মদিনায় বাধ্যতামূলক) হিজরত নেই; তবে আল্লাহর পথে সংগ্রাম ও বিশুদ্ধ নিয়ত অবশিষ্ট রয়েছে!' (সহিহ বুখারি ২৭৮৩, ১৮৩৪)।\n\nকারণ মক্কা এখন স্থায়ীভাবে দারুল ইসলাম ও তাওহীদের প্রাণকেন্দ্রে পরিণত হয়েছে!",
+          "contentEn": "Shortly after liberation, the Prophet ﷺ announced: 'There is no Hijrah after the Conquest (from Makkah to Madinah), but rather striving and pure intention' (Bukhari 2783, 1834)—marking Makkah's permanent restoration as the unshakeable center of Tawhid."
+        },
+        {
+          "pageTitleBn": "৩৪. আরবের চারপাশ থেকে 'দলে দলে' ইসলাম গ্রহণের বছর (আমুদ ওয়াফুদ)",
+          "pageTitleEn": "34. The Year of Delegations Across All of Arabia",
+          "continuityBn": "পৃষ্ঠা ৩৩-এর মক্কা বিজয়ের সরাসরি প্রভাব—৯ম হিজরিতে আরবের পরিবর্তন",
+          "continuityEn": "Continuing from Page 33: How Makkah's fall opened every tribe in Arabia",
+          "contentBn": "মক্কা বিজয়ের আগে আরবের বহু গোত্র বলেছিল: 'মুহাম্মাদ ও তাঁর নিজ জাতি কুরাইশের ফয়সালা হতে দাও; তিনি কুরাইশের ওপর জয়ী হলে বুঝব তিনি সত্য নবী!' (সহিহ বুখারি ৪৩০২)।\n\nতাই মক্কা বিজয়ের পর ৯ম হিজরি পরিণত হলো 'আমুদ ওয়াফুদ' (প্রতিনিধি দলের বছর)-এ। তায়েফ, ইয়েমেন, নজদ ও উত্তর আরব থেকে একে একে ৭০টিরও বেশি প্রতিনিধি দল মদিনায় এসে ইসলাম গ্রহণ করল!",
+          "contentEn": "For years, distant Arab tribes watched silently, saying: 'Leave Muhammad with his own people Quraysh; if he prevails over them, he is indeed a true Prophet!' (Bukhari 4302). As soon as Makkah fell peacefully, delegations poured into Madinah throughout 9 AH from Yemen, Ta'if, Najd, and across the peninsula—exactly as Surah an-Nasr foretold."
+        },
+        {
+          "pageTitleBn": "৩৫. প্রতিশোধ বনাম ক্ষমা: আমাদের সমাজে মক্কা বিজয়ের শিক্ষা",
+          "pageTitleEn": "35. Choosing Grace Over Revenge in Personal & Civic Life",
+          "continuityBn": "পৃষ্ঠা ৩৪-এর ঐতিহাসিক প্রসার থেকে দৈনন্দিন পারিবারিক ও সামাজিক প্রয়োগ",
+          "continuityEn": "Continuing from Page 34: Applying the day of mercy to family and society",
+          "contentBn": "মানুষ সাধারণত দুর্বল অবস্থায় ক্ষমাশীল সাজে, কিন্তু ক্ষমতা পাওয়ার সাথে সাথে পুরোনো প্রতিশোধ নেয়! মক্কা বিজয় মানবজাতিকে শেখায়—আসল বীরত্ব হলো পূর্ণ ক্ষমতা হাতে পেয়েও প্রতিশোধ না নিয়ে ক্ষমা করে দেওয়া।\n\nপরিবারে, কর্মস্থলে বা সমাজে কেউ যদি আমাদের ওপর কখনো জুলুম করে থাকে এবং একদিন আমরা ওপরে উঠি, তখন 'আল-ইয়াওম ইয়াওমুল মারহামাহ' (আজ দয়ার দিন)—এই সুন্নাহই মুমিনের মর্যাদা আকাশচুম্বী করে।",
+          "contentEn": "Anyone can preach forgiveness while powerless; true greatness is forgiving when holding absolute victory! Whenever we rise into a position of strength over someone who once wronged us in family, friendship, or work, remembering 'Today is the day of mercy' elevates our souls to prophetic grace."
+        },
+        {
+          "pageTitleBn": "৩৬. শিরকমুক্ত অন্তর গড়া: কাবার ৩৬০ মূর্তির মতো হৃদয়ের মূর্তি ভাঙা",
+          "pageTitleEn": "36. Breaking the Idols Within Our Own Hearts",
+          "continuityBn": "পৃষ্ঠা ৩৫-এর সামাজিক শিক্ষার পর আত্মিক পরিশুদ্ধির পাঠ",
+          "continuityEn": "Continuing from Page 35: Spiritual meaning of cleansing the Ka'bah",
+          "contentBn": "কাবা শরিফ ছিল আল্লাহর ঘর, অথচ মুশরিকরা তা ৩৬০টি মূর্তিতে ভরে ফেলেছিল। ঠিক তেমনি মুমিনের অন্তরও আল্লাহর আরশ বা ভালোবাসার স্থান—কখনো কখনো মানুষ সেখানে লোভ, অহংকার, হিংসা, লোকদেখানো ও দুনিয়ার মোহের অদৃশ্য মূর্তি বসিয়ে ফেলে!\n\nমক্কা বিজয়ের আধ্যাত্মিক শিক্ষা হলো: আমাদের হৃদয়ের কাবা থেকে অহংকার ও দুনিয়ামুখী শিরকের মূর্তি ভেঙে কেবল এক আল্লাহর তাওহীদ প্রতিষ্ঠা করা।",
+          "contentEn": "Just as Quraysh crowded 360 idols around the House of Allah, humans sometimes let hidden idols—pride, envy, greed, or craving applause—crowd the sacred sanctuary of the heart. The spiritual Conquest of Makkah calls us to shatter every false attachment inside until only love and obedience to Allah remain."
+        },
+        {
+          "pageTitleBn": "৩৭. বিদায় হজের পথে: বিজিত মক্কায় তাওহীদের ১ লাখ মানুষের মিলনমেলা",
+          "pageTitleEn": "37. Two Years Later: 100,000 Muslims Stand United at Makkah",
+          "continuityBn": "পৃষ্ঠা ৩৬-এর পর মক্কা বিজয়ের মাত্র দুই বছর পর ১০ম হিজরির পূর্ণতা",
+          "continuityEn": "Continuing from Page 36: Looking ahead two years to the Farewell Hajj",
+          "contentBn": "৮ম হিজরির যে মক্কায় নবীজি ﷺ ১০,০০০ মানুষ নিয়ে কাবা মূর্তিমুক্ত করেছিলেন, তার ঠিক দুই বছর পর ১০ম হিজরিতে বিদায় হজে লক্ষাধিক (প্রায় ১,১৪,০০০ থেকে ১,২৪,০০০) মুসলিম মক্কা ও আরাফাতের ময়দানে সমবেত হলেন—সেখানে আর একটিও মূর্তি বা শিরকের চিহ্ন ছিল না!\n\n২৩ বছরের নবুওয়াতি সংগ্রামের চূড়ান্ত সাফল্য এভাবেই সূচিত হয়েছিল মক্কা বিজয়ের মাধ্যমে।",
+          "contentEn": "Barely two years after entering Makkah with ten thousand Companions, over one hundred thousand believers gathered peacefully with the Prophet ﷺ for the Farewell Pilgrimage in an idol-free sanctuary—crowning twenty-three years of patient struggle."
+        },
+        {
+          "pageTitleBn": "৩৮. মক্কা বিজয়ের প্রামাণ্য গ্রন্থসমূহ ও হাদিসের সনদ",
+          "pageTitleEn": "38. Authentication Note: Verified Across Bukhari & Muslim",
+          "continuityBn": "পৃষ্ঠা ৩৭-এর পাশাপাশি এ অধ্যায়ের সমস্ত ঘটনার বিশুদ্ধ রেফারেন্স যাচাই",
+          "continuityEn": "Continuing from Page 37: Confirming every episode from authentic primary sources",
+          "contentBn": "এ কাহিনীতে বর্ণিত হাতিব (রা.)-এর চিঠি (বুখারি ৩০০৭, ৪২৭৪), আবু সুফিয়ানের মদিনা সফর ও আমান (মুসলিম ১৭৮০), সা‘দের পতাকা পরিবর্তন (বুখারি ৪২৮০), উটের পিঠে বিনীত তিলাওয়াত (বুখারি ৪২৮১), ৩৬০ মূর্তি ধ্বংস (বুখারি ২৪৭৮, ৪২৮৭), কাবার চাবি ও ভেতরে সালাত (বুখারি ২৯৮৮, ৪৪০০), উম্মে হানি (রা.)-এর আশ্রয় (বুখারি ৩১৭১) এবং মক্কার হারামের খুতবা (বুখারি ১৮৩৪)—সবকিছুই ইসলামের সর্বোচ্চ বিশুদ্ধ হাদিসগ্রন্থে সনদসহ প্রমাণিত।",
+          "contentEn": "Every milestone presented across these pages—Hatib's intercepted note (Bukhari 3007), Abu Sufyan's amnesty (Muslim 1780), transferring Sa'd's banner (Bukhari 4280), bowing low while reciting Surah al-Fath (Bukhari 4281), clearing the 360 idols (Bukhari 2478), praying inside the Ka'bah (Bukhari 2988), Umm Hani's sanctuary (Bukhari 3171), and Makkah's sanctity sermon (Bukhari 1834)—stands firmly anchored in Sahihayn."
+        },
+        {
+          "pageTitleBn": "৩৯. হজরত ইবরাহীম ও ইসমাঈল (আ.)-এর দোয়ার চূড়ান্ত বাস্তবায়ন",
+          "pageTitleEn": "39. Fulfillment of Ibrahim's (AS) Ancient Prayer",
+          "continuityBn": "পৃষ্ঠা ৩৮-এর পর হাজার বছর আগে মক্কায় করা খলীলুল্লাহর দোয়ার সংযোগ",
+          "continuityEn": "Continuing from Page 38: Linking Makkah's liberation back to Prophet Ibrahim",
+          "contentBn": "হাজার হাজার বছর আগে যখন হযরত ইবরাহীম ও ইসমাঈল (আ.) এই মরুপ্রান্তরে কাবা ঘর পুনর্নির্মাণ করে দোয়া করেছিলেন—'হে আমাদের রব! আমাদের বংশ থেকেই তাঁদের মাঝে এমন এক রাসূল প্রেরণ করুন, যিনি তাঁদেরকে আপনার আয়াত তিলাওয়াত করে শোনাবেন ও কিতাব-হিকমাহ শিক্ষা দেবেন!' (সূরা আল-বাকারা ২:১২৯)—মক্কা বিজয়ের দিনে সেই দোয়ার পরিপূর্ণ ফসল যেন দুনিয়ার বুকে পরিপক্ব হলো।\n\nকাবা আবার ফিরে পেল তার আদি পিতা ইবরাহীমের খাঁটি তাওহীদ!",
+          "contentEn": "Millennia earlier, while raising the Ka'bah's walls with young Ismail (AS), Ibrahim prayed: 'Our Lord, send among them a Messenger from themselves who will recite to them Your verses, teach them the Book and wisdom, and purify them' (Quran 2:129). On the Day of Conquest, Makkah returned cleanly to Ibrahim's pure worship of the One True God."
+        },
+        {
+          "pageTitleBn": "৪০. উপসংহার: সত্যের চিরন্তন বিজয় ও ক্ষমাশীলতার অনন্ত প্রদীপ",
+          "pageTitleEn": "40. Conclusion: The Light of Mercy Forever Unbroken",
+          "continuityBn": "পৃষ্ঠা ৩৯-এর পর সমগ্র মক্কা বিজয় মহাকাব্যের সমাপনী বাণী",
+          "continuityEn": "Closing Chapter: Truth endures and mercy conquers every barrier",
+          "contentBn": "মক্কা বিজয় ইতিহাসের পাতায় কোনো সামরিক আধিপত্যের গল্প নয়; এটি হলো সত্যের ওপর অটল বিশ্বাস, সংকটে ধৈর্য, চুক্তির প্রতি বিশ্বস্ততা এবং বিজয়ের চূড়ান্ত মুহূর্তে অতুলনীয় নম্রতা ও ক্ষমাশীলতার জীবন্ত মহাকাব্য।\n\nআজও মুসলিম হৃদয় যখন কাবা প্রাঙ্গণের দিকে মুখ ফেরায়, তখন সে অনুভব করে: 'সত্য এসেছে, মিথ্যা বিলুপ্ত হয়েছে'—আর এই জয়ের আসল সৌন্দর্য ছিল দয়া, বিনয় এবং এক আল্লাহর প্রতি নিখাদ কৃতজ্ঞতা।",
+          "contentEn": "The Conquest of Makkah is not a tale of military domination—it is a timeless monument to truth, treaty fidelity, strategic patience, and breathtaking forgiveness. Every time believers face the Ka'bah in prayer today, they remember that falsehood crumbles before truth, and the noblest crown of victory is humble mercy."
+        }
+      ]
+    }
+  ]
+}

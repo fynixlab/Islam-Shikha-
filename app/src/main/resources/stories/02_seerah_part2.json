@@ -1,0 +1,283 @@
+{
+  "packId": "02_seerah_part2",
+  "pageOverrides": [
+    {
+      "storyId": "seerah_cave_thawr",
+      "lengthType": "long",
+      "pages": [
+        {
+          "pageTitleBn": "১. হিজরতের পটভূমি: আকাবার বাই‘আত ও মক্কায় চূড়ান্ত সংকট",
+          "pageTitleEn": "1. Background: Pledges of Aqabah & Rising Danger in Makkah",
+          "continuityBn": "সূচনা: মদিনার আনসারদের সাথে শপথের পর মক্কার আকাশে ঘনীভূত ঝড়",
+          "continuityEn": "Opening: Tension peaks in Makkah after Madinah pledges protection",
+          "contentBn": "নবুওয়াতের ১৩তম বছরে মিনা উপত্যকার আকাবায় মদিনার পঁচাত্তরজন সাহসী আনসার রাসূলুল্লাহ ﷺ-কে সর্বাত্মক নিরাপত্তা ও সহযোগিতার শপথ (বাই‘আতুল আকাবাহ আস-সানিয়াহ) প্রদান করেন।\n\nএরপর মক্কার নিপীড়িত মুসলিমরা একে একে গোপনে মদিনায় হিজরত করতে থাকেন। মক্কার মুসলিম পাড়াগুলো শূন্য হয়ে যাচ্ছে দেখে কুরাইশ নেতৃত্ব আতঙ্কিত হয়ে পড়ে—নবীজি ﷺ মদিনায় চলে গেলে ইসলাম অজেয় শক্তিতে পরিণত হবে!",
+          "contentEn": "After seventy-five Madinan Ansar pledged total protection at the Second Pledge of Aqabah, Makkan Muslims quietly migrated north in small groups. Watching Muslim quarters empty out, Quraysh leaders realized that if Muhammad ﷺ reached Madinah, a unified community beyond their reach would arise."
+        },
+        {
+          "pageTitleBn": "২. দারুন নাদওয়ায় কুরাইশ নেতাদের হত্যার নীলনকশা",
+          "pageTitleEn": "2. Secret Conspiracy at Dar an-Nadwah",
+          "continuityBn": "পৃষ্ঠা ১-এর আতঙ্ক থেকে কুরাইশ নেতাদের জরুরি রুদ্ধদ্বার বৈঠক",
+          "continuityEn": "Continuing from Page 1: Quraysh chiefs gather to plot a final strike",
+          "contentBn": "কুরাইশের সমস্ত গোত্রপ্রধান মক্কার সংসদ ভবন 'দারুন নাদওয়া'য় গোপন বৈঠকে মিলিত হলো। কেউ বলল তাঁকে বন্দি করে রাখা হোক, কেউ বলল নির্বাসন দেওয়া হোক। অবশেষে আবু জাহলের নিষ্ঠুর প্রস্তাব গৃহীত হলো:\n\nপ্রতিটি কুরাইশ গোত্র থেকে একজন করে শক্তিশালী যুবক বাছাই করা হবে এবং তারা রাতের আঁধারে একযোগে আক্রমণ করে নবীজি ﷺ-কে হত্যা করবে—যাতে তাঁর রক্তের দায় সব গোত্রের ওপর ছড়িয়ে পড়ে এবং বনু হাশিম প্রতিশোধ নেওয়ার সাহস না পায় (সূরা আল-আনফাল ৮:৩০)।",
+          "contentEn": "Convening behind closed doors at Dar an-Nadwah, chiefs debated imprisonment or exile before adopting Abu Jahl's lethal proposal: select one strong youth from every clan to strike the Prophet ﷺ simultaneously, spreading blood-guilt across all tribes so Banu Hashim could only accept blood money instead of war (Quran 8:30)."
+        },
+        {
+          "pageTitleBn": "৩. ওহীর মাধ্যমে ষড়যন্ত্র ফাঁস ও হিজরতের আসমানী অনুমতি",
+          "pageTitleEn": "3. Revelation Exposes the Plot & Grants Permission to Migrate",
+          "continuityBn": "পৃষ্ঠা ২-এ গৃহীত হত্যার সিদ্ধান্ত আল্লাহ কর্তৃক তাঁর রাসূলকে ﷺ জানিয়ে দেওয়া",
+          "continuityEn": "Continuing from Page 2: Allah informs His Messenger ﷺ ahead of the assassins",
+          "contentBn": "সর্বজ্ঞ আল্লাহ কুরাইশের এই গোপন ষড়যন্ত্র তাঁর রাসূল ﷺ-কে জানিয়ে দিলেন এবং আয়াত নাজিল করে সতর্ক করলেন: 'স্মরণ করুন, যখন কাফিররা আপনাকে বন্দি, হত্যা বা নির্বাসিত করার ষড়যন্ত্র করছিল; তারা ষড়যন্ত্র করে আর আল্লাহও কৌশল অবলম্বন করেন—আল্লাহই সর্বশ্রেষ্ঠ কৌশলী।' (সূরা আল-আনফাল ৮:৩০)।\n\nসাথে সাথেই জিবরীল (আ.) এসে জানালেন: 'আজ রাতে আপনি নিজের বিছানায় শোবেন না; আপনাকে মদিনায় হিজরতের অনুমতি দেওয়া হয়েছে।' (সহিহ বুখারি ৩৯০৫)।",
+          "contentEn": "Before the night fell, Allah exposed their secret meeting: 'They plot and plan, and Allah plans—and Allah is the best of planners' (Quran 8:30). Jibril (AS) instructed the Prophet ﷺ not to sleep in his own bed that night and conveyed Allah's long-awaited permission to migrate to Madinah (Bukhari 3905)."
+        },
+        {
+          "pageTitleBn": "৪. ভরদুপুরে আবু বকর (রা.)-এর বাড়িতে আগমন ও সাহচর্যের আনন্দাশ্রু",
+          "pageTitleEn": "4. Midday Meeting With Abu Bakr (RA): Tears of Joy",
+          "continuityBn": "পৃষ্ঠা ৩-এ হিজরতের অনুমতি পাওয়ার পরই পরম বন্ধুকে প্রস্তুতির খবর দেওয়া",
+          "continuityEn": "Continuing from Page 3: Sharing the news with his lifelong companion",
+          "contentBn": "সহিহ বুখারিতে (৩৯০৫) আয়েশা (রা.) বর্ণনা করেন: সাধারণত সকালে বা সন্ধ্যায় নবীজি ﷺ আমাদের বাড়িতে আসতেন; কিন্তু সেদিন প্রচণ্ড ভরদুপুরে মুখ ঢাকা অবস্থায় এসে হাজির হলেন। আবু বকর (রা.) বললেন: 'নিশ্চয়ই কোনো গুরুত্বপূর্ণ ব্যাপার ঘটেছে!' ঘরে শুধু পরিবারবর্গ আছে নিশ্চিত হয়ে নবীজি ﷺ বললেন: 'আমাকে মক্কা থেকে হিজরতের অনুমতি দেওয়া হয়েছে!'\n\nআবু বকর (রা.) ব্যাকুল কণ্ঠে জানতে চাইলেন: 'সাহচর্য? হে আল্লাহর রাসূল!' নবীজি ﷺ বললেন: 'হ্যাঁ, সাহচর্য।'—সেদিন আনন্দে আবু বকর (রা.) এমনভাবে কাঁদছিলেন যে আয়েশা (রা.) অবাক হয়ে ভাবলেন—খুশিতেও মানুষ এভাবে কাঁদে!",
+          "contentEn": "Aisha (RA) narrated in Sahih al-Bukhari (3905) that the Prophet ﷺ arrived at Abu Bakr's house in the unusual scorching heat of noon, draped to remain unrecognized. Confirming privacy, he announced: 'I have been granted permission to depart.' Abu Bakr asked eagerly: 'Companionship, O Messenger of Allah?' Hearing 'Yes,' Abu Bakr wept openly—moving young Aisha to marvel that anyone could cry from sheer happiness."
+        },
+        {
+          "pageTitleBn": "৫. চার মাস লালিত দুটি উট ও গাইড ইবনে উরাইকিত নিয়োগ",
+          "pageTitleEn": "5. Two Prepared Camels & Hiring Expert Guide Ibn Urayqit",
+          "continuityBn": "পৃষ্ঠা ৪-এ সাহচর্যের সিদ্ধান্ত চূড়ান্ত হওয়ার পর সফরের সরঞ্জাম ঠিক করা",
+          "continuityEn": "Continuing from Page 4: Organizing mounts and stealth logistics",
+          "contentBn": "আবু বকর (রা.) হিজরতের আশা নিয়ে চার মাস ধরে দুটি শক্তিশালী উটনিকে বাবলা পাতা খাইয়ে প্রস্তুত করেছিলেন। তিনি উত্তম উটনিটি নবীজি ﷺ-কে উপহার দিতে চাইলে তিনি বললেন: 'বরং ন্যায্য মূল্যের বিনিময়ে!' কারণ হিজরতের প্রতিটি কষ্ট ও অর্থ তিনি নিজের মালিকানায় নিতে চেয়েছিলেন (সহিহ বুখারি ৩৯০৫)।\n\nপাশাপাশি তাঁরা মরুভূমির অলিগলি চেনা দক্ষ কিন্তু বিশ্বস্ত অমুসলিম গাইড আবদুল্লাহ ইবনে উরাইকিতকে পারিশ্রমিক দিয়ে নিযুক্ত করলেন এবং তিন রাত পর সাওর পাহাড়ের পাদদেশে উট দুটি নিয়ে আসার প্রতিশ্রুতি নিলেন।",
+          "contentEn": "For four months Abu Bakr (RA) had carefully fed two strong she-camels expecting this day. When he offered one free, the Prophet ﷺ insisted on paying its full price (Bukhari 3905). Combining reliance on Allah with sound strategy, they hired a trustworthy non-Muslim desert navigator, Abdullah ibn Urayqit, entrusting the camels to him to deliver at Mount Thawr after three nights."
+        },
+        {
+          "pageTitleBn": "৬. আসমা (রা.)-এর ত্যাগ ও 'যাতুন নিতাকাইন' উপাধি",
+          "pageTitleEn": "6. Asma (RA) Tearing Her Belt for Travel Provisions",
+          "continuityBn": "পৃষ্ঠা ৫-এর পর উট ও গাইড নির্ধারণ শেষে পাথেয় প্রস্তুত করা",
+          "continuityEn": "Continuing from Page 5: Preparing food pouches in Abu Bakr's household",
+          "contentBn": "আসমা বিনতে আবি বকর (রা.) এবং আয়েশা (রা.) দ্রুত সফরের শুকনো খাদ্য ও পানির মশক গুছিয়ে ফেললেন। খাবারের থলের মুখ বাঁধার মতো কোনো দড়ি না পেয়ে আসমা (রা.) নিজের কোমরের কাপড়ের বেল্ট ('নিতাক') মাঝখান থেকে ছিঁড়ে দুই টুকরো করলেন।\n\nএক টুকরো দিয়ে খাবারের থলের মুখ বাঁধলেন এবং অপর টুকরোটি নিজের কোমরে বেঁধে নিলেন। এই ত্যাগের কারণেই নবীজি ﷺ তাঁকে জান্নাতে এর চেয়ে উত্তম দুটি বেল্টের সুসংবাদ দেন এবং তিনি 'যাতুন নিতাকাইন' নামে খ্যাতি লাভ করেন (সহিহ বুখারি ২৯৭৯, ৩৯০৭)।",
+          "contentEn": "Asma and Aisha (RA) quickly packed provisions in leather bags. Lacking cord to tie the food sack and waterskin, Asma (RA) tore her own waist-belt into two strips—tying the provisions with one and wearing the other—earning eternal renown as 'Dhat an-Nitaqayn' (Possessor of Two Belts) (Bukhari 2979, 3907)."
+        },
+        {
+          "pageTitleBn": "৭. ঘাতকদের রাতে আলী (রা.)-এর জীবনবাজি ও আমানত প্রত্যাবর্তন",
+          "pageTitleEn": "7. Ali (RA) Lies in the Prophet's Bed to Return Enemy Trusts",
+          "continuityBn": "পৃষ্ঠা ৬-এর প্রস্তুতির পর সেই ভয়াল রাতের সূচনা",
+          "continuityEn": "Continuing from Page 6: Night falls as armed men surround the house",
+          "contentBn": "সেই রাতেই ঘাতকরা নবীজি ﷺ-এর বাড়ির সামনে তলোয়ার হাতে জমায়েত হয়ে অপেক্ষা করতে লাগল। বাড়ির ভেতরে তখন মক্কাবাসীদের বহু অমূল্য আমানত গচ্ছিত ছিল—কারণ শত্রুরাও নবীজি ﷺ ছাড়া আর কাউকে বিশ্বাস করত না!\n\nরাসূলুল্লাহ ﷺ চাচাতো ভাই আলী (রা.)-কে বললেন: 'তুমি আমার সবুজ চাদর গায়ে দিয়ে বিছানায় শুয়ে থাকো; তারা তোমার কোনো ক্ষতি করতে পারবে না। আর সকালে মক্কার মানুষের সব আমানত ফিরিয়ে দিয়ে মদিনায় চলে এসো।' আলী (রা.) নিশ্চিত ঝুঁকি জেনেও অকুণ্ঠচিত্তে নবীজির ﷺ বিছানায় শুয়ে পড়লেন।",
+          "contentEn": "That night, armed youth gathered outside while inside lay deposits entrusted by the very Makkans seeking his life! Instructing young Ali (RA) to wrap himself in his green mantle and sleep in his bed, the Prophet ﷺ told him to return every deposit to its owner at dawn before following to Madinah—a perilous duty Ali accepted without hesitation."
+        },
+        {
+          "pageTitleBn": "৮. সূরা ইয়াসিনের তিলাওয়াতে ঘাতকদের চোখের সামনে দিয়েই প্রস্থান",
+          "pageTitleEn": "8. Passing Unseen Through the Assassins",
+          "continuityBn": "পৃষ্ঠা ৭-এ আলী (রা.)-কে বিদায় জানিয়ে মধ্যরাতে বাড়ি থেকে বের হওয়া",
+          "continuityEn": "Continuing from Page 7: Stepping out under divine protection",
+          "contentBn": "রাতের গভীর নিস্তব্ধতায় অস্ত্রধারীরা দরজার কাছে ওঁৎ পেতে ছিল। রাসূলুল্লাহ ﷺ গভীর তাওয়াক্কুলের সাথে দরজা খুলে বের হলেন এবং তিলাওয়াত করতে লাগলেন: 'ওয়া জা‘আলনা মিম বাইনি আইদিহিম সাদ্দান ওয়া মিন খালফিহিম সাদ্দান ফাআগশাইনাহুম ফাহুম লা ইয়ুবসিরূন' (আমি তাদের সামনে ও পেছনে প্রাচীর দিয়ে আড়াল করে দিয়েছি, ফলে তারা কিছুই দেখতে পাচ্ছে না—সূরা ইয়াসিন ৩৬:৯)।\n\nআল্লাহ তাআলা ঘাতকদের চোখে এমন তন্দ্রা ও দৃষ্টি-আড়াল তৈরি করে দিলেন যে নবীজি ﷺ নিরাপদে তাদের মাঝখান দিয়ে হেঁটে চলে গেলেন।",
+          "contentEn": "In total reliance on Allah, the Prophet ﷺ stepped past the waiting assassins reciting Quran 36:9—'And We have put before them a barrier and behind them a barrier and covered them so they do not see.' Drowsiness and blindness fell over their eyes as he walked calmly out into the dark street."
+        },
+        {
+          "pageTitleBn": "৯. দক্ষিণে উল্টো দিকের পথ: জাবালে সাওরের পানে রাত্রিযাত্রা",
+          "pageTitleEn": "9. Heading South to Mount Thawr to Confuse Trackers",
+          "continuityBn": "পৃষ্ঠা ৮-এ ঘরের বেষ্টনী ভেদ করে আবু বকর (রা.)-এর সাথে মিলিত হওয়া",
+          "continuityEn": "Continuing from Page 8: Joining Abu Bakr and heading away from Madinah",
+          "contentBn": "আবু বকর (রা.)-এর বাড়ির পেছনের ছোট দরজা দিয়ে বের হয়ে দুই সাথী রাতের আঁধারে পা বাড়ালেন। মদিনা ছিল উত্তর দিকে—তাই শত্রুদের বিভ্রান্ত করতে তাঁরা উত্তর দিকে না গিয়ে ঠিক উল্টো দক্ষিণের প্রায় পাঁচ মাইল দূরের নির্জন ও খাড়া পাহাড় 'জাবালে সাওর'-এর দিকে চললেন (সহিহ বুখারি ৩৯০৫)।\n\nপাথুরে ও কাঁটাময় দুর্গম পাহাড় বেয়ে ভোর হওয়ার আগেই তাঁরা পাহাড়ের চূড়ার কাছে থাকা সংকীর্ণ গুহায় পৌঁছালেন।",
+          "contentEn": "Slipping out from the rear of Abu Bakr's house, the pair chose brilliant strategy over obvious paths: rather than heading north toward Madinah where Quraysh scouts would immediately patrol, they walked five miles due south up steep, jagged Mount Thawr, reaching its high cave before daybreak (Bukhari 3905)."
+        },
+        {
+          "pageTitleBn": "১০. সাওর গুহায় আগে আবু বকর (রা.)-এর প্রবেশ ও ভালোবাসার পরাকাষ্ঠা",
+          "pageTitleEn": "10. Abu Bakr Clears the Dark Cave First",
+          "continuityBn": "পৃষ্ঠা ৯-এর দুর্গম পাহাড়ে উঠে গুহার দরজায় দাঁড়ানো",
+          "continuityEn": "Continuing from Page 9: Reaching the dark opening atop Mount Thawr",
+          "contentBn": "গুহার সামনে দাঁড়িয়ে রাসূলুল্লাহ ﷺ ভেতরে ঢুকতে চাইলে আবু বকর (রা.) হাত জোড় করে আরজ করলেন: 'আল্লাহর কসম! আমার আগে আপনি ঢুকবেন না; আগে আমি ভেতরে প্রবেশ করে পরিষ্কার করে দেখি—কোনো বিষাক্ত প্রাণী বা বিপদ থাকলে যেন আমার ওপর আসে, আপনার গায়ে একটি আঁচড়ও না লাগে!'\n\nঅতঃপর আবু বকর (রা.) অন্ধকার গুহায় প্রবেশ করে হাত বুলিয়ে পাথর-কাঁটা সরালেন এবং সব দিক নিরাপদ নিশ্চিত করে তারপর নবীজি ﷺ-কে ভেতরে ডাকলেন।",
+          "contentEn": "At the cave entrance, Abu Bakr (RA) pleaded: 'By Allah, let me go in first! If any snake or harm lurks inside, let it fall on me rather than you!' Crawling into the pitch-black cavity, he swept away rough stones and secured corners before welcoming the Messenger of Allah ﷺ inside."
+        },
+        {
+          "pageTitleBn": "১১. মক্কায় ঘাতকদের লজ্জা ও আবু জাহলের উন্মত্ত তল্লাশি",
+          "pageTitleEn": "11. Dawn in Makkah: Assassins Discover Ali (RA)",
+          "continuityBn": "পৃষ্ঠা ১০-এ গুহায় আশ্রয় নেওয়ার পর সকালে মক্কার ভেতরে হট্টগোল",
+          "continuityEn": "Continuing from Page 10: Morning shock inside the Prophet's house",
+          "contentBn": "সকাল হওয়ার সাথে সাথে ঘাতকরা দরজা ভেঙে ঘরে ঢুকে তলোয়ার উঁচিয়ে বিছানার চাদর টান দিয়ে সরাতেই দেখে—ওখানে মুহাম্মাদ ﷺ নন, বরং আলী (রা.) শুয়ে আছেন! আলী (রা.) নির্ভীকভাবে আমানতদারিতার কাজ সম্পন্ন করে সবাইকে হতবাক করে দিলেন।\n\nক্ষোভে ও আতঙ্কে আবু জাহল আবু বকর (রা.)-এর বাড়িতে ছুটে এসে আসমা (রা.)-কে জিজ্ঞাসা করল: 'তোমার বাবা কোথায়?' আসমা (রা.) দৃঢ়ভাবে বললেন: 'আল্লাহর কসম, আমি জানি না বাবা কোথায়!'",
+          "contentEn": "When dawn broke and assassins burst inside with drawn blades, pulling back the green cloak revealed Ali (RA) instead of Muhammad ﷺ! Enraged, Abu Jahl stormed to Abu Bakr's home demanding of young Asma (RA), 'Where is your father?'—only to meet her fearless answer: 'By Allah, I do not know!'"
+        },
+        {
+          "pageTitleBn": "১২. ১০০ উটের পুরস্কার ও মক্কার চারপাশে চিরুনি অভিযান",
+          "pageTitleEn": "12. 100-Camel Bounty & Full Lockdown Across Makkah",
+          "continuityBn": "পৃষ্ঠা ১১-এ ঘরে না পেয়ে চারদিকে খোঁজাখুঁজির নির্দেশ",
+          "continuityEn": "Continuing from Page 11: Quraysh seals every pass and sets an enormous reward",
+          "contentBn": "মক্কার নেতারা জরুরি ঘোষণা জারি করল: যে ব্যক্তি মুহাম্মাদ ﷺ বা আবু বকরকে জীবিত অথবা মৃত ধরে আনতে পারবে, তাকে একশটি উৎকৃষ্ট উট পুরস্কার দেওয়া হবে (সহিহ বুখারি ৩৯০৬)।\n\nবিশাল এ পুরস্কারের লোভে মক্কার তাবড় অশ্বারোহী, তীরন্দাজ ও বিখ্যাত পদচিহ্ন-বিশারদরা মদিনার রাস্তা, ওয়াদি ও পাহাড়-পর্বতে চিরুনি তল্লাশি শুরু করে দিল।",
+          "contentEn": "Panicked Quraysh leaders placed armed lookouts along all roads and proclaimed a massive bounty: one hundred prized camels for bringing back either Muhammad ﷺ or Abu Bakr alive or dead (Bukhari 3906). Tempted by fortune, riders and renowned desert trackers swept every trail around Makkah."
+        },
+        {
+          "pageTitleBn": "১৩. গুহার তিন রাত: যুবক আবদুল্লাহ (রা.)-এর সাহসী গোয়েন্দাগিরি",
+          "pageTitleEn": "13. Nights in the Cave: Abdullah ibn Abi Bakr's Secret Reports",
+          "continuityBn": "পৃষ্ঠা ১২-এর ব্যাপক তল্লাশির খবরাখবর কীভাবে সাওর গুহায় পৌঁছাত",
+          "continuityEn": "Continuing from Page 12: How news from Makkah reached the mountain hideout",
+          "contentBn": "সহিহ বুখারিতে (৩৯০৫) আয়েশা (রা.) বর্ণনা করেন, গুহার ভেতরে তিন রাত অবস্থানের সময় আবু বকর (রা.)-এর তরুণ, মেধাবী পুত্র আবদুল্লাহ দিনের বেলা মক্কার সাধারণ মানুষের সাথে মিশে কুরাইশের সমস্ত ষড়যন্ত্র ও তল্লাশি-পরিকল্পনা শুনে নিতেন।\n\nরাত গভীর হলে তিনি নীরবে সাওর পাহাড়ে উঠে নবীজি ﷺ ও পিতাকে সমস্ত খবর পৌঁছে দিতেন এবং ভোরের আগেই আবার মক্কায় ফিরে আসতেন—যেন কেউ সন্দেহ না করে যে তিনি বাইরে গিয়েছিলেন।",
+          "contentEn": "Sahih al-Bukhari (3905) highlights the brilliance of Abu Bakr's young son Abdullah: spending daylight hours casually among Makkans to overhear every Quraysh search plan, he slipped up Mount Thawr under cover of darkness to brief the Prophet ﷺ and his father, then returned to Makkah before dawn so none suspected his absence."
+        },
+        {
+          "pageTitleBn": "১৪. আমির ইবনে ফুহাইরাহ ও আসমা (রা.)-এর নিখুঁত খাদ্য-নিরাপত্তা ব্যবস্থা",
+          "pageTitleEn": "14. Shepherd Amir & Asma (RA): Supply & Stealth",
+          "continuityBn": "পৃষ্ঠা ১৩-এর আবদুল্লাহর আসা-যাওয়ার পদচিহ্ন গোপন করার কৌশল",
+          "continuityEn": "Continuing from Page 13: Erasing every track with sheep flocks",
+          "contentBn": "দিনের বেলা কেউ যেন আবদুল্লাহ (রা.)-এর পদচিহ্ন চিনতে না পারে, সেজন্য আবু বকর (রা.)-এর মুক্ত দাস আমির ইবনে ফুহাইরাহ (রা.) সন্ধ্যায় মক্কার রাখালদের সাথে ভেড়া-ছাগল চরাতে চরাতে সাওর গুহার কাছাকাছি নিয়ে যেতেন (সহিহ বুখারি ৩৯০৫)।\n\nসেখানে তিনি দুধ ও মাংস সরবরাহ করতেন এবং আবদুল্লাহ ফিরে যাওয়ার পর তাঁর পায়ের দাগের ওপর দিয়ে ছাগলের পাল চালিয়ে সমস্ত চিহ্ন মুছে দিতেন! আর আসমা (রা.) রাতের আঁধারে রান্না করা খাবার পৌঁছে দিয়ে আসতেন।",
+          "contentEn": "At dusk, Abu Bakr's freedman Amir ibn Fuhayrah (RA) grazed sheep close to Mount Thawr to deliver fresh milk and meat—and walked his flock deliberately back over Abdullah's departing footprints to erase every trace (Bukhari 3905)! Meanwhile, faithful Asma (RA) climbed quietly after dark with warm meals."
+        },
+        {
+          "pageTitleBn": "১৫. শ্বাসরুদ্ধকর মুহূর্ত: শিকারিদের পায়ের পাতা ঠিক গুহার মুখের সামনে!",
+          "pageTitleEn": "15. Hair-Breadth Danger: Trackers Reach the Cave Mouth",
+          "continuityBn": "পৃষ্ঠা ১৪-এর সতর্কতার মাঝেও একদল দক্ষ পদচিহ্ন-বিশেষজ্ঞের পাহাড়ে আরোহণ",
+          "continuityEn": "Continuing from Page 14: Despite all stealth, trackers reach the very ledge",
+          "contentBn": "সব মানবীয় কৌশলের সীমা পেরিয়ে মক্কার একদল তল্লাশিকারী দক্ষিণ দিকের পাহাড়েও উঠে পড়ল এবং খুঁজতে খুঁজতে একেবারে সাওর গুহার প্রবেশপথের সামনে এসে থামল!\n\nভেতর থেকে আবু বকর (রা.) তাকিয়ে দেখলেন—শত্রুদের পায়ের পাতা গুহার ঠিক মুখের সামনে দাঁড়িয়ে আছে! আর কয়েক ইঞ্চি ঝুঁকলেই ভেতরে সব প্রকাশ হয়ে যাবে। সেদিনের সেই ভয়ংকর দৃশ্য স্বয়ং আবু বকর (রা.) পরবর্তীতে আনাস (রা.)-এর কাছে বর্ণনা করেন (সহিহ বুখারি ৩৬৫৩)।",
+          "contentEn": "Despite every precaution, persistent scouts searched southern ridges and stood directly outside Cave Thawr's low opening! Peering out from the shadows, Abu Bakr (RA) saw the hunters' feet standing inches from where they sat—one downward glance away from discovery (Bukhari 3653)."
+        },
+        {
+          "pageTitleBn": "১৬. 'আমাদের তৃতীয়জন স্বয়ং আল্লাহ!'—ইতিহাসের অমরতম আশ্বাস",
+          "pageTitleEn": "16. 'What Do You Think of Two Whose Third Is Allah?'",
+          "continuityBn": "পৃষ্ঠা ১৫-এ আবু বকরের ফিসফিস করে আশঙ্কা প্রকাশ ও নবীজির ﷺ অভয়দান",
+          "continuityEn": "Continuing from Page 15: Answering fear with unshakeable certainty",
+          "contentBn": "আবু বকর (রা.) নিজের জীবনের ভয়ে নয়, বরং নবীজি ﷺ-এর প্রাণের শঙ্কায় কেঁপে উঠে চাপা স্বরে বললেন: 'হে আল্লাহর রাসূল! এদের কেউ যদি কেবল নিচে নিজের পায়ের দিকে তাকায়, তবেই তো আমাদের দেখে ফেলবে!' (সহিহ বুখারি ৩৬৫৩)।\n\nচরম বিপদের মুখোমুখি দাঁড়িয়েও বিন্দুমাত্র বিচলিত না হয়ে রাসূলুল্লাহ ﷺ উত্তর দিলেন: 'হে আবু বকর! এমন দুজন মানুষের ব্যাপারে তোমার কী ধারণা, যাঁদের তৃতীয়জন স্বয়ং আল্লাহ!' আর এ ঘটনার চিরস্মরণীয় সাক্ষী সূরা আত-তাওবাহ: 'যখন তিনি তাঁর সাথীকে বললেন: দুঃখ কোরো না, নিশ্চয়ই আল্লাহ আমাদের সাথে আছেন!' (সূরা ৯:৪০)।",
+          "contentEn": "Trembling not for himself but for Islam's Messenger, Abu Bakr whispered: 'O Messenger of Allah, if any of them just looks beneath his feet, he will see us!' Calm and serene, the Prophet ﷺ replied: 'O Abu Bakr, what do you think of two whose third is Allah?' (Bukhari 3653). Allah immortalized this moment in Quran 9:40: 'Do not grieve; indeed Allah is with us'—and turned the trackers away."
+        },
+        {
+          "pageTitleBn": "১৭. প্রশান্তি অবতরণ ও অদৃশ্য সাহায্য: শত্রুরা নিচে ফিরে গেল",
+          "pageTitleEn": "17. Divine Tranquility & Pursuers Turning Back Empty-Handed",
+          "continuityBn": "পৃষ্ঠা ১৬-এ তাওয়াক্কুলের পর গুহায় সাকীনাহ অবতরণ ও শত্রুদের প্রস্থান",
+          "continuityEn": "Continuing from Page 16: Allah sends serenity and guards their sight",
+          "contentBn": "সূরা আত-তাওবাহর ৪০ নম্বর আয়াতে আল্লাহ স্পষ্ট জানিয়েছেন: 'অতঃপর আল্লাহ তাঁর ওপর নিজের সাকীনাহ (প্রশান্তি) নাজিল করলেন এবং এমন বাহিনী (অদৃশ্য সাহায্য ও ফেরেশতা) দ্বারা তাঁকে শক্তিশালী করলেন যা তোমরা দেখোনি।' গুহার বাইরে থেকে কেউ ভেতরে ঝুঁকে দেখার চিন্তাই তাদের মনে এলো না—কারণ আল্লাহ তাদের দৃষ্টি ফিরিয়ে নিয়েছিলেন।\n\nসহিহ প্রমাণের আলোকে মুসলিমরা সর্বদা মনে রাখবেন: কোরআন ও সহিহ হাদিসে কেবল আল্লাহর সাকীনাহ, অদৃশ্য সাহায্য এবং আবু বকর (রা.)-এর প্রতি অভয়বাণীই বিশুদ্ধভাবে বর্ণিত হয়েছে।",
+          "contentEn": "Quran 9:40 affirms: 'Then Allah sent down His tranquility upon him and supported him with forces you did not see.' Without even stooping to peer inside, the search party walked back down the mountain, their eyes turned away by Allah's command—relying purely on authentic Quranic and Sahih Hadith certainty."
+        },
+        {
+          "pageTitleBn": "১৮. তিন রাত পর গাইডের আগমন ও 'রাহেলা'য় আরোহণ",
+          "pageTitleEn": "18. Mounting Camels After Three Nights at Dusk",
+          "continuityBn": "পৃষ্ঠা ১৭-এ শত্রুরা সরে যাওয়ার পর তৃতীয় রাতের শেষে প্রস্থান",
+          "continuityEn": "Continuing from Page 17: Reuniting with Abdullah ibn Urayqit below Thawr",
+          "contentBn": "তিন রাত সাওর গুহায় অতিবাহিত হওয়ার পর মক্কায় তল্লাশির উত্তেজনা কিছুটা স্তিমিত হলো। পূর্ব-চুক্তি অনুযায়ী তিন রাত পর গাইড আবদুল্লাহ ইবনে উরাইকিত দুটি বিশ্রামপ্রাপ্ত, দ্রুতগামী উট নিয়ে পাহাড়ের নিচে অপেক্ষা করছিলেন (সহিহ বুখারি ৩৯০৫)।\n\nনবীজি ﷺ ও আবু বকর (রা.) গুহা থেকে নেমে উটে আরোহণ করলেন এবং সেবায় যুক্ত হলেন আমির ইবনে ফুহাইরাহ (রা.)—আবু বকরের পেছনে একই উটে সওয়ার হয়ে।",
+          "contentEn": "Once three full nights passed and the dragnet slackened, faithful guide Abdullah ibn Urayqit appeared right on cue at Mount Thawr's base with both well-rested camels. Descending quietly, the Prophet ﷺ and Abu Bakr (RA)—with Amir ibn Fuhayrah riding behind Abu Bakr—mounted up for the open desert (Bukhari 3905)."
+        },
+        {
+          "pageTitleBn": "১৯. লোহিত সাগরের উপকূলীয় দুর্গম পথে উত্তর অভিমুখে যাত্রা",
+          "pageTitleEn": "19. Navigating the Uncharted Red Sea Coastal Trails",
+          "continuityBn": "পৃষ্ঠা ১৮-এ উটে ওঠার পর দক্ষ গাইডের নিরাপদ রুট নির্বাচন",
+          "continuityEn": "Continuing from Page 18: Avoiding the main northern caravan highway",
+          "contentBn": "দক্ষ গাইড আবদুল্লাহ ইবনে উরাইকিত প্রচলিত মদিনা সড়ক সম্পূর্ণ পরিহার করে প্রথমে দক্ষিণ-পশ্চিমে লোহিত সাগরের তীরবর্তী উপকূলের দিকে যান এবং পরে 'উসফান'-এর নিচ দিয়ে নির্জন উপকূলীয় পথ ('তারিকুস সাহিল') ধরে উত্তর দিকে চলতে থাকেন (সহিহ বুখারি ৩৯০৫, ৩৯০৬)।\n\nদিনরাত দীর্ঘ মরুভূমি পাড়ি দিয়ে চললেও এই চতুর রুট নির্বাচনের ফলে কুরাইশের মূল টহল দলগুলো তাঁদের নাগাল পায়নি।",
+          "contentEn": "Cleverly shunning the standard Makkah-to-Madinah caravan highway, Ibn Urayqit swung southwest toward the Red Sea shoreline before turning northward past Usfan along barren coastal trails (Bukhari 3905, 3906)—evading all major Quraysh checkpoints."
+        },
+        {
+          "pageTitleBn": "২০. সুরাকা ইবনে মালিকের লোভ: একাই ১০০ উট জয়ের নেশা",
+          "pageTitleEn": "20. Suraqah ibn Malik Greedily Hunts the 100-Camel Prize",
+          "continuityBn": "পৃষ্ঠা ১৯-এর উপকূলীয় পথে কুদাইদ অঞ্চলে এক সংবাদদাতার মাধ্যমে ফাঁস",
+          "continuityEn": "Continuing from Page 19: Spotted briefly near Qudayd along the coast",
+          "contentBn": "সহিহ বুখারিতে (৩৯০৬) স্বয়ং সুরাকা ইবনে মালিক জু‘শুম বর্ণনা করেন: বনু মুদলিজ গোত্রের এক লোক উপকূল পথে কয়েকজন আরোহীকে যেতে দেখে আমাদের মজলিসে এসে জানায়। আমি বুঝে গেলাম এরা নিশ্চিত মুহাম্মাদ ﷺ ও তাঁর সাথীরা!\n\nপুরো ১০০ উটের পুরস্কার একাই হাতিয়ে নেওয়ার লোভে আমি কথা ঘুরিয়ে বললাম—'না, এরা তো অমুক লোক!' এরপর বাড়ি গিয়ে গোপনে দাসীকে দিয়ে ঘোড়া সাজিয়ে বর্শা হাতে দ্রুতগতিতে তাঁদের পিছু ধাওয়া করলাম!",
+          "contentEn": "As recorded in Suraqah ibn Malik's own words in Sahih al-Bukhari (3906), a tribesman spotted riders near the coast and alerted Suraqah's clan gathering. Instantly realizing it was the Prophet ﷺ and hoping to claim all 100 camels alone, Suraqah misled his companions, slipped home quietly, armed himself with a spear, and galloped furiously after them!"
+        },
+        {
+          "pageTitleBn": "২১. দ্রুতগামী ঘোড়ার পা কঠিন বালুতে হাঁটু পর্যন্ত দেবে যাওয়া!",
+          "pageTitleEn": "21. Horse Hooves Sink Into Solid Desert Earth",
+          "continuityBn": "পৃষ্ঠা ২০-এ সুরাকার পিছু ধাওয়া করে নবীজির ﷺ একদম কাছাকাছি পৌঁছে যাওয়া",
+          "continuityEn": "Continuing from Page 20: Just yards away, divine intervention halts the horse",
+          "contentBn": "দ্রুতগামী ঘোড়ার পিঠে সুরাকা এত কাছে পৌঁছে গেলেন যে আবু বকর (রা.) পেছন ফিরে আতঙ্কে বলে উঠলেন: 'হে আল্লাহর রাসূল! ধাওয়াকারী আমাদের নাগাল পেয়ে গেছে!' নবীজি ﷺ পেছনে না তাকিয়েই শান্তভাবে বললেন: 'ভয় পেয়ো না, নিশ্চয়ই আল্লাহ আমাদের সাথে আছেন!'—এবং দোয়া করলেন (সহিহ বুখারি ৩৯০৬, ৩৬৫২)।\n\nহঠাৎ তীব্র গতিতে ছুটতে থাকা সুরাকার ঘোড়াটি পা পিছলে পড়ে গেল! সে উঠে তীর-ভাগ্য (আজলাম) পরীক্ষা করলে ফল এলো 'ক্ষতি হবে না'—তবুও সে আবার ঘোড়া ছুটিয়ে তেলাওয়াত শুনতে পাওয়ার দূরত্বে চলে আসতেই ঘোড়ার সামনের দুই পা শক্ত মাটিতে হাঁটু পর্যন্ত দেবে গেল এবং মাটি থেকে ধোঁয়ার কুণ্ডলী উঠল!",
+          "contentEn": "Charging close enough to hear the Prophet's ﷺ Quran recitation while Abu Bakr anxiously glanced back, the Prophet ﷺ prayed calmly: 'Do not grieve, Allah is with us' (Bukhari 3906, 3652). Suddenly Suraqah's steed stumbled violently. Mounting again despite bad omens, he closed in—only for his horse's front legs to sink knee-deep into solid desert ground as smoke plumed from the earth!"
+        },
+        {
+          "pageTitleBn": "২২. 'আল্লাহ তোমাকে রক্ষা করুন'—সুরাকার ক্ষমা প্রার্থনা ও লিখিত অভয়পত্র",
+          "pageTitleEn": "22. Suraqah Surrenders & Receives a Written Guarantee",
+          "continuityBn": "পৃষ্ঠা ২১-এর অলৌকিক নিদর্শনের পর সুরাকার হৃদয়ে সত্যের ভয় ও শ্রদ্ধা",
+          "continuityEn": "Continuing from Page 21: Witnessing protection, the hunter seeks protection himself",
+          "contentBn": "বারবার শক্ত জমিতে ঘোড়া দেবে যাওয়া দেখে সুরাকা নিশ্চিত উপলব্ধি করল—মুহাম্মাদ ﷺ-কে স্বয়ং আল্লাহ রক্ষা করছেন এবং তাঁর দ্বীন অবশ্যই জয়ী হবে! সে ভয়ে চিৎকার করে নিরাপত্তার আবেদন জানাল; অমনি ঘোড়ার পা মাটি থেকে উঠে এলো (সহিহ বুখারি ৩৯০৬)।\n\nকাছে এসে সুরাকা কুরাইশের পুরস্কারের ষড়যন্ত্র খুলে বলে নিজ রসদ নিতে অনুরোধ করল। নবীজি ﷺ রসদ নিলেন না, শুধু বললেন: 'আমাদের খবর গোপন রাখো।' সুরাকা ভবিষ্যতের বিজয়ের নিশ্চয়তা দেখে একটি লিখিত নিরাপত্তাপত্র চাইলে আবু বকর (রা.)-এর নির্দেশে আমির ইবনে ফুহাইরাহ চামড়ায় তা লিখে দিলেন।",
+          "contentEn": "Convinced that no mortal could defeat one guarded by Heaven, Suraqah cried out for truce and safety—whereupon his horse sprang free (Bukhari 3906). Approaching humbly, he warned them of Quraysh bounties and offered provisions. Declining his supplies, the Prophet ﷺ asked only: 'Keep our secret.' Sensing their coming victory, Suraqah requested a written peace scroll, which Amir wrote out on leather."
+        },
+        {
+          "pageTitleBn": "২৩. 'কিসরার কঙ্কণ পরিধান করবে!'—সুরাকার প্রতি অবিস্মরণীয় সুসংবাদ",
+          "pageTitleEn": "23. Prophecy of Khosrow's Golden Bracelets",
+          "continuityBn": "পৃষ্ঠা ২২-এ নিরাপত্তাপত্র নিয়ে সুরাকা ফিরে যাওয়ার মুহূর্তের বিস্ময়কর ভবিষ্যদ্বাণী",
+          "continuityEn": "Continuing from Page 22: As Suraqah turns back, a stunning promise is spoken",
+          "contentBn": "যে মুহূর্তে একজন বিতাড়িত, নিঃস্ব মানুষ মক্কা ছেড়ে পালিয়ে যাচ্ছেন এবং শত্রুদের ১০০ উটের পুরস্কার তাঁর মাথার ওপর ঝুলছে—ঠিক সেই মুহূর্তে রাসূলুল্লাহ ﷺ সুরাকাকে লক্ষ্য করে বললেন: 'হে সুরাকা! সেদিন তোমার কেমন লাগবে যেদিন পারস্য সম্রাট কিসরার হাতের সোনার কঙ্কণ তোমার হাতে পরানো হবে!' (সিরাত ও ফাতহুল বারী)।\n\nসুরাকা পরবর্তীতে ইসলাম গ্রহণ করেন এবং ঠিক ১৭ বছর পর খলিফা উমর (রা.)-এর যুগে পারস্যের রাজধানী মাদায়েন বিজয় হলে কিসরার খাজনা থেকে কঙ্কণ দুটি সুরাকার হাতে পরানো হয়েছিল—যা ইতিহাসের এক জীবন্ত মুজিযা!",
+          "contentEn": "At a moment when he was a hunted fugitive with a price on his head, the Prophet ﷺ told Suraqah: 'How will it be for you, Suraqah, when you wear the golden bracelets of Khosrow, Emperor of Persia?' Years later Suraqah embraced Islam—and under Caliph Umar (RA) when Persia's treasury reached Madinah, Umar solemnly placed Khosrow's very bracelets onto Suraqah's arms before weeping witnesses!"
+        },
+        {
+          "pageTitleBn": "২৪. মক্কার পথে সুরাকার কৌশল ও সত্য রক্ষা",
+          "pageTitleEn": "24. Suraqah Shields Their Trail Back Toward Makkah",
+          "continuityBn": "পৃষ্ঠা ২৩-এর পর মক্কায় ফিরে গিয়ে সুরাকার সম্পূর্ণ বদলে যাওয়া ভূমিকা",
+          "continuityEn": "Continuing from Page 23: Turning a fierce hunter into an unseen guardian",
+          "contentBn": "সুরাকা মক্কার দিকে ফিরতে গিয়ে পথে যেসব সশস্ত্র তল্লাশিকারী দলের সাথে দেখা হতো, সবাইকে তিনি বলতেন: 'ওদিকে আমি সব চষে দেখে এসেছি—কেউ নেই, তোমরা ফিরে যাও!' (সহিহ বুখারি ৩৯০৬)।\n\nঅর্থাৎ সকালবেলা যিনি ছিলেন তাঁদের সবচেয়ে বড় শিকারি, দুপুর পেরোতেই আল্লাহর কুদরতে তিনিই হয়ে গেলেন তাঁদের অঘোষিত রক্ষক! হিজরতের পথে শত্রুকে বন্ধুতে পরিণত করার এ ঘটনা মুমিনদের বিশ্বাসকে বহুগুণ বাড়িয়ে দেয়।",
+          "contentEn": "Riding back toward Makkah, Suraqah met fresh bands of armed trackers and turned every single one back: 'I already searched every mile of that route thoroughly—nobody passed there!' (Bukhari 3906). In a single morning, Allah transformed their fiercest pursuer into their silent shield."
+        },
+        {
+          "pageTitleBn": "২৫. উম্মে মা‘বাদ আল-খুযাইয়াহর তাঁবু ও রোগা ছাগলের অলৌকিক দুধ",
+          "pageTitleEn": "25. Blessing at Umm Ma'bad's Tent & Her Immortal Description",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর সুরাকা বিদায় নেওয়ার পর তীব্র তৃষ্ণা ও ক্ষুধায় কুদাইদ অতিক্রম",
+          "continuityEn": "Continuing from Page 24: Resting briefly at a desert tent along the coastal trail",
+          "contentBn": "কুদাইদ এলাকায় তীব্র রোদ ও ক্ষুধার মাঝে তাঁরা উম্মে মা‘বাদ নাম্নী এক সদালাপী বৃদ্ধার তাঁবুর পাশে থামলেন। দুর্ভিক্ষের বছর থাকায় উম্মে মা‘বাদ বিনীতভাবে জানালেন তাঁর তাঁবুতে কেনার মতো কোনো খাবার বা খেজুর নেই—তাবুর কোণে কেবল অসুস্থ, শুকনো একটি ছাগী পড়ে আছে যা পালের সাথে চরাতেও যেতে পারেনি (হাকিম ৪২৭৪)।\n\nনবীজি ﷺ অনুমতি নিয়ে 'বিসমিল্লাহ' বলে ছাগীটির ওলানে হাত বোলাতেই দুধে ভরে উপচে পড়ল! তিনি প্রথমে বৃদ্ধাকে, তারপর সাথীদের এবং শেষে নিজে পান করে আরও এক বড় পাত্র দুধ তাঁবুতে রেখে গেলেন।",
+          "contentEn": "Continuing hungry through scorching Qudayd, they paused at the tent of generous Umm Ma'bad during a harsh drought. Having nothing to sell, she pointed to an emaciated ewe too weak to walk to pasture. Asking permission, the Prophet ﷺ touched its udder invoking Allah's name—and rich milk overflowed, quenching the hostess, his companions, and filling a reserve bowl (Hakim 4274)."
+        },
+        {
+          "pageTitleBn": "২৬. যুবাইর ইবনুল আওয়াম (রা.)-এর কাফেলা ও সাদা পোশাকের উপহার",
+          "pageTitleEn": "26. Meeting Az-Zubayr (RA) Returning With Fine White Garments",
+          "continuityBn": "পৃষ্ঠা ২৫-এর পর মদিনার নিকটবর্তী পথে পরিচিত কাফেলার সাথে সাক্ষাৎ",
+          "continuityEn": "Continuing from Page 25: A joyous reunion on the desert road",
+          "contentBn": "হিজরতের সফর যখন শেষ প্রান্তে এবং মদিনা আর মাত্র কয়েক দিনের পথ, তখন সিরিয়া থেকে বাণিজ্য শেষে ফেরা এক মুসলিম কাফেলার সাথে তাঁদের দেখা হয়—তাঁর নেতৃত্বে ছিলেন নবীজি ﷺ-এর ফুফাতো ভাই ও সাহাবী যুবাইর ইবনুল আওয়াম (রা.)।\n\nনবীজি ﷺ ও আবু বকর (রা.)-এর মলিন যাত্রাবস্ত্র দেখে যুবাইর (রা.) আনন্দের সাথে তাঁদের জন্য মখমলের মতো শুভ্র সাদা পোশাক উপহার দেন—যে শুভ্র পোশাক পরেই রাসূলুল্লাহ ﷺ মদিনায় প্রবেশ করেছিলেন (সহিহ বুখারি ৩৯০৬)।",
+          "contentEn": "Nearing Madinah, the travelers crossed paths with a trade caravan returning from Syria led by the Prophet's own cousin and Companion, Az-Zubayr ibn al-Awwam (RA). Seeing their dust-worn travel clothes, Az-Zubayr joyfully gifted the Prophet ﷺ and Abu Bakr (RA) fresh white garments in which they entered Quba and Madinah (Bukhari 3906)."
+        },
+        {
+          "pageTitleBn": "২৭. মদিনার প্রান্তরে আনসারদের প্রতীক্ষা ও প্রথম দৃষ্টি",
+          "pageTitleEn": "27. Madinah's Long Daily Vigil in the Sun",
+          "continuityBn": "পৃষ্ঠা ২৬-এর শুভ্র বস্ত্র পরিধানের পর মদিনার মানুষের হৃদয়ের আকুলতা",
+          "continuityEn": "Continuing from Page 26: Meanwhile, how Madinah awaited its beloved guest",
+          "contentBn": "এদিকে মক্কা থেকে হিজরতের খবর মদিনায় পৌঁছে যাওয়ায় আনসার ও মুহাজির সাহাবীগণ প্রতিদিন ফজরের পর থেকেই 'আল-হাররাহ' নামক পাথুরে প্রান্তরে গিয়ে তপ্ত রোদে দাঁড়িয়ে অপেক্ষা করতেন; দুপুরের খাঁখাঁ রোদ অসহনীয় হলে বিষণ্ণ মনে ঘরে ফিরে আসতেন (সহিহ বুখারি ৩৯০৬)।\n\nএকদিন (১২ই রবিউল আউয়াল) তাঁরা ঘরে ফিরে যাওয়ার পর এক ব্যক্তি নিজের দুর্গের ছাদ থেকে দূর মরুভূমির মরীচিকায় শুভ্রবস্ত্র পরিহিত নবীজি ﷺ ও তাঁর সাথীদের এগিয়ে আসতে দেখে চিৎকার করে ওঠে: 'ওহে বনী কায়লা! তোমাদের সৌভাগ্য এসে গেছে! তোমরা যাঁর প্রতীক্ষা করছিলে তিনি এসে গেছেন!'",
+          "contentEn": "Word had reached Madinah that the Prophet ﷺ left Makkah, so every dawn believers walked out to the stony plain of Al-Harrah scanning the horizon until scorching noon heat drove them indoors (Bukhari 3906). One day after everyone went inside, a man atop his fort spotted white-clad figures shimmering across the desert and shouted: 'O sons of Qaylah! Your awaited fortune has arrived!'"
+        },
+        {
+          "pageTitleBn": "২৮. কূবায় অবতরণ: বারা ইবনে আযিবের উক্তি ও সালামের সংস্কৃতি",
+          "pageTitleEn": "28. Joyous Arrival at Quba & First Public Words",
+          "continuityBn": "পৃষ্ঠা ২৭-এর চিৎকার শুনে পুরো মদিনাবাসীর ছুটে আসা",
+          "continuityEn": "Continuing from Page 27: Hundreds rush out to greet the Messenger ﷺ",
+          "contentBn": "সেই ঘোষণা শুনে আনসাররা সসম্মানে অস্ত্রশস্ত্র ও আনন্দ-তাকবির নিয়ে ছুটে বেরিয়ে এলেন। প্রথমে তাঁরা নবীজি ﷺ ও আবু বকর (রা.)-এর মধ্যে বয়সের কারণে কিছুটা দ্বিধায় পড়লেও, রোদ এলে আবু বকর (রা.) যখন নিজ চাদর দিয়ে নবীজি ﷺ-কে ছায়া দিলেন, তখন সবাই স্পষ্ট বুঝতে পারলেন কে আল্লাহর রাসূল ﷺ (সহিহ বুখারি ৩৯০৬)।\n\nমদিনাবাসীর উদ্দেশ্যে প্রথম যে শিক্ষামূলক ভাষণ তিনি দিলেন তা ছিল শান্তি ও মানবতার: 'হে মানুষ! সালামের প্রসার ঘটাও, মানুষকে খাবার খাওয়াও, আত্মীয়তার সম্পর্ক রক্ষা করো এবং রাতে যখন মানুষ ঘুমিয়ে থাকে তখন নামাজ পড়ো—তবেই শান্তিতে জান্নাতে প্রবেশ করবে!' (তিরমিযী ২৪৮৫, সহিহ)।",
+          "contentEn": "Men hurried out with joyful Takbir to Quba's palm groves. Many Ansar who had never seen him confused the two until midday sun touched the Prophet ﷺ and Abu Bakr stood to shade him with his cloak (Bukhari 3906). Among his very first teachings in Madinah were simple keys to society: 'Spread peace (Salam), feed the hungry, maintain ties of kinship, and pray by night while people sleep—you will enter Paradise in peace' (Tirmidhi 2485)."
+        },
+        {
+          "pageTitleBn": "২৯. মসজিদে কূবা: 'তাকওয়ার ওপর প্রতিষ্ঠিত' প্রথম মসজিদ নির্মাণ",
+          "pageTitleEn": "29. Building Masjid Quba With His Own Blessed Hands",
+          "continuityBn": "পৃষ্ঠা ২৮-এর পর কূবায় কয়েকদিন অবস্থান ও প্রথম মসজিদের ভিত্তিস্থাপন",
+          "continuityEn": "Continuing from Page 28: Laying the foundation of Islam's first public mosque",
+          "contentBn": "কূবায় কুলসুম ইবনুল হিদম (রা.)-এর গৃহে অবস্থানকালে (সোমবার থেকে বৃহস্পতিবার) রাসূলুল্লাহ ﷺ সাহাবীদের নিয়ে নিজ হাতে পাথর ও ইট বহন করে নির্মাণ করলেন ইসলামের ইতিহাসের প্রথম সার্বজনীন মসজিদ—'মসজিদে কূবা' (সহিহ বুখারি ৩৯০৬)।\n\nযে মসজিদের প্রশংসায় আল্লাহ তাআলা কুরআনে নাজিল করেছেন: 'প্রথম দিন থেকেই যে মসজিদের ভিত্তি তাকওয়ার ওপর স্থাপিত হয়েছে, তা-ই আপনার নামাজ দাঁড়ানোর অধিক যোগ্য; সেখানে এমন লোকেরা আছে যারা পবিত্রতা অর্জন করতে ভালোবাসে।' (সূরা আত-তাওবাহ ৯:১০৮)। এদিকে আলী (রা.)-ও মক্কার সব আমানত ফিরিয়ে দিয়ে পায়ে হেঁটে নিরাপদে কূবায় এসে মিলিত হন!",
+          "contentEn": "Staying four days in Quba, the Prophet ﷺ personally hauled heavy stones beside the Companions to build Masjid Quba—honored in the Quran as 'a mosque founded on righteousness from the very first day' (9:108; Bukhari 3906). Here too faithful Ali (RA) arrived safely on foot after returning every single Makkan deposit!"
+        },
+        {
+          "pageTitleBn": "৩০. মদিনায় প্রবেশ, প্রথম জুমু‘আ ও কাসওয়া উটনির ঐতিহাসিক সিদ্ধান্ত",
+          "pageTitleEn": "30. First Jumu'ah & Entering Madinah Without Favoritism",
+          "continuityBn": "পৃষ্ঠা ২৯-এ কূবায় মসজিদ প্রতিষ্ঠা ও আলী (রা.)-এর সাথে মিলনের পর শুক্রবারের যাত্রা",
+          "continuityEn": "Continuing from Page 29: Friday march from Quba into the heart of Madinah",
+          "contentBn": "শুক্রবার সকালে নবীজি ﷺ কূবা থেকে মূল মদিনার দিকে যাত্রা করেন। পথে বনু সালিম ইবনে আওফের উপত্যকায় জুমার সময় হলে তিনি ইসলামের প্রথম আনুষ্ঠানিক জুমার খুতবা ও সালাত আদায় করেন। অতঃপর মদিনায় প্রবেশ করলে আনসারদের প্রতিটি গোত্র নিজ নিজ বাড়ির সামনে উটনি কাসওয়ার লাগাম ধরে আতিথেয়তার মিনতি জানাতে লাগল।\n\nকারো মনে কষ্ট না দেওয়ার অসাধারণ প্রজ্ঞায় নবীজি ﷺ বললেন: 'উটনিকে ছেড়ে দাও, সে আল্লাহর পক্ষ থেকে আদিষ্ট!' উটনিটি এগিয়ে গিয়ে বনু নাজ্জার গোত্রের (নবীজির ﷺ নানার বংশ) দুটি এতিম বালক—সাহল ও সুহাইল—এর খেজুর শুকানোর খোলা জমিতে বসে পড়ল এবং পাশেই ছিল আবু আইয়ুব আল-আনসারী (রা.)-এর ঘর!",
+          "contentEn": "Setting out Friday morning toward central Madinah, he paused in Banu Salim's valley to lead the first Jumu'ah prayer. Entering Madinah, every clan eagerly caught his camel's reins begging to host him. Tactfully preventing tribal rivalry, he said: 'Let her walk—she is commanded!' The camel halted precisely on an open yard owned by two orphans, Sahl and Suhayl, beside the home of Abu Ayyub al-Ansari (RA) (Bukhari 3906)."
+        },
+        {
+          "pageTitleBn": "৩১. এতিমের জমি ন্যায্য মূল্যে ক্রয় ও মসজিদে নববী নির্মাণ",
+          "pageTitleEn": "31. Fair Purchase of Land & Building Masjid an-Nabawi",
+          "continuityBn": "পৃষ্ঠা ৩০-এ উটনি বসে পড়ার পর সেই জায়গার মালিকানা নিষ্পত্তি",
+          "continuityEn": "Continuing from Page 30: Upholding justice for orphans while establishing Madinah's center",
+          "contentBn": "জমিটির মালিক দুই এতিম বালক ও আনসাররা আনন্দের সাথে তা বিনা মূল্যে দান করতে চাইলেও নবীজি ﷺ ন্যায়বিচারের আদর্শ স্থাপন করে দান নিতে অস্বীকার করলেন; তিনি আবু বকর (রা.)-এর কাছ থেকে অর্থ নিয়ে ১০ দিনার (স্বর্ণমুদ্রা) পূর্ণ ন্যায্য মূল্য পরিশোধ করে জমিটি ক্রয় করেন (সহিহ বুখারি ৩৯৩২, ৪২৮)।\n\nসেখানে সাহাবীদের সাথে কাঁধে কাঁধ মিলিয়ে ইট-মাটি বয়ে নবীজি ﷺ নির্মাণ করলেন মসজিদে নববী—যার গানে ও শ্রমে ধ্বনিত হতো: 'হে আল্লাহ! প্রকৃত কল্যাণ তো কেবল আখিরাতের কল্যাণ, তাই আপনি আনসার ও মুহাজিরদের ক্ষমা করে দিন!'",
+          "contentEn": "Though the two orphans and Ansar begged to donate the yard freely, the Prophet ﷺ upheld strict justice toward orphans—purchasing it at full fair value via Abu Bakr (RA) (Bukhari 3932, 428). Hauling mud bricks beside his Companions while chanting verses praying for the Hereafter's reward, he erected Masjid an-Nabawi as the beating heart of the Ummah."
+        },
+        {
+          "pageTitleBn": "৩২. মুহাজির ও আনসারদের মাঝে ঐতিহাসিক ভ্রাতৃত্ব বন্ধন (মুওয়াখাত)",
+          "pageTitleEn": "32. The Historic Brotherhood Between Muhajirun & Ansar",
+          "continuityBn": "পৃষ্ঠা ৩১-এ মসজিদ নির্মাণের পাশাপাশি অর্থনৈতিক ও সামাজিক পুনর্বাসন",
+          "continuityEn": "Continuing from Page 31: Solving refugee poverty through unmatched brotherhood",
+          "contentBn": "মক্কা থেকে সব সহায়-সম্বল ছেড়ে আসা মুহাজির ভাইদের পুনর্বাসনের জন্য নবীজি ﷺ আনাস ইবনে মালিক (রা.)-এর গৃহে একজন আনসারের সাথে একজন মুহাজিরের ভ্রাতৃত্বের বন্ধন (মুওয়াখাত) স্থাপন করে দিলেন।\n\nআনসাররা এমন উদারতা দেখালেন যা ইতিহাসে নজিরবিহীন—যেমন সা‘দ ইবনে রাবি‘ (রা.) মুহাজির আবদুর রহমান ইবনে আউফ (রা.)-কে নিজের অর্ধেক সম্পদ ও বাগান ভাগ করে দিতে চাইলেন! আর আবদুর রহমান (রা.) কৃতজ্ঞতা জানিয়ে আত্মমর্যাদার অনন্য নজির রেখে বললেন: 'আল্লাহ আপনার পরিবারে ও সম্পদে বরকত দিন—আপনি শুধু আমাকে মদিনার বাজারের পথটা দেখিয়ে দিন!' (সহিহ বুখারি ২০৪৮, ৩৭৮০)।",
+          "contentEn": "To integrate penniless refugees, the Prophet ﷺ paired each Makkan Muhajir with a Madinan Ansari as brothers. Sa'd ibn ar-Rabi (RA) famously offered Abdur-Rahman ibn Awf (RA) half of all his wealth and orchards—only for Abdur-Rahman to bless him warmly and reply with noble self-reliance: 'May Allah bless your family and wealth; simply show me the way to the marketplace!' (Bukhari 2048, 3780)."
+        },
+        {
+          "pageTitleBn": "৩৩. সাওর গুহার সেই তিন দিনের তাওয়াক্কুল আজও যে শিক্ষা দেয়",
+          "pageTitleEn": "33. The Twin Secret of Cave Thawr: Planning + Tawakkul",
+          "continuityBn": "পৃষ্ঠা ৩২-এর মদিনার সাফল্যের সাথে সাওর গুহার কৌশলের তুলনা",
+          "continuityEn": "Continuing from Page 32: Seeing how human effort and trust in Allah united",
+          "contentBn": "সাওর গুহার হিজরত কোনো নিষ্ক্রিয় অলৌকিকতার গল্প নয়; বরং এখানে মানবীয় সতর্কতা ও ঐশী ভরসার নিখুঁত মিলন ঘটেছে: ১. বিশ্বস্ত সঙ্গী নির্বাচন, ২. বাহন প্রস্তুত ও গাইড ভাড়া করা, ৩. উল্টো দক্ষিণ দিকে যাওয়া, ৪. গোপন সংবাদ ও ছাগল দিয়ে পদচিহ্ন মোছা, ৫. উপকূলীয় দুর্গম রুট গ্রহণ।\n\nকিন্তু যখন শত্রুর পা তবুও গুহার মুখে এসে দাঁড়িয়েছে—মানুষের সব কৌশল যেখানে শেষ—ঠিক সেখান থেকেই কথা বলে উঠেছে তাওয়াক্কুলের চূড়ান্ত বাণী: 'লা তাহযান ইন্নাল্লাহা মা‘আনা!' (দুঃখ কোরো না, নিশ্চয়ই আল্লাহ আমাদের সাথে আছেন!)।",
+          "contentEn": "Look closely at Cave Thawr: the Prophet ﷺ took every human precaution—prepared camels, hired a desert navigator, walked opposite to Madinah, organized nightly intelligence, and erased tracks with sheep. Yet when human strategy reached its wall with swords inches outside the cave, Tawakkul rose serene: 'Do not grieve; indeed Allah is with us!'"
+        },
+        {
+          "pageTitleBn": "৩৪. উপসংহার: অন্ধকার গুহা থেকে আলোকিত মদিনার সনদ",
+          "pageTitleEn": "34. Conclusion: From a Dark Cave to Madinah's Shining Dawn",
+          "continuityBn": "পৃষ্ঠা ৩৩-এর পর সাওর গুহার রাত থেকে বিশ্ব-ইতিহাসের নতুন যুগের সূচনা",
+          "continuityEn": "Closing Chapter: Why the Hijrah became the starting point of Islamic history",
+          "contentBn": "মাত্র কয়েক দিন আগে যাঁরা সাওর পর্বতের সংকীর্ণ গুহায় ঘাতকদের ভয়ে শ্বাস রুদ্ধ করে বসেছিলেন, সেই একই দুজন—নবী মুহাম্মাদ ﷺ ও আবু বকর সিদ্দিক (রা.)—তাওয়াক্কুল, ধৈর্য ও ত্যাগের সিঁড়ি বেয়ে মদিনায় স্থাপন করলেন ইসলামের প্রথম ন্যায়ভিত্তিক রাষ্ট্র ও ভ্রাতৃত্বের সমাজ।\n\nতাই আজও হিজরি সন আমাদের স্মরণ করিয়ে দেয়: জীবনের অন্ধকারতম গুহাতেও যদি রবের ওপর ভরসা অটুট থাকে, তবে সেখান থেকেই উজ্জ্বলতম সকালের সূচনা হয়।",
+          "contentEn": "Within days of crouching inside a dark fissure atop Mount Thawr while bounty-hunters stood outside, those very two men entered Madinah to raise Masjid an-Nabawi and forge an enduring civilization of brotherhood and justice. Rightly did the Islamic calendar begin with the Hijrah—proving that Allah always turns the darkest cave of sincere trust into dawn."
+        }
+      ]
+    }
+  ]
+}

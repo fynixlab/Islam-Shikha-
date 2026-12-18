@@ -1,0 +1,527 @@
+{
+  "packId": "03_sahaba_part1",
+  "pageOverrides": [
+    {
+      "storyId": "sahaba_abubakr",
+      "lengthType": "long",
+      "pages": [
+        {
+          "pageTitleBn": "১. মক্কার সম্ভ্রান্ত বংশে জন্ম ও পরিচ্ছন্ন চরিত্র",
+          "pageTitleEn": "1. Noble Upbringing & Unblemished Character in Makkah",
+          "continuityBn": "সূচনা: ইসলাম-পূর্ব জাহেলি যুগেও আবু বকর (রা.)-এর পবিত্র জীবন",
+          "continuityEn": "Opening: Abu Bakr's integrity even before the dawn of Islam",
+          "contentBn": "আবু বকর সিদ্দিক (রা.)-এর আসল নাম আবদুল্লাহ ইবনে উসমান (আবু কুহাফা)। কুরাইশদের তায়িম গোত্রে তিনি নবী করীম ﷺ-এর প্রায় দুই বছর পর জন্মগ্রহণ করেন। জাহেলিয়াতের অন্ধকার যুগেও তিনি কখনো মদ স্পর্শ করেননি, মূর্তির সামনে মাথা নত করেননি এবং মক্কার প্রিয়তম ও বিশ্বস্ত ব্যবসায়ী হিসেবে পরিচিত ছিলেন।\n\nনবুওয়াতের পূর্ব থেকেই রাসূলুল্লাহ ﷺ-এর সাথে তাঁর ছিল গভীর ও নিখুঁত বন্ধুত্ব।",
+          "contentEn": "Born Abdullah ibn Uthman in Makkah's Banu Taym clan two years after Prophet Muhammad ﷺ, Abu Bakr (RA) stood apart even in pre-Islamic Makkah—never touching wine, never bowing to idols, and earning deep respect as an honest merchant and close friend of the Prophet ﷺ."
+        },
+        {
+          "pageTitleBn": "২. নিঃশর্ত ঈমান: 'একমাত্র আবু বকর বিন্দুমাত্র দ্বিধা করেনি'",
+          "pageTitleEn": "2. Unhesitating Faith: 'Except Abu Bakr—He Never Hesitated'",
+          "continuityBn": "পৃষ্ঠা ১-এর বন্ধুত্বের পর ওহি নাজিল হওয়ার সাথে সাথে ইসলাম গ্রহণ",
+          "continuityEn": "Continuing from Page 1: First adult man to embrace Islam",
+          "contentBn": "হেরা গুহায় প্রথম ওহি নাজিলের পর নবীজি ﷺ যখন আবু বকর (রা.)-কে ইসলামের দাওয়াত দিলেন, তখন প্রাপ্তবয়স্ক পুরুষদের মধ্যে তিনিই সর্বপ্রথম এক মুহূর্তের দ্বিধা ছাড়াই ঈমান আনলেন! রাসূলুল্লাহ ﷺ পরবর্তীতে সাক্ষ্য দিয়েছেন: 'আমি যাকেই ইসলামের দাওয়াত দিয়েছি তার মধ্যে কিছুটা দ্বিধা বা সংশয় দেখেছি—একমাত্র আবু বকর ছাড়া; সে বিন্দুমাত্র থামেনি!' (সীরাতে ইবনে হিশাম ও প্রামাণ্য সিরাত)।",
+          "contentEn": "When the Prophet ﷺ invited him to Islam after revelation began, Abu Bakr (RA) became the very first adult man to believe—without a single question. The Prophet ﷺ later testified: 'Everyone I invited to Islam hesitated a little, except Abu Bakr—he never held back!'"
+        },
+        {
+          "pageTitleBn": "৩. নীরব দাওয়াতের বরকত: জান্নাতের সুসংবাদপ্রাপ্ত সাহাবীদের ইসলাম গ্রহণ",
+          "pageTitleEn": "3. Fruitful Invitation: Bringing Great Pillars to Islam",
+          "continuityBn": "পৃষ্ঠা ২-এ ঈমান আনার পরপরই নিজ বন্ধুদের কাছে সত্য পৌঁছে দেওয়া",
+          "continuityEn": "Continuing from Page 2: Inviting trusted friends immediately",
+          "contentBn": "ঈমান আনার পর আবু বকর (রা.) চুপ করে বসে থাকেননি। তাঁর একান্ত ও বিশ্বস্ত দাওয়াতেই ইসলামের প্রথম প্রভাতে ঈমান আনেন উসমান ইবনে আফফান, যুবাইর ইবনুল আওয়াম, আবদুর রহমান ইবনে আউফ, সা‘দ ইবনে আবি ওয়াক্কাস এবং তালহা ইবনে উবায়দুল্লাহ (রা.)—যাঁদের প্রত্যেকেই পরবর্তীতে আশারায়ে মুবাশশারাহ (জান্নাতের সুসংবাদপ্রাপ্ত) হন (ইবনে হিশাম ও সিরাত)।",
+          "contentEn": "Immediately channeling his credibility into Da'wah, Abu Bakr (RA) personally guided Uthman ibn Affan, Az-Zubayr, Abdur-Rahman ibn Awf, Sa'd ibn Abi Waqqas, and Talhah ibn Ubaydullah (RA) to Islam—five future pillars promised Paradise."
+        },
+        {
+          "pageTitleBn": "৪. মক্কার অত্যাচারের বিরুদ্ধে প্রথম প্রকাশ্য ভাষণ ও রক্তপাত",
+          "pageTitleEn": "4. First Public Sermon at the Ka'bah & Severe Beating",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর মুসলমানদের সংখ্যা ৩৮ জন হলে প্রকাশ্য দাওয়াতের উদ্যোগ",
+          "continuityEn": "Continuing from Page 3: Stepping forward publicly beside the Ka'bah",
+          "contentBn": "মুসলমানদের সংখ্যা প্রায় ৩৮ জনে পৌঁছানোর পর আবু বকর (রা.) প্রকাশ্যে দাওয়াতের পরামর্শ দেন। কাবার চত্বরে দাঁড়িয়ে তিনিই সর্বপ্রথম মানুষকে আল্লাহ ও তাঁর রাসূলের দিকে প্রকাশ্যে আহ্বান করেন। মুহূর্তেই উতবা ইবনে রাবীআ ও মুশরিকরা ঝাঁপিয়ে পড়ে জুতা দিয়ে তাঁর মুখ ও মাথা রক্তাক্ত করে অচেতন করে ফেলে!\n\nসন্ধ্যায় জ্ঞান ফিরতেই মা উম্মুল খায়েরের কাছে খাবার খাওয়ার আগে তাঁর প্রথম প্রশ্ন ছিল: 'রাসূলুল্লাহ ﷺ কেমন আছেন?'—নবীজিকে ﷺ নিরাপদ না দেখা পর্যন্ত তিনি পানিও স্পর্শ করেননি (ইবনে হিশাম ও আল-বিদায়াহ)।",
+          "contentEn": "When Muslims numbered around thirty-eight, Abu Bakr (RA) stood beside the Ka'bah to preach openly—becoming the first public caller after the Prophet ﷺ. Quraysh beat him unconscious until his face swelled beyond recognition. Regaining consciousness that evening, he refused food or water until seeing the Prophet ﷺ safe with his own eyes."
+        },
+        {
+          "pageTitleBn": "৫. নির্যাতিত ক্রীতদাসদের ক্রয় করে মুক্তিদান: বিলাল (রা.)-এর স্বাধীনতা",
+          "pageTitleEn": "5. Buying & Freeing Tortured Slaves Including Bilal (RA)",
+          "continuityBn": "পৃষ্ঠা ৪-এর নির্যাতনের পাশাপাশি মক্কার অসহায় দাস-দাসীদের উদ্ধার",
+          "continuityEn": "Continuing from Page 4: Using personal fortune purely for Allah's sake",
+          "contentBn": "মক্কার উত্তপ্ত মরুভূমিতে উমাইয়া ইবনে খালাফ যখন বিলাল (রা.)-কে পাথরের নিচে চাপা দিয়ে নির্যাতন করত, তখন আবু বকর (রা.) চড়া মূল্যে বিলাল (রা.)-কে কিনে আল্লাহর সন্তুষ্টির জন্য আজাদ করে দিলেন (সহিহ বুখারি ৩৭৫৫)।\n\nএকইভাবে তিনি আমির ইবনে ফুহাইরা, উম্মে উবাইস, যিননীরাহ ও নাহদিয়াসহ সাতজন নির্যাতিত দাস-দাসীকে মুক্ত করেন। পিতা আবু কুহাফা দুর্বল লোকের বদলে শক্তিশালী দাস কিনতে বললে তিনি জবাব দেন: 'আমি কেবল আল্লাহর সন্তুষ্টিই চাই!' সূরা আল-লাইল (৯২:১৭-২১) তাঁরই প্রশংসায় নাজিল হয়।",
+          "contentEn": "Witnessing Bilal (RA) tortured under boulders on scorching sand, Abu Bakr (RA) paid a steep price to purchase and free him purely for Allah's sake (Bukhari 3755), freeing seven persecuted slaves in total. When his father asked why he didn't free strong men who could defend him, Abu Bakr replied: 'I seek only Allah's Countenance'—honored in Quran 92:17-21."
+        },
+        {
+          "pageTitleBn": "৬. 'গুহায় নবীজিকে ﷺ রক্ষা করতে গিয়ে নিজের পিঠ দিয়ে আড়াল করা'",
+          "pageTitleEn": "6. Shielding the Prophet ﷺ From Quraysh Mobs",
+          "continuityBn": "পৃষ্ঠা ৫-এর দানশীলতার পর কাবা প্রাঙ্গণে নবীজির ﷺ ওপর হামলা প্রতিরোধ",
+          "continuityEn": "Continuing from Page 5: Standing between Quraysh and the Messenger ﷺ",
+          "contentBn": "একদিন কাবার কাছে নামাজ পড়ার সময় উকবা ইবনে আবি মুআইত কাপড় পেঁচিয়ে নবী করীম ﷺ-এর গলায় ফাঁস লাগিয়ে শ্বাসরোধ করার চেষ্টা করল! দূর থেকে দেখেই আবু বকর (রা.) ছুটে এসে উকবাকে ধাক্কা দিয়ে সরিয়ে চিৎকার করে বললেন:\n\n'তোমরা কি এমন একজন মানুষকে হত্যা করবে, যিনি শুধু বলেন—আমার রব আল্লাহ?! অথচ তিনি তোমাদের কাছে রবের পক্ষ থেকে স্পষ্ট প্রমাণ এনেছেন!' (সহিহ বুখারি ৩৬৭৮, ৩৮৫৬, ৪৮১৫)।",
+          "contentEn": "When Uqbah ibn Abi Mu'ayt twisted a cloak tightly around the Prophet's ﷺ neck beside the Ka'bah, Abu Bakr (RA) rushed forward, shoved him away, and cried out in Quranic words: 'Would you kill a man merely because he says: My Lord is Allah, when he has brought you clear proofs from your Lord?!' (Bukhari 3678, 3856)."
+        },
+        {
+          "pageTitleBn": "৭. মিরাজের সকালে 'আস-সিদ্দিক' উপাধি লাভ",
+          "pageTitleEn": "7. Earning the Title 'As-Siddiq' on the Morning of Isra & Mi'raj",
+          "continuityBn": "পৃষ্ঠা ৬-এর পর যখন মক্কাবাসী মিরাজের ঘটনাকে অবিশ্বাস করে উপহাস করছিল",
+          "continuityEn": "Continuing from Page 6: Unwavering belief when others doubted",
+          "contentBn": "ইসরা ও মিরাজের পরদিন সকালে আবু জাহল ও মক্কার কাফেররা উপহাস করতে করতে আবু বকর (রা.)-এর কাছে এসে বলল: 'তোমার সাথি দাবি করছে সে নাকি এক রাতেই বায়তুল মাকদিস গিয়ে ফিরে এসেছে!' তারা ভেবেছিল এবার হয়তো আবু বকর (রা.) দ্বিধায় পড়বেন।\n\nকিন্তু দৃঢ় ঈমান নিয়ে তিনি জবাব দিলেন: 'তিনি যদি এ কথা বলে থাকেন, তবে তা অবশ্যই সত্য! আমি তো এর চেয়েও বিস্ময়কর বিষয়—সকাল-সন্ধ্যায় আসমান থেকে ওহি আসার কথা—বিনা দ্বিধায় বিশ্বাস করি!' (মুস্তাদরাকে হাকিম ৪৪০৭, সহিহ; সিরাত)। সেদিনই তিনি 'আস-সিদ্দিক' (পরম সত্যবাদী ও সত্যায়নকারী) খেতাব পান।",
+          "contentEn": "When mocking Quraysh leaders hurried to Abu Bakr (RA) claiming his friend pretended to travel to Jerusalem and back in one night, Abu Bakr answered without blinking: 'If he said it, then he spoke the truth! I believe him in what is even more wondrous—receiving revelation from heaven morning and night!' Thus he forever earned the title 'As-Siddiq' (The Steadfast Believer)."
+        },
+        {
+          "pageTitleBn": "৮. আবিসিনিয়ায় হিজরতের পথে ইবনে দাগিনার আশ্রয়",
+          "pageTitleEn": "8. Returning From Exile Under Ibn ad-Daghinnah's Protection",
+          "continuityBn": "পৃষ্ঠা ৭-এর পর মক্কার নির্যাতন চরমে পৌঁছালে আবু বকরের হিজরতের চেষ্টা",
+          "continuityEn": "Continuing from Page 7: Tears during Quran recitation melt Makkan hearts",
+          "contentBn": "অত্যাচারে অতিষ্ঠ হয়ে আবু বকর (রা.) আবিসিনিয়ার পথে রওনা হয়ে 'বারকুল গিমাদ' নামক স্থানে পৌঁছালে গোত্রপতি ইবনুদ দাগিনা তাঁকে থামিয়ে বলল: 'আপনার মতো মানুষ দেশ ছাড়তে পারে না—আপনি তো অভাবীকে দান করেন ও আত্মীয়তা বজায় রাখেন!' সে তাঁকে নিজ আশ্রয়ে মক্কায় ফিরিয়ে আনল।\n\nকিন্তু আবু বকর (রা.) নিজের বাড়ির আঙিনায় নামাজ ও কুরআন তিলাওয়াত করলে এমন ব্যাকুল হয়ে কাঁদতেন যে কুরাইশের নারী-শিশুরা জড়ো হয়ে মুগ্ধ হয়ে তাকিয়ে থাকত! এতে কুরাইশরা ভীত হয়ে আশ্রয় তুলে নিতে বললে তিনি ঘোষণা দিলেন: 'আমি আল্লাহর আশ্রয়েই সন্তুষ্ট!' (সহিহ বুখারি ২২৯৭, ৩৯০৫)।",
+          "contentEn": "Setting out in exile when Makkan persecution peaked, Abu Bakr (RA) was stopped by chief Ibn ad-Daghinnah, who refused to let so charitable a citizen leave. Returning under protection, Abu Bakr wept softly as he recited Quran in his courtyard—drawing Makkan women and children to listen. When Quraysh demanded silence, he surrendered tribal protection, saying: 'I am content with the protection of Allah!' (Bukhari 2297, 3905)."
+        },
+        {
+          "pageTitleBn": "৯. হিজরতের সুসংবাদ: 'সাথী হিসেবে আপনাকে পেয়ে আমি ধন্য!'",
+          "pageTitleEn": "9. The Glad Tidings of Hijrah Companion",
+          "continuityBn": "পৃষ্ঠা ৮-এর পর মদিনায় হিজরতের অনুমতি ও দুপুরের গোপন সাক্ষাৎ",
+          "continuityEn": "Continuing from Page 8: Tearing with joy at being chosen for Hijrah",
+          "contentBn": "সাহাবীদের মদিনায় পাঠানোর পর আবু বকর (রা.) হিজরতের অনুমতি চাইলে নবীজি ﷺ বলেছিলেন: 'তাড়াহুড়ো কোরো না; হয়তো আল্লাহ তোমার জন্য একজন সফরসঙ্গী জোগাড় করে দেবেন।' এ আশায় তিনি চার মাস দুটি উটনী বাবলা গাছের পাতা খাইয়ে প্রস্তুত রাখলেন।\n\nঅবশেষে এক তপ্ত দুপুরে মুখ ঢেকে নবীজি ﷺ তাঁর বাড়িতে এসে বললেন: 'আমাকে হিজরতের অনুমতি দেওয়া হয়েছে!' আবু বকর (রা.) ব্যাকুল হয়ে বললেন: 'হে আল্লাহর রাসূল, আমি কি আপনার সফরসঙ্গী হবো?' নবীজি ﷺ বললেন: 'হ্যাঁ!' আনন্দে সেদিন আবু বকর (রা.) কেঁদে ফেলেছিলেন (সহিহ বুখারি ৩৯০৫)।",
+          "contentEn": "Hoping to accompany the Messenger ﷺ, Abu Bakr (RA) carefully nourished two she-camels for four months. One blazing midday, the Prophet ﷺ arrived veiled and announced permission to migrate. 'Companionship, O Messenger of Allah?' Abu Bakr gasped. 'Yes!' Aisha (RA) recalled she never saw anyone weep from sheer joy until her father wept that day (Bukhari 3905)."
+        },
+        {
+          "pageTitleBn": "১০. সাওর গুহায় তিন রাত ও 'লা তাহযান ইন্নাল্লাহা মা'আনা'",
+          "pageTitleEn": "10. Three Nights in Cave Thawr: 'Allah Is With Us'",
+          "continuityBn": "পৃষ্ঠা ৯-এর হিজরতের রাতে মক্কা ত্যাগ ও সাওর পর্বতে আশ্রয়",
+          "continuityEn": "Continuing from Page 9: Sheltering together while trackers stand outside",
+          "contentBn": "প্রথমে সাওর গুহায় ঢুকে তিনি সব গর্ত পরীক্ষা করলেন যেন সাপ-বিচ্ছু নবীজিকে ﷺ কষ্ট না দেয়। তিন রাত তাঁরা সেখানে কাটালেন; তাঁর ছেলে আবদুল্লাহ রাতের খবর এনে দিতেন, কন্যা আসমা খাবার পৌঁছে দিতেন এবং গোলাম আমির ইবনে ফুহাইরা ভেড়ার পাল চালিয়ে পায়ের ছাপ মুছে দিতেন (সহিহ বুখারি ৩৯০৫)।\n\nশত্রুরা গুহার মুখে দাঁড়ালে আবু বকর (রা.) বললেন: 'তারা নিচে তাকালেই আমাদের দেখে ফেলবে!' নবীজি ﷺ সান্ত্বনা দিলেন: 'ওই দুজনের ব্যাপারে তোমার কী ধারণা, যাঁদের তৃতীয়জন স্বয়ং আল্লাহ!' (বুখারি ৩৬৫৩, সূরা ৯:৪০)।",
+          "contentEn": "Entering Cave Thawr first to clear hazards, Abu Bakr (RA) sheltered the Prophet ﷺ for three nights while his son brought intelligence, Asma delivered food, and Amir erased footprints with flocks (Bukhari 3905). When trackers stood at the cave's mouth, the Prophet ﷺ calmed him forever in Quran 9:40: 'Do not grieve; indeed Allah is with us!' (Bukhari 3653)."
+        },
+        {
+          "pageTitleBn": "১১. মদিনার পথে সুরাকার ধাওয়া ও তৃষ্ণায় নবীজির ﷺ সেবা",
+          "pageTitleEn": "11. Serving the Prophet ﷺ Across the Desert to Madinah",
+          "continuityBn": "পৃষ্ঠা ১০-এর গুহা ছেড়ে মদিনার দীর্ঘ মরুভূমি পাড়ি দেওয়া",
+          "continuityEn": "Continuing from Page 10: Guarding the Prophet ﷺ front and back on the road",
+          "contentBn": "গুহা থেকে বেরিয়ে মদিনার পথে আবু বকর (রা.) পালাক্রমে কখনো নবীজির ﷺ সামনে, কখনো পেছনে হাঁটতেন; সামনে শত্রু ও পেছনে ধাওয়াকারী খুঁজতেন! পথিমধ্যে তৃষ্ণার্ত নবীজিকে ﷺ তিনি ভেড়ার পাত্রে মিশানো ঠাণ্ডা দুধ পান করান—আবু বকর (রা.) বলেন: 'তিনি পান করলেন আর আমার পিপাসা মিটে গেল!' (সহিহ বুখারি ৩৬৫২, ৩৯১৮)।\n\nসুরাকা ইবনে মালিক ১০০ উটের লোভে ধাওয়া করে এলেও ঘোড়ার পা মাটিতে দেবে যাওয়ায় নিরাপত্তার অঙ্গীকারপত্র নিয়ে ফিরে যায়।",
+          "contentEn": "Riding toward Madinah, Abu Bakr (RA) scanned every horizon in protection, humbly offering chilled milk when the Prophet ﷺ grew thirsty—recalling: 'He drank until I felt completely quenched!' (Bukhari 3652, 3918). When bounty-hunter Suraqah caught up only for his horse's hooves to sink in sand, he begged for mercy and returned."
+        },
+        {
+          "pageTitleBn": "১২. মদিনায় ভ্রাতৃত্ব ও কুবা-মসজিদে নববী নির্মাণে অংশগ্রহণ",
+          "pageTitleEn": "12. Brotherhood & Building Masjid an-Nabawi in Madinah",
+          "continuityBn": "পৃষ্ঠা ১১-এর নিরাপদ আগমনের পর মদিনার সমাজ গঠনে শরিক হওয়া",
+          "continuityEn": "Continuing from Page 11: Settling in Al-Sunh and serving the new community",
+          "contentBn": "মদিনায় পৌঁছে নবীজি ﷺ আবু বকর (রা.)-এর সাথে আনসারী সাহাবী খারিজাহ ইবনে যায়দ (রা.)-এর ভ্রাতৃত্ব বন্ধন গড়ে দেন। মদিনার প্রাথমিক কঠিন আবহাওয়ায় আবু বকর (রা.) ও বিলাল (রা.) প্রচণ্ড জ্বরে আক্রান্ত হলে নবীজি ﷺ মদিনার আবহাওয়ায় বরকত ও সুস্থতার দোয়া করেন (সহিহ বুখারি ১৮৮৯, ৩৯২৬)।\n\nএরপর সুস্থ হয়ে আবু বকর (রা.) মসজিদে নববী নির্মাণসহ প্রতিটি ইবাদত ও প্রশাসনিক কাজে নবীজির ﷺ ডান হাত হয়ে দাঁড়ান।",
+          "contentEn": "In Madinah, the Prophet ﷺ paired Abu Bakr (RA) in brotherhood with Kharijah ibn Zayd (RA). When Madinah's fever struck Abu Bakr and Bilal, the Prophet ﷺ prayed for Allah to make Madinah beloved and healthy (Bukhari 1889, 3926). Soon recovered, Abu Bakr stood beside the Prophet ﷺ through every brick of Masjid an-Nabawi."
+        },
+        {
+          "pageTitleBn": "১৩. বদর যুদ্ধের শূরা ও প্রহরী হিসেবে নবীজির ﷺ ছাউনি পাহারা",
+          "pageTitleEn": "13. Guarding the Prophet's Shelter & Prayer at Badr",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর ২য় হিজরির বদর যুদ্ধে নবীজির ﷺ পাশে অবস্থান",
+          "continuityEn": "Continuing from Page 12: Steadfast beside the Prophet ﷺ at Badr",
+          "contentBn": "বদরের প্রান্তরে যুদ্ধে যাওয়ার আগে আবু বকর (রা.) দৃঢ়ভাবে নবীজির ﷺ পক্ষে মত দেন। যুদ্ধের সময় আরীশ (ছাউনি)-এর ভেতর রাসূলুল্লাহ ﷺ যখন আল্লাহর কাছে কাঁদতে কাঁদতে দোয়া করছিলেন—এতটা যে তাঁর চাদর কাঁধ থেকে পড়ে গিয়েছিল—তখন আবু বকর (রা.) পেছন থেকে চাদরটি কাঁধে তুলে দিয়ে বিনীতভাবে বললেন:\n\n'হে আল্লাহর নবী! আপনার রবের কাছে এত মিনতিই যথেষ্ট; নিশ্চয়ই তিনি আপনাকে দেওয়া ওয়াদা পূরণ করবেন!' (সহিহ মুসলিম ১৭৬৩, বুখারি ৩৯৫৩)।",
+          "contentEn": "At Badr, when the Prophet ﷺ stood inside the command shelter weeping in intense supplication until his cloak slipped off his shoulders, Abu Bakr (RA) gently replaced the cloak and comforted him: 'O Prophet of Allah, your earnest plea to your Lord is enough—He will surely fulfill what He promised you!' (Muslim 1763, Bukhari 3953)."
+        },
+        {
+          "pageTitleBn": "১৪. হুদাইবিয়ার সন্ধিতে ধৈর্যের উপদেশ: 'ইনি আল্লাহর রাসূল'",
+          "pageTitleEn": "14. Steadying Umar (RA) at the Treaty of Hudaybiyyah",
+          "continuityBn": "পৃষ্ঠা ১৩-এর পর ৬ষ্ঠ হিজরিতে হুদাইবিয়ার কঠিন সন্ধি মুহূর্ত",
+          "continuityEn": "Continuing from Page 13: Trusting prophetic wisdom when terms seemed harsh",
+          "contentBn": "হুদাইবিয়ার সন্ধির শর্তগুলো বাহ্যিকভাবে কঠিন মনে হওয়ায় উমর (রা.) ব্যথিত হয়ে প্রথমে নবীজির ﷺ কাছে এবং পরে আবু বকর (রা.)-এর কাছে এসে অস্থির প্রশ্ন করলেন: 'আমরা কি সত্যের ওপর নই? আমাদের শহিদরা কি জান্নাতে নন?'\n\nনবীজি ﷺ এবং আবু বকর (রা.) দুজনই হুবহু একই উত্তর দিলেন: 'নিশ্চয়ই ইনি আল্লাহর রাসূল! তিনি কখনো আল্লাহর আদেশের অবাধ্য হন না এবং আল্লাহই তাঁর সাহায্যকারী—সুতরাং মৃত্যুর আগ পর্যন্ত তাঁর রাকাব (পদাঙ্ক) আঁকড়ে ধরে থাকো!' (সহিহ বুখারি ২৭৩১, ৩১৮২)।",
+          "contentEn": "When Hudaybiyyah's treaty terms felt agonizing, Umar (RA) rushed to Abu Bakr (RA) asking why Muslims should accept seemingly unequal terms. Without hesitation, Abu Bakr echoed the Prophet's ﷺ own certainty word-for-word: 'Hold fast to his stirrup until you die—for by Allah, he is on the truth and Allah will never abandon him!' (Bukhari 2731, 3182)."
+        },
+        {
+          "pageTitleBn": "১৫. তাবুকের অভিযানে সম্পূর্ণ সম্পদ দান ও নবীজির ﷺ বিস্ময়",
+          "pageTitleEn": "15. Donating All His Wealth at Tabuk",
+          "continuityBn": "পৃষ্ঠা ১৪-এর পর ৯ম হিজরির অভাব-অনটনপূর্ণ তাবুক যুদ্ধের আহ্বান",
+          "continuityEn": "Continuing from Page 14: Leaving Allah and His Messenger for his family",
+          "contentBn": "৯ম হিজরির প্রচণ্ড গরম ও দুর্ভিক্ষের সময় তাবুক অভিযানের জন্য নবীজি ﷺ দানের আহ্বান জানালেন। উমর (রা.) সেদিন মনে মনে ভাবলেন: 'আজ আমি আবু বকরকে দানে ছাড়িয়ে যাব!'—তাই তিনি নিজ সম্পদের অর্ধেক এনে দিলেন। নবীজি ﷺ জিজ্ঞেস করলেন: 'পরিবারের জন্য কী রেখেছো?' উমর বললেন: 'সমান অর্ধেক!'\n\nকিছুক্ষণ পর আবু বকর (রা.) ঘরে থাকা সমস্ত সম্পদ নিয়ে হাজির হলেন! নবীজি ﷺ জিজ্ঞেস করলে তিনি বললেন: 'আমি পরিবারের জন্য আল্লাহ ও তাঁর রাসূলকেই রেখে এসেছি!' তখন উমর (রা.) স্বীকার করলেন: 'আমি কোনো কল্যাণের কাজে আবু বকরকে ছাড়িয়ে যেতে পারব না!' (তিরমিযী ৩৬৭৫, আবু দাউদ ১৬৭৮, হাসান-সহিহ)।",
+          "contentEn": "At Tabuk, Umar (RA) brought half his wealth hoping to surpass Abu Bakr for once. Moments later Abu Bakr (RA) arrived carrying everything he owned! Asked what he left his family, he replied serenely: 'I left them Allah and His Messenger!' Umar conceded humbly: 'I can never surpass him in good!' (Tirmidhi 3675, Abu Dawud 1678)."
+        },
+        {
+          "pageTitleBn": "১৬. যে সাহাবীকে জান্নাতের আটটি দরজা থেকেই ডাকা হবে!",
+          "pageTitleEn": "16. Called From Every Gate of Paradise",
+          "continuityBn": "পৃষ্ঠা ১৫-এর দান, রোজা ও নেক আমলের পর এক বিরল সুসংবাদ",
+          "continuityEn": "Continuing from Page 15: A single morning showcasing all four virtues",
+          "contentBn": "একদিন ফজরের পর নবী করীম ﷺ জিজ্ঞেস করলেন: 'আজ তোমাদের মধ্যে কে রোজা রেখেছো?' আবু বকর (রা.) বললেন: 'আমি!' 'কে জানাজায় শরিক হয়েছো?' 'আমি!' 'কে মিসকিনকে খাইয়েছো?' 'আমি!' 'কে রোগী দেখতে গেছো?' 'আমি!'\n\nনবীজি ﷺ আনন্দিত হয়ে বললেন: 'যার মধ্যে একদিনেই এই চারটি আমল একত্রিত হয়, সে অবশ্যই জান্নাতে প্রবেশ করবে!' (সহিহ মুসলিম ১০২৮)। আর অন্য হাদিসে যখন নবীজি ﷺ বললেন—সব আমলকারীকে জান্নাতের আটটি দরজা থেকেই ডাকা হবে, তিনি সুসংবাদ দিলেন: 'আমি আশা করি তুমিও তাদের একজন হবে, হে আবু বকর!' (বুখারি ১৮৯৭, ৩৬৬৬)।",
+          "contentEn": "One morning the Prophet ﷺ asked who had fasted today, attended a funeral, fed the needy, and visited the sick—and Abu Bakr (RA) answered 'I have!' to every single one, earning glad tidings of Paradise (Muslim 1028). Elsewhere the Prophet ﷺ hoped aloud that Abu Bakr would be invited through all eight gates of Jannah (Bukhari 1897, 3666)."
+        },
+        {
+          "pageTitleBn": "১৭. নবীজির ﷺ হৃদয়ে স্থান: 'যদি খলিল বানাতাম, তবে আবু বকরকে বানাতাম'",
+          "pageTitleEn": "17. 'Had I Taken a Khalil Besides Allah, It Would Be Abu Bakr'",
+          "continuityBn": "পৃষ্ঠা ১৬-এর নেক আমলের মর্যাদার পাশাপাশি নবীজির ﷺ ব্যক্তিগত স্বীকৃতি",
+          "continuityEn": "Continuing from Page 16: Highest station in friendship and trust",
+          "contentBn": "নবী করীম ﷺ স্পষ্ট ভাষায় সাহাবীদের মাঝে তাঁর মর্যাদা ঘোষণা করেছেন: 'সাহচর্য ও সম্পদ দ্বারা মানুষের মধ্যে আমাকে সবচেয়ে বেশি উপকৃত করেছেন আবু বকর। আমি যদি আমার রব ছাড়া কাউকে অন্তরঙ্গ বন্ধু (খলিল) বানাতাম, তবে অবশ্যই আবু বকরকে বানাতাম; কিন্তু ইসলামের ভ্রাতৃত্ব ও ভালোবাসাই উত্তম! মসজিদের দিকের সব দরজা বন্ধ করে দাও—একমাত্র আবু বকরের দরজা ছাড়া!' (সহিহ বুখারি ৪৬৬, ৩৬৫৪, ৩৯০৪)।",
+          "contentEn": "Before his departure, the Prophet ﷺ declared openly: 'No one has favored me more in companionship and wealth than Abu Bakr. Were I to take a Khalil besides my Lord, I would take Abu Bakr—instead, ours is the brotherhood of Islam. Close every private door into the mosque except Abu Bakr's!' (Bukhari 466, 3654)."
+        },
+        {
+          "pageTitleBn": "১৮. ৯ম হিজরির আমিরুল হজ ও বিদায়ের প্রাক্কালে ইমামতি",
+          "pageTitleEn": "18. Leader of Hajj (9 AH) & Leading Salah During Illness",
+          "continuityBn": "পৃষ্ঠা ১৭-এর মর্যাদার ধারাবাহিকতায় জীবনের শেষ প্রান্তে দায়িত্ব অর্পণ",
+          "continuityEn": "Continuing from Page 17: Entrusted with the Ummah's prayer",
+          "contentBn": "৯ম হিজরিতে নবীজি ﷺ আবু বকর (রা.)-কে আমিরুল হজ নিযুক্ত করে মক্কায় পাঠান যেন তিনি হজের বিধান প্রতিষ্ঠা করেন ও শিরক-উন্মুক্ত ঘোষণা পৌঁছে দেন (সহিহ বুখারি ৩৬৯, ৪৬৫৫)।\n\nআর ১১ হিজরিতে নবীজি ﷺ যখন অন্তিম অসুস্থতায় মসজিদে আসতে অপারগ হলেন, তখন বারবার বললেন: 'আবু বকরকে বলো যেন মানুষের ইমামতি করেন!' (বুখারি ৬৭৮, ৭১২)—যার মাধ্যমে সাহাবীদের নিকট স্পষ্ট হয়ে গিয়েছিল যে দ্বীনের নেতৃত্বে তিনিই সর্বাগ্রে।",
+          "contentEn": "Appointed commander of the pivotal 9 AH Hajj (Bukhari 369, 4655), Abu Bakr (RA) was again chosen when the Prophet's ﷺ final illness prevented him from leading Salah: 'Tell Abu Bakr to lead the people in prayer!' (Bukhari 678, 712)—signaling his unmistakable spiritual standing."
+        },
+        {
+          "pageTitleBn": "১৯. ১১ হিজরির শোকাবহ সোমবার: নবীজির ﷺ ওফাতের সংবাদ ও স্তব্ধতা",
+          "pageTitleEn": "19. The Shock of Monday, 12 Rabi' al-Awwal (11 AH)",
+          "continuityBn": "পৃষ্ঠা ১৮-তে ইমামতির পরই মদিনায় সেই ভয়াবহ শোকের খবর",
+          "continuityEn": "Continuing from Page 18: Madinah paralyzed by grief",
+          "contentBn": "সোমবার ফজরের পর আবু বকর (রা.) অনুমতি নিয়ে মদিনার উপকণ্ঠে 'সুনহ'-এ নিজ বাড়িতে গিয়েছিলেন। এমন সময় দুপুরে মদিনায় নবীজি ﷺ-এর ওফাতের সংবাদ ছড়িয়ে পড়ল! গোটা শহর অন্ধকার ও স্তব্ধ হয়ে গেল।\n\nশোকে বিহ্বল হয়ে উমর (রা.) তলোয়ার হাতে দাঁড়িয়ে বললেন—নবীজি ﷺ মারা যাননি, তিনি মূসা (আ.)-এর মতো রবের সান্নিধ্যে গেছেন এবং ফিরে আসবেন! সাধারণ সাহাবীগণ দ্বিধাগ্রস্ত হয়ে পড়লেন (সহিহ বুখারি ৩৬৬৭, ৪৪৫৪)।",
+          "contentEn": "Having stepped briefly to his home at Al-Sunh after Monday's Fajr, Abu Bakr (RA) received the devastating news by midday. Madinah fell into disbelief; overwhelmed by love, Umar (RA) stood insisting the Prophet ﷺ had merely gone to meet his Lord like Musa (AS) and would return (Bukhari 3667, 4454)."
+        },
+        {
+          "pageTitleBn": "২০. কপালে চুম্বন ও উম্মাহ-রক্ষাকারী ঐতিহাসিক ভাষণ",
+          "pageTitleEn": "20. Kissing the Prophet's Forehead & Steadying the Ummah",
+          "continuityBn": "পৃষ্ঠা ১৯-এর শোকের মাঝে ঘোড়ায় চড়ে এসে আবু বকর (রা.)-এর অবিচল ভূমিকা",
+          "continuityEn": "Continuing from Page 19: 'Whoever worshipped Allah, Allah is Ever-Living!'",
+          "contentBn": "দ্রুত ঘোড়া ছুটিয়ে মসজিদে এসে কারো সাথে কথা না বলে তিনি কন্যা আয়েশা (রা.)-এর ঘরে প্রবেশ করে চাদর সরিয়ে নবীজির ﷺ কপালে চুম্বন করলেন ও অশ্রুসিক্ত চোখে বললেন: 'জীবনেও আপনি পবিত্র ছিলেন, মৃত্যুতেও পবিত্র!'\n\nঅতঃপর বাইরে এসে উমর (রা.)-কে বসতে বলে সমবেত লোকদের উদ্দেশ্যে ঘোষণা দিলেন: 'জেনে রাখো! তোমাদের মধ্যে যে মুহাম্মাদের ইবাদত করত, মুহাম্মাদ ﷺ ইন্তেকাল করেছেন। আর যে আল্লাহর ইবাদত করে, নিশ্চয়ই আল্লাহ চিরঞ্জীব—তিনি কখনো মৃত্যুবরণ করেন না!' অতঃপর সূরা আলে ইমরানের ১৪৪ আয়াত পড়ে শোনালে উমর (রা.) মাটিতে বসে পড়লেন এবং সবাই তাওহীদে স্থির হলেন (বুখারি ১২৪১, ৩৬৬৭, ৪৪৫৪)।",
+          "contentEn": "Riding back swiftly, Abu Bakr (RA) uncovered the Prophet's ﷺ face, kissed his forehead weeping, and then addressed the stunned assembly: 'Whoever worshipped Muhammad, Muhammad has died; whoever worships Allah, Allah is Ever-Living and never dies!' Reciting Quran 3:144, Umar's knees buckled as the entire Ummah anchored itself upon truth (Bukhari 1241, 3667, 4454)."
+        },
+        {
+          "pageTitleBn": "২১. সাকিফা বনি সায়েদাহ ও মুসলিম উম্মাহর প্রথম খলিফা নির্বাচন",
+          "pageTitleEn": "21. Saqifah & Becoming the First Caliph of Islam",
+          "continuityBn": "পৃষ্ঠা ২০-এর ঐক্যবদ্ধ ভাষণের পরই খিলাফত ও দাফনের সংকট সমাধান",
+          "continuityEn": "Continuing from Page 20: Averting division after the Prophet's passing",
+          "contentBn": "নবীজির ﷺ দাফনের আগেই সাকিফা বনি সায়েদাহ-তে আনসার ও মুহাজিরদের মধ্যে নেতৃত্ব নিয়ে মতভেদ দেখা দিলে আবু বকর, উমর ও আবু উবাইদা (রা.) সেখানে উপস্থিত হন। আবু বকর (রা.) আনসারদের ত্যাগের অকুণ্ঠ প্রশংসা করে উম্মতের ঐক্যের খাতিরে কুরাইশ নেতৃত্বের প্রজ্ঞা তুলে ধরেন।\n\nতখন উমর (রা.) প্রথমে আবু বকর (রা.)-এর হাতে বাই‘আত (আনুগত্যের শপথ) গ্রহণ করেন এবং আনসার-মুহাজির সর্বসম্মতিক্রমে তাঁকে প্রথম খলিফা হিসেবে মেনে নেন (সহিহ বুখারি ৩৬৬৮, ৬৮৩০)।",
+          "contentEn": "Before burial, Ansari and Muhajir elders met at Saqifah Bani Sa'idah to prevent a leadership vacuum. Honoring the Ansar's immense sacrifices while urging unity around leadership all tribes respected, Abu Bakr (RA) calmed tensions until Umar (RA) and the entire assembly pledged allegiance to him as Islam's first Caliph (Bukhari 3668, 6830)."
+        },
+        {
+          "pageTitleBn": "২২. খিলাফতের প্রথম ভাষণ: 'আমি তোমাদের শ্রেষ্ঠ নই—সঠিক চললে সাহায্য করো'",
+          "pageTitleEn": "22. Inaugural Address: 'Assist Me If I Do Right, Correct Me If I Err'",
+          "continuityBn": "পৃষ্ঠা ২১-এর শপথের পরদিন মসজিদে নববীতে খিলাফতের নৈতিক সনদ ঘোষণা",
+          "continuityEn": "Continuing from Page 21: Setting the benchmark of humble accountability",
+          "contentBn": "খলিফা হয়েই কোনো রাজকীয় অহংকার নয়, বরং পরদিন মসজিদে দাঁড়িয়ে আবু বকর (রা.) মানব ইতিহাসের অন্যতম শ্রেষ্ঠ শাসনতান্ত্রিক ভাষণ দিলেন:\n\n'হে মানুষ! আমাকে তোমাদের দায়িত্বশীল করা হয়েছে, যদিও আমি তোমাদের মধ্যে শ্রেষ্ঠ নই! আমি যদি ভালো কাজ করি তবে আমাকে সাহায্য করো; আর যদি ভুল করি তবে আমাকে সোজা করে দাও! সত্য হলো আমানত, আর মিথ্যা হলো খিয়ানত। তোমাদের মধ্যে যে দুর্বল, তার পাওনা আদায় না করা পর্যন্ত সে আমার কাছে শক্তিশালী; আর যে শক্তিশালী, অন্যের হক না নেওয়া পর্যন্ত সে আমার কাছে দুর্বল!' (ইবনে হিশাম ও আল-বিদায়াহ)।",
+          "contentEn": "Taking office without royal pomp, Abu Bakr (RA) delivered a timeless charter of accountability: 'I have been given authority over you though I am not the best of you. If I do well, help me; if I do wrong, set me straight! Truth is a trust and falsehood is betrayal. The weak among you is strong in my sight until I restore his right, and the strong is weak until I take what is owed from him!'"
+        },
+        {
+          "pageTitleBn": "২৩. উসামা (রা.)-এর বাহিনী প্রেরণ: 'নবীজির ﷺ সিদ্ধান্ত বদলাবো না'",
+          "pageTitleEn": "23. Dispatching Usamah's Army Despite Intense Crisis",
+          "continuityBn": "পৃষ্ঠা ২২-এর পর চারদিকের বিদ্রোহের মাঝেও নবীজির ﷺ শেষ নির্দেশ বাস্তবায়ন",
+          "continuityEn": "Continuing from Page 22: Refusing to undo the Prophet's final military order",
+          "contentBn": "নবীজি ﷺ-এর ওফাতের পর আরবের বহু গোত্র বিদ্রোহী হয়ে উঠল এবং মদিনাই অরক্ষিত হয়ে পড়েছিল! সাহাবীরা পরামর্শ দিলেন নবীজির ﷺ প্রস্তুত করা উসামা ইবনে যায়েদ (রা.)-এর বাহিনীকে যেন শাম সীমান্তে না পাঠানো হয়।\n\nকিন্তু আবু বকর (রা.) অটল কণ্ঠে বললেন: 'যাঁর হাতে আমার প্রাণ, সেই আল্লাহর কসম! মদিনায় হিংস্র পশু এসে আমাকে টেনে নিয়ে গেলেও রাসূলুল্লাহ ﷺ যে পতাকা বেঁধে দিয়েছেন তা আমি কিছুতেই খুলব না!' তিনি নিজে পায়ে হেঁটে তরুণ সেনাপতি উসামাকে (রা.) বিদায় দিলেন—এবং সে বাহিনী বিজয়ী হয়ে মদিনায় ফিরে ইসলামের শক্তি প্রমাণ করল (আল-বিদায়াহ ও তাবারি)।",
+          "contentEn": "As tribes rebelled across Arabia, senior Companions urged halting Usamah ibn Zayd's expedition prepared by the Prophet ﷺ before his illness. Abu Bakr (RA) stood resolute: 'Even if wild beasts snatch me in Madinah, I will not untie a banner tied by the Messenger of Allah ﷺ!' Walking humbly beside young Usamah's mount to see them off, their triumphant return restored confidence across Arabia."
+        },
+        {
+          "pageTitleBn": "২৪. যাকাত অস্বীকারকারীদের বিরুদ্ধে অটল অবস্থান ও দ্বীন রক্ষা",
+          "pageTitleEn": "24. Firm Stand Against Those Refusing Zakah",
+          "continuityBn": "পৃষ্ঠা ২৩-এর পর নামাজ রেখে যাকাত বন্ধ করার ফিতনা দমন",
+          "continuityEn": "Continuing from Page 23: Protecting the completeness of Islamic pillars",
+          "contentBn": "একটি গোষ্ঠী বলল: আমরা নামাজ পড়ব, কিন্তু আবু বকরকে যাকাত দেব না! এমনকি উমর (রা.)-ও প্রথমে প্রশ্ন করলেন, কালিমা পড়া লোকদের বিরুদ্ধে কীভাবে লড়াই হবে? তখন আবু বকর (রা.) দৃঢ়চিত্তে ঘোষণা দিলেন:\n\n'আল্লাহর কসম! যে নামাজ ও যাকাতের মাঝে পার্থক্য করবে আমি অবশ্যই তার বিরুদ্ধে লড়াই করব; কেননা যাকাত সম্পদের হক! রাসূলুল্লাহ ﷺ-এর যুগে তারা একটি উটের রশি বা ছাগলছানাও যাকাত হিসেবে দিত, এখন তা আটকে দিলে আমি ছাড়ব না!' পরে উমর (রা.) স্বীকার করেন: 'আমি দেখলাম আল্লাহ আবু বকরের হৃদয় সত্যের জন্য উন্মুক্ত করে দিয়েছেন!' (সহিহ বুখারি ১৩৯৯, ৬৯২৪; মুসলিম ২০)।",
+          "contentEn": "When some tribes claimed they would pray yet refuse Zakah, even Umar (RA) hesitated. Abu Bakr (RA) thundered firmly: 'By Allah, I will fight whoever separates Salah from Zakah, for Zakah is the right upon wealth! Even if they withhold a hobbling rope they used to give the Messenger of Allah ﷺ, I will hold them to it!' Umar later testified: 'I saw Allah had expanded Abu Bakr's chest for the truth!' (Bukhari 1399, 6924; Muslim 20)."
+        },
+        {
+          "pageTitleBn": "২৫. ভণ্ড নবীদের ফিতনা ও ইয়ামামার প্রান্তরে কুরআনের হাফেজদের ত্যাগ",
+          "pageTitleEn": "25. Defeating False Prophets & Sacrifice of Huffaz at Yamamah",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর মুসাইলিমা কাজ্জাবের ফিতনা নির্মূল ও নতুন শঙ্কা",
+          "continuityEn": "Continuing from Page 24: Preserving Arabia in pure Tawhid",
+          "contentBn": "তাওহীদের ভূমি রক্ষা করতে আবু বকর (রা.) ভণ্ড নবী মুসাইলিমা কাজ্জাবসহ সব বিদ্রোহের বিরুদ্ধে ১১টি সেনাদল পাঠান। ইয়ামামার ভয়াবহ যুদ্ধে ইসলাম বিজয়ী হয়, কিন্তু সেখানে কুরআনের সত্তরজন (বা বহু) শ্রেষ্ঠ হাফেজ সাহাবী শহিদ হন!\n\nএই বিয়োগান্তক ঘটনা দেখে উমর (রা.) গভীরভাবে শঙ্কিত হয়ে পড়লেন—যদি এভাবে হাফেজরা শহিদ হতে থাকেন, তবে কুরআনের কোনো অংশ হারিয়ে যাওয়ার আশঙ্কা দেখা দিতে পারে!",
+          "contentEn": "Dispatching expeditions under Khalid ibn al-Walid and commanders to uproot false prophets like Musaylimah, Islam triumphed at the fierce Battle of Yamamah—yet hundreds of Companions, including dozens of foremost Quran memorizers, fell martyred, raising urgent concern in Umar's (RA) heart."
+        },
+        {
+          "pageTitleBn": "২৬. কুরআনুল কারিমের প্রথম গ্রন্থাকারে সংকলন: আবু বকরের শ্রেষ্ঠ কীর্তি",
+          "pageTitleEn": "26. Compiling the Quran Into One Master Volume",
+          "continuityBn": "পৃষ্ঠা ২৫-এর শঙ্কার পর উমর (রা.)-এর পরামর্শ ও যায়দ ইবনে সাবিতকে (রা.) নিয়োগ",
+          "continuityEn": "Continuing from Page 25: Hesitation turns into Allah's greatest preservation",
+          "contentBn": "উমর (রা.) ছুটে এসে কুরআন একত্রিত করে বই আকারে সংকলনের প্রস্তাব দিলে প্রথমে আবু বকর (রা.) শঙ্কিত হয়ে বললেন: 'রাসূলুল্লাহ ﷺ যা করেননি আমি তা কীভাবে করব?' উমর (রা.) বারবার কল্যাণকর দিক বোঝালে আল্লাহ আবু বকর (রা.)-এর হৃদয় প্রশস্ত করে দিলেন।\n\nতিনি ওহির লেখক যায়দ ইবনে সাবিত (রা.)-কে ডেকে বললেন: 'তুমি বুদ্ধিমান ও বিশ্বস্ত যুবক; পশম, চামড়া, খেজুর-ডাল ও মানুষের স্মৃতি থেকে কুরআনের প্রতিটি আয়াত যাচাই করে একত্র করো!' (সহিহ বুখারি ৪৯৮৬, ৭১৯১)। এভাবেই প্রথম পূর্ণাঙ্গ 'মুসহাফ' আবু বকর (রা.)-এর খিলাফতে সংরক্ষিত হয়।",
+          "contentEn": "At first hesitant to do what the Prophet ﷺ had not done in book form, Abu Bakr (RA) soon saw the profound necessity and commissioned chief scribe Zayd ibn Thabit (RA) to gather every verse from written parchments, palm stalks, and living memorizers with double verification—preserving the complete master Mushaf under his care (Bukhari 4986, 7191)."
+        },
+        {
+          "pageTitleBn": "২৭. খলিফার ভাতা ও সাধারণ মানুষের চেয়েও সরল জীবন",
+          "pageTitleEn": "27. Returning Every Dirham of Stipend at Death",
+          "continuityBn": "পৃষ্ঠা ২৬-এর রাষ্ট্রীয় কাজের পাশাপাশি খলিফার ব্যক্তিগত দারিদ্র্য ও আমানতদারি",
+          "continuityEn": "Continuing from Page 26: Returning his public salary to Bayt al-Mal",
+          "contentBn": "খলিফা হওয়ার পর প্রথম ছয় মাস তিনি নিজেই কাপড়ের পুঁটলি মাথায় নিয়ে বাজারে যেতেন পরিবার চালানোর জন্য! পরে উমর ও আবু উবাইদা (রা.)-এর পীড়াপীড়িতে রাষ্ট্রীয় কাজের জন্য সাধারণ একজন মুহাজিরের সমান সামান্য ভাতা নির্ধারিত হয়।\n\nইন্তেকালের আগে তিনি কন্যা আয়েশা (রা.)-কে ডেকে বললেন: 'খিলাফতের দায়িত্ব নেওয়ার পর আমার পরিবারের জন্য যে ভাতা নিয়েছিলাম, তা রাষ্ট্রীয় কোষাগারের আমানত—আমার জমিজমা বিক্রি করে প্রতিটি দিরহাম ফিরিয়ে দিয়ো এবং আমার পরনের পুরোনো চাদরটি ধুয়ে তাতেই আমাকে কাফন দিয়ো; জীবিতদের নতুন কাপড়ের বেশি প্রয়োজন!' (ইবনে সা‘দ ও আল-বিদায়াহ)।",
+          "contentEn": "For six months after becoming Caliph, Abu Bakr (RA) still carried cloth to market to feed his family until Companions insisted he accept a modest stipend so he could devote full hours to the state. On his deathbed, he instructed Aisha (RA) to sell his personal garden to repay every coin of stipend taken and bury him in his washed worn garments: 'The living need new clothes more than the dead!'"
+        },
+        {
+          "pageTitleBn": "২৮. উত্তরাধিকারী হিসেবে উমর (রা.)-কে মনোনয়ন: উম্মতের কল্যাণচিন্তা",
+          "pageTitleEn": "28. Nominating Umar (RA) After Consulting Companions",
+          "continuityBn": "পৃষ্ঠা ২৭-এর অসুস্থতার মাঝে ভবিষ্যতে ফিতনা এড়াতে প্রজ্ঞাপূর্ণ পদক্ষেপ",
+          "continuityEn": "Continuing from Page 27: Safeguarding the Ummah after his departure",
+          "contentBn": "১৩ হিজরির জমাদিউস সানি মাসে তীব্র জ্বরে আক্রান্ত হয়ে আবু বকর (রা.) বুঝতে পারলেন তাঁর সময় শেষ। নিজের পরিবার বা ছেলেদের কাউকে নয়, বরং উম্মতের কল্যাণের জন্য আবদুর রহমান ইবনে আউফ ও উসমান (রা.)-সহ প্রধান সাহাবীদের সাথে পরামর্শ করে তিনি উমর ইবনুল খাত্তাব (রা.)-কে পরবর্তী খলিফা হিসেবে মনোনয়ন দেন।\n\nমুমিনদের সামনে দোয়া করে তিনি বললেন: 'হে আল্লাহ! আমি নিজের বা আত্মীয়ের জন্য নয়, কেবল আপনার বান্দাদের কল্যাণের জন্যই শ্রেষ্ঠ ব্যক্তিকে নিযুক্ত করলাম!'",
+          "contentEn": "Falling ill in 13 AH, Abu Bakr (RA) looked not to his own sons or clan, but consulted senior Companions—including Abdur-Rahman ibn Awf and Uthman (RA)—before nominating Umar ibn al-Khattab (RA), praying earnestly: 'O Allah, I appointed him solely for the welfare of Your servants!'"
+        },
+        {
+          "pageTitleBn": "২৯. ইন্তেকাল ও নবীজির ﷺ পাশেই চিরনিদ্রা",
+          "pageTitleEn": "29. Departure in 13 AH & Resting Beside the Prophet ﷺ",
+          "continuityBn": "পৃষ্ঠা ২৮-এর পরামর্শ সম্পন্ন হওয়ার পর ১৩ হিজরির জমাদিউস সানিতে বিদায়",
+          "continuityEn": "Continuing from Page 28: Asking to be buried beside his lifelong friend",
+          "contentBn": "আয়েশা (রা.)-এর কাছে তিনি জেনে নিলেন—রাসূলুল্লাহ ﷺ কোন দিনে ইন্তেকাল করেছিলেন এবং কত টুকরা কাপড়ে তাঁর কাফন হয়েছিল। অতঃপর ১৩ হিজরির ২২ জমাদিউস সানি (সোমবার সন্ধ্যায়) মাত্র দুই বছর তিন মাসের সংক্ষিপ্ত অথচ যুগান্তকারী খিলাফত শেষে ৬৩ বছর বয়সে তিনি রবের ডাকে সাড়া দেন—ঠিক নবীজির ﷺ সমান বয়সে (সহিহ বুখারি ১৩৮৭, ৩৬৭০)!\n\nতাঁর শেষ ইচ্ছা অনুযায়ী মসজিদে নববীতে আয়েশা (রা.)-এর ঘরে রাসূলুল্লাহ ﷺ-এর কাঁধের ঠিক নিচেই তাঁকে দাফন করা হয়।",
+          "contentEn": "Asking Aisha (RA) which day the Prophet ﷺ passed away and how many shrouds wrapped him, Abu Bakr (RA) passed into Allah's mercy at sixty-three—matching the Prophet's ﷺ exact lifespan—after a brief yet monumental two-year caliphate (Bukhari 1387, 3670). He was buried peacefully beside his beloved Messenger ﷺ inside Aisha's chamber."
+        },
+        {
+          "pageTitleBn": "৩০. সমাপনী পাঠ: ঈমান, ত্যাগ ও সত্যনিষ্ঠার চিরন্তন মিনার",
+          "pageTitleEn": "30. Conclusion: The Standard of Siddiqiyyah",
+          "continuityBn": "পৃষ্ঠা ২৯-এর দাফনের পর আবু বকর সিদ্দিক (রা.)-এর জীবন থেকে আমাদের শিক্ষা",
+          "continuityEn": "Continuing from Page 29: Why Abu Bakr (RA) stands highest after Prophets",
+          "contentBn": "আহলে সুন্নাহ ওয়াল জামা‘আতের ঐকমত্য অনুযায়ী নবীদের পর গোটা মানবজাতির মধ্যে সর্বশ্রেষ্ঠ মানুষ হলেন হযরত আবু বকর সিদ্দিক (রা.) (সহিহ বুখারি ৩৬৫৫, ৩৬৬৯)।\n\nতাঁর জীবন আমাদের শেখায়: সত্যের ডাকে বিন্দুমাত্র দ্বিধা না করা, নির্যাতিত মানুষের মুক্তির জন্য নিজের সম্পদ ব্যয় করা, বিপদে ভেঙে না পড়ে আল্লাহ ও তাঁর রাসূলের ﷺ ওপর অটল ভরসা রাখা এবং ক্ষমতা পেয়েও নিজেকে সাধারণ মানুষের খাদেম মনে করা।",
+          "contentEn": "Consistently honored in authentic Hadith as the finest human being after the Prophets (Bukhari 3655, 3669), Abu Bakr as-Siddiq (RA) leaves an enduring blueprint: answer truth without hesitation, spend wealth to lift the oppressed, stay unshaken during storms, and treat authority as humble service before Allah."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_umar",
+      "categoryCode": "sahaba",
+      "storyNumber": 2,
+      "titleBn": "উমর ইবনুল খাত্তাব (রা.): সত্যের মাপকাঠি 'আল-ফারুক' ও ইনসাফভিত্তিক শাসন",
+      "titleEn": "Umar ibn al-Khattab (RA): Al-Faruq & Timeless Justice",
+      "descriptionBn": "নবীজির ﷺ দোয়া, সূরা ত্বা-হা শুনে ইসলাম গ্রহণ, কাবা চত্বরে প্রকাশ্য নামাজ, খিলাফতে রাতের পাহারা ও সাধারণ মানুষের ন্যায়বিচারের ৩০ পাতার পূর্ণ বিবরণ।",
+      "descriptionEn": "A 30-page verified biography of Umar (RA): prophetic Dua, embracing Islam through Surah Ta-Ha, open prayer at the Ka'bah, humble Caliphate, and fearless justice.",
+      "introBn": "নবী করীম ﷺ-এর প্রিয় দোয়ার ফসল, সত্য ও মিথ্যার পার্থক্যকারী 'আল-ফারুক' এবং মুসলিম বিশ্বের অন্যতম শ্রেষ্ঠ ন্যায়বিচারক খলিফা হযরত উমর ইবনুল খাত্তাব (রা.)।",
+      "introEn": "Answered by the Prophet's ﷺ own supplication, Umar ibn al-Khattab (RA) became Al-Faruq—whose courage, discernment, and justice reshaped history (Bukhari 3684-3689).",
+      "fullStoryBn": "নবুওয়াতের শুরুতে কঠোর বিরোধী উমর (রা.) নবীজির ﷺ দোয়ার ফলে ইসলাম গ্রহণ করেন এবং তাঁর ঈমানে মক্কার মুসলিমরা শক্তি ও সম্মান ফিরে পান। মদিনায় হিজরতে ও বদর-ওহুদ-হুদাইবিয়ায় তিনি ছিলেন নবীজির ﷺ প্রধান উপদেষ্টা। খলিফা হিসেবে তিনি রাত জেগে অসহায় মানুষের খবর রাখতেন, রাষ্ট্রীয় আমানতে চরম সতর্ক থাকতেন এবং বাইতুল মাকদিস থেকে পারস্য পর্যন্ত ন্যায়বিচার প্রতিষ্ঠা করেন।",
+      "fullStoryEn": "Guided to Islam after the Prophet's ﷺ Dua, Umar (RA) transformed the early Muslims' strength in Makkah. A lifelong advisor through Hijrah, Badr, and Madinah, he ruled as Caliph in patched garments—patrolling streets by night to feed the needy and establishing incorruptible justice across continents.",
+      "lengthType": "long",
+      "arabicOriginalText": "اللَّهُمَّ أَعِزَّ الْإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ: بِأَبِي جَهْلٍ أَوْ بِعُمَرَ بْنِ الْخَطَّابِ",
+      "translationBn": "হে আল্লাহ! আপনার কাছে এই দুই ব্যক্তির মধ্যে যে অধিক প্রিয়—আবু জাহল অথবা উমর ইবনুল খাত্তাব—তার মাধ্যমে ইসলামকে শক্তিশালী ও সম্মানিত করুন।",
+      "translationEn": "O Allah, strengthen Islam with whichever of these two men is dearer to You: Abu Jahl or Umar ibn al-Khattab.",
+      "narratorName": "আবদুল্লাহ ইবনে উমর ও আবদুল্লাহ ইবনে মাসউদ (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি, সহিহ মুসলিম ও জামে আত-তিরমিযী",
+      "hadithNumber": "সহিহ বুখারি ৩৬৮৪, ৩৬৮৯, ৩৮৬৩; তিরমিযী ৩৬৮১",
+      "hadithAuthenticity": "সহিহ (বুখারি, মুসলিম ও তিরমিযী)",
+      "quranSurah": "সূরা ত্বা-হা (২০:১-১৪)",
+      "lessonsBn": [
+        "হেদায়েতের দরজা সবার জন্য খোলা—কঠিন বিরোধীও দোয়ার বরকতে শ্রেষ্ঠ মুমিন হতে পারে।",
+        "ক্ষমতা ও পদমর্যাদা যত বাড়ে, শাসকের বিনয় ও জবাবদিহির ভয় তত বেশি হওয়া উচিত।",
+        "ন্যায়বিচারে ধনী-দরিদ্র ও শাসক-প্রজার মধ্যে কোনো বৈষম্য নেই।"
+      ],
+      "lessonsEn": [
+        "Guidance is open to anyone; yesterday's fierce opponent can become tomorrow's champion of truth.",
+        "Greater authority demands deeper humility and night-watch accountability.",
+        "True justice treats ruler and citizen equally under Allah's law."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 3684, 3689, 3863; Jami` at-Tirmidhi 3681",
+      "pages": [
+        {
+          "pageTitleBn": "১. জাহেলি যুগে দৃঢ়চেতা উমর ও কুরাইশের দূত",
+          "pageTitleEn": "1. Fearless Youth & Envoy of Quraysh Before Islam",
+          "continuityBn": "সূচনা: মক্কার বনি আদি গোত্রে উমর (রা.)-এর প্রারম্ভিক জীবন",
+          "continuityEn": "Opening: Umar's boldness and integrity even before revelation",
+          "contentBn": "মক্কার বনি আদি গোত্রে খাত্তাবের ঘরে জন্ম নেওয়া উমর (রা.) ছিলেন দীর্ঘদেহী, অসাধারণ শক্তিশালী, মল্লযুদ্ধে দক্ষ এবং স্পষ্টভাষী বক্তা। কুরাইশের মাঝে খুব কম লোকই পড়তে ও লিখতে জানত—উমর (রা.) ছিলেন তাঁদের একজন এবং গোত্রসমূহের মাঝে গুরুত্বপূর্ণ দূত হিসেবে দায়িত্ব পালন করতেন।\n\nইসলামের প্রাথমিক যুগে গোত্রের ঐক্য রক্ষার ভুল ধারণায় তিনি মুসলিমদের কঠোর বিরোধিতা করছিলেন, এমনকি তাঁর নিজের ঘরের দাসীকেও নির্যাতন করতেন।",
+          "contentEn": "Born into Banu Adi of Quraysh, Umar ibn al-Khattab (RA) was tall, commanding, literate among a largely unlettered society, and Quraysh's trusted ambassador. Early in revelation, fierce tribal loyalty made him a harsh opponent of the fledgling Muslim community."
+        },
+        {
+          "pageTitleBn": "২. নবীজির ﷺ সেই ঐতিহাসিক দোয়া: 'হে আল্লাহ, ইসলামকে সম্মানিত করুন'",
+          "pageTitleEn": "2. The Prophetic Prayer That Changed History",
+          "continuityBn": "পৃষ্ঠা ১-এ কঠোর বিরোধিতার সময়ই রাসূলুল্লাহ ﷺ-এর রাতের দোয়া",
+          "continuityEn": "Continuing from Page 1: Asking Allah for one bold pillar in Makkah",
+          "contentBn": "মক্কার অসহায় মুসলিমরা যখন প্রকাশ্যে নামাজ পড়তে পারতেন না, তখন রাসূলুল্লাহ ﷺ হাত তুলে দোয়া করলেন: 'হে আল্লাহ! উমর ইবনুল খাত্তাব এবং আবু জাহল—এই দুইজনের মধ্যে যে আপনার কাছে অধিক প্রিয়, তার মাধ্যমে ইসলামকে শক্তিশালী করুন!' (তিরমিযী ৩৬৮১, সহিহ সনদে ইবনে উমর রা. থেকে)।\n\nআল্লাহর দরবারে সেই দোয়া কবুল হয়ে গেল এবং উমর ইবনুল খাত্তাব (রা.) নির্বাচিত হলেন!",
+          "contentEn": "Seeing early believers persecuted secretly, the Prophet ﷺ prayed: 'O Allah, honor Islam with the one dearer to You of these two: Umar ibn al-Khattab or Amr ibn Hisham!' (Tirmidhi 3681, authentic). Allah chose Umar (RA) to answer that heartfelt plea."
+        },
+        {
+          "pageTitleBn": "৩. বোনের ঘরে সূরা ত্বা-হার তিলাওয়াত ও হৃদয়ের পরিবর্তন",
+          "pageTitleEn": "3. Surah Ta-Ha Melts His Heart at His Sister's Door",
+          "continuityBn": "পৃষ্ঠা ২-এর দোয়ার পর খোলা তলোয়ার হাতে বের হওয়া ও অপ্রত্যাশিত মোড়",
+          "continuityEn": "Continuing from Page 2: Marching with a drawn sword—only to surrender to Quran",
+          "contentBn": "নবুয়তের ৬ষ্ঠ বছরে একদিন রাগান্বিত হয়ে খোলা তলোয়ার হাতে উমর (রা.) বের হলেন; পথিমধ্যে নুআইম ইবনে আবদুল্লাহ তাঁকে জানালেন—আগে নিজের ঘর সামলাও, তোমার বোন ফাতিমা ও ভগ্নিপতি সাঈদ ইবনে যায়দ-ও তো মুসলিম হয়ে গেছেন! ক্ষুব্ধ হয়ে তিনি বোনের বাড়ির দরজায় গিয়ে খাব্বাব (রা.)-এর কণ্ঠে সূরা ত্বা-হার সুমধুর তিলাওয়াত শুনতে পেলেন।\n\nরাগ করে ভগ্নিপতি ও বোনকে আঘাত করার পর বোনের কপালের রক্ত দেখে তিনি থমকে গেলেন এবং অনুতপ্ত হয়ে ওযু করে পাতাটি পড়লেন: 'ইন্নানি আনাল্লাহু লা ইলাহা ইল্লা আনা ফা‘বুদনি...' (সূরা ২০:১৪)। অমনি তাঁর অন্তর নরম হয়ে গেল! (সীরাতে ইবনে হিশাম ও হাকিম সূত্রে প্রতিষ্ঠিত)।",
+          "contentEn": "Marching out furiously with sword drawn, Umar learned his own sister Fatimah and brother-in-law Sa'id had accepted Islam. Hearing Khabbab (RA) reciting Surah Ta-Ha inside, Umar burst in—yet seeing blood on his sister's cheek after striking her softened him at once. Washing himself and reading Quran 20:14 ('Indeed, I am Allah; there is no deity except Me, so worship Me'), awe flooded his soul."
+        },
+        {
+          "pageTitleBn": "৪. দারুল আরকামে প্রবেশ ও 'আল্লাহু আকবার' ধ্বনি",
+          "pageTitleEn": "4. Entering Dar al-Arqam & Shaking Makkah With Takbir",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর খাব্বাব (রা.)-এর দিকনির্দেশনায় রাসূলুল্লাহ ﷺ-এর দরবারে গমন",
+          "continuityEn": "Continuing from Page 3: Proclaiming the Shahadah before the Prophet ﷺ",
+          "contentBn": "খাব্বাব (রা.) খুশিতে বেরিয়ে এসে জানালেন: 'সুসংবাদ হে উমর! গতকাল নবীজি ﷺ আপনার জন্য দোয়া করেছিলেন!' উমর (রা.) দারুল আরকামে পৌঁছে দরজায় কড়া নাড়লেন। ভেতরের সাহাবীরা দরজার ফাঁক দিয়ে খোলা তলোয়ার দেখে শঙ্কিত হলেন, কিন্তু হামজা (রা.) দরজা খুলতে বললেন।\n\nউমর (রা.) নবীজির ﷺ সামনে বসে কালেমা শাহাদাত পাঠ করলে ঘরের ভেতর থেকে এত জোরে 'আল্লাহু আকবার' ধ্বনি উচ্চারিত হলো যে মক্কার পাহাড়-পর্বত কেঁপে উঠল!",
+          "contentEn": "Khabbab emerged rejoicing at the Prophet's prayer being answered, and guided Umar to Dar al-Arqam. Seeing his sword through a crack, Companions tensed until Hamzah welcomed him in. Facing the Prophet ﷺ, Umar declared his Shahadah—and the Companions' thunderous 'Allahu Akbar!' echoed across Makkah's hills."
+        },
+        {
+          "pageTitleBn": "৫. কাবার আঙিনায় প্রকাশ্য নামাজের ঘোষণা: 'আমরা সম্মান ফিরে পেলাম'",
+          "pageTitleEn": "5. Open Prayer at the Ka'bah: 'We Remained Mighty Ever Since'",
+          "continuityBn": "পৃষ্ঠা ৪-এ ইসলাম গ্রহণের পরপরই মক্কার মুসলিমদের জীবনে প্রথম আমূল পরিবর্তন",
+          "continuityEn": "Continuing from Page 4: Ibn Mas'ud's famous testimony in Bukhari",
+          "contentBn": "ইসলাম গ্রহণের পর উমর (রা.) প্রথমে মক্কার সবচেয়ে বড় কুৎসাকারী আবু জাহলের দরজায় গিয়ে ইসলামের ঘোষণা দিলেন, তারপর নবীজি ﷺ-কে বললেন: 'আমরা কি সত্যের ওপর নই? তাহলে কেন লুকিয়ে নামাজ পড়ব!' সেদিন ৪০ জন মুসলিম দুই সারিতে—এক সারিতে হামজা (রা.) এবং অপর সারিতে উমর (রা.)—কাবা চত্বরে প্রকাশ্যে এসে নামাজ পড়লেন!\n\nআবদুল্লাহ ইবনে মাসউদ (রা.) সাক্ষ্য দেন: 'মা যিলনা আ‘ইয্যাতান মুনযু আসলামা উমার—উমর ইসলাম গ্রহণের দিন থেকে আমরা সর্বদা সম্মান ও মর্যাদায় অবিচল রয়েছি!' (সহিহ বুখারি ৩৬৮৪, ৩৮৬৩)।",
+          "contentEn": "Asking why truth should remain hidden, Umar (RA) joined Hamzah (RA) at the head of two Muslim columns marching openly to pray beside the Ka'bah! Abdullah ibn Mas'ud (RA) testified in Sahih al-Bukhari (3684, 3863): 'We have remained in honor and strength ever since the day Umar embraced Islam!'"
+        },
+        {
+          "pageTitleBn": "৬. প্রকাশ্যে হিজরতের ঘোষণা: 'যার মা সন্তান হারাতে চায়, সে পেছনে এসো'",
+          "pageTitleEn": "6. Open Migration to Madinah in Broad Daylight",
+          "continuityBn": "পৃষ্ঠা ৫-এর মক্কায় সাহসিকতার পর মদিনায় হিজরতের সময় অনন্য দৃষ্টান্ত",
+          "continuityEn": "Continuing from Page 5: Migrating openly while others left secretly by night",
+          "contentBn": "মক্কা থেকে যখন অধিকাংশ সাহাবী রাতের আঁধারে চুপিসারে হিজরত করছিলেন, তখন উমর (রা.) দিনের আলোয় তলোয়ার কোমরে ঝুলিয়ে, ধনুক কাঁধে নিয়ে কাবার সাত চক্কর তাওয়াফ ও মাকামে ইবরাহিমে নামাজ আদায় করলেন।\n\nঅতঃপর কুরাইশের নেতাদের মুখের ওপর দাঁড়িয়ে বললেন: 'যে তার মাকে সন্তানহারা বা স্ত্রীকে বিধবা করতে চায়, সে ওই উপত্যকার পেছনে আমার মোকাবিলায় এসো—আমি মদিনায় হিজরত করছি!' কেউই তাঁর পথ রোধ করার সাহস পায়নি (ইবনে আসাকির ও সিরাত; বুখারি ৩৯০৭ হিজরতের বর্ণনা)।",
+          "contentEn": "While most persecuted Muslims slipped out of Makkah silently by night, Umar (RA) armed himself in daylight, performed calm Tawaf around the Ka'bah, and told Quraysh's leaders openly: 'Whoever wants his mother bereaved or wife widowed, meet me behind this valley—I am migrating!' Not one dared step forward."
+        },
+        {
+          "pageTitleBn": "৭. মদিনার ওয়াহি-সাদৃশ্য (মুওয়াফাকাতে উমর): মাকামে ইবরাহিম ও পর্দা",
+          "pageTitleEn": "7. Divine Revelation Aligning With Umar's Heart",
+          "continuityBn": "পৃষ্ঠা ৬-এর মদিনায় আগমনের পর আল্লাহ তাআলার সাথে তাঁর অন্তরের আশ্চর্য মিল",
+          "continuityEn": "Continuing from Page 6: Three occasions recorded in Sahih al-Bukhari",
+          "contentBn": "মদিনায় উমর (রা.) নিজেই কৃতজ্ঞতার সাথে বলেছেন: 'আমার রবের সাথে তিনটি বিষয়ে আমার মতের সাদৃশ্য ঘটেছে! আমি বলেছিলাম: হে আল্লাহর রাসূল, আমরা যদি মাকামে ইবরাহিমকে নামাজের স্থান বানাতাম—তখন আয়াত নাজিল হলো (সূরা ২:১২৫)! আমি বলেছিলাম: আপনার স্ত্রীদের পর্দার ব্যবস্থা করলে ভালো হতো—তখন পর্দার আয়াত নাজিল হলো (৩৩:৫৩)!'\n\nতৃতীয়বার নবীজির ﷺ স্ত্রীদের উদ্দেশ্যে উপদেশ দিলে সূরা আত-তাহরিমের আয়াত নাজিল হয় (সহিহ বুখারি ৪০২, ৪৪৮৩)।",
+          "contentEn": "In Madinah, Umar (RA) humbly recalled: 'My Lord agreed with me in three matters: I suggested taking Maqam Ibrahim as a place of prayer, and Quran 2:125 was revealed; I urged Hijab for the Mothers of Believers, and Quran 33:53 descended; and when I counseled his wives, Quran 66:5 was revealed!' (Bukhari 402, 4483)."
+        },
+        {
+          "pageTitleBn": "৮. 'আমার উম্মতের মুহাদ্দাস (প্রজ্ঞাপ্রাপ্ত)' ও শয়তানের পলায়ন",
+          "pageTitleEn": "8. Inspired Discernment & Shaytan Fleeing His Path",
+          "continuityBn": "পৃষ্ঠা ৭-এর ওহি-সাদৃশ্যের পেছনে থাকা আধ্যাত্মিক মর্যাদার নববী স্বীকৃতি",
+          "continuityEn": "Continuing from Page 7: Two extraordinary testimonies in Sahihayn",
+          "contentBn": "সহিহ বুখারিতে (৩৬৮৯) রাসূলুল্লাহ ﷺ বলেছেন: 'পূর্ববর্তী জাতিগুলোতে এমন মানুষ থাকতেন যাঁদেরকে আল্লাহর পক্ষ থেকে সত্যের অনুপ্রেরণা (মুহাদ্দাস) দেওয়া হতো; আমার উম্মতের মধ্যে তেমন কেউ থাকলে সে হলো উমর!'\n\nআর সা‘দ ইবনে আবি ওয়াক্কাস (রা.)-কে বলেছেন: 'যাঁর হাতে আমার প্রাণ, সেই আল্লাহর কসম! হে ইবনুল খাত্তাব, তুমি যে রাস্তা দিয়ে হাঁটো, শয়তান সেই রাস্তা ছেড়ে অন্য রাস্তা ধরে পালিয়ে যায়!' (সহিহ বুখারি ৩২৯৪, ৩৬৮৩; মুসলিম ২৩৯৬)।",
+          "contentEn": "The Prophet ﷺ declared in Bukhari (3689): 'Among past nations were people granted inspired insight (Muhaddathun); if any exists in my Ummah, it is Umar!' And to Sa'd (RA) he said: 'By Him in Whose hand is my soul, Shaytan never meets you walking down a path except that he takes another path!' (Bukhari 3294, 3683; Muslim 2396)."
+        },
+        {
+          "pageTitleBn": "৯. ইবাদতের সঙ্গী ও তাহাজ্জুদে ক্রন্দন: 'তাঁর গায়ের দুই কালো রেখা'",
+          "pageTitleEn": "9. Night Vigil & Tears of Fear of Allah",
+          "continuityBn": "পৃষ্ঠা ৮-এর সাহসিকতার বিপরীতে রাতের নির্জনে আল্লাহর ভয়ে কান্না",
+          "continuityEn": "Continuing from Page 8: Fierce toward falsehood, tender before Allah",
+          "contentBn": "দিনের বেলা উমর (রা.) ছিলেন বজ্রকঠোর, কিন্তু রাতের আঁধারে আল্লাহর ভয়ে মোমের মতো গলে যেতেন। সা‘দ ও আসলাম (রা.) বর্ণনা করেন—খলিফা থাকাকালেও প্রতি রাতে তিনি নামাজে দীর্ঘ সময় দাঁড়াতেন এবং শেষ রাতে পরিবারের সবাইকে ডেকে বলতেন: 'আস-সালাহ, আস-সালাহ!' এবং আয়াত পড়তেন (সূরা ২০:১৩২)।\n\nঅত্যধিক কান্নার কারণে তাঁর গালের ওপর অশ্রু গড়িয়ে দুটি কালো রেখার দাগ পড়ে গিয়েছিল (মুসান্নাফ ও আল-বিদায়াহ)।",
+          "contentEn": "Formidable by day, Umar (RA) wept profusely by night in Tahajjud, waking his household before dawn with 'Prayer, prayer!' and reciting Quran 20:132. Historians recorded two permanent dark streaks down his cheeks from years of silent tears before Allah."
+        },
+        {
+          "pageTitleBn": "১০. আবু বকর (রা.)-এর সাথে প্রতিদ্বন্দ্বিতা ও নম্র স্বীকারোক্তি",
+          "pageTitleEn": "10. Noble Rivalry in Charity With Abu Bakr (RA)",
+          "continuityBn": "পৃষ্ঠা ৯-এর ব্যক্তিগত ইবাদতের পাশাপাশি দানশীলতা ও পারস্পরিক শ্রদ্ধা",
+          "continuityEn": "Continuing from Page 9: Recognizing Abu Bakr's higher rank gladly",
+          "contentBn": "কল্যাণের কাজে আবু বকর ও উমর (রা.)-এর মাঝে ছিল পবিত্র প্রতিযোগিতা। তাবুকের সময় উমর (রা.) সম্পদের অর্ধেক দান করেও আবু বকরের সর্বস্ব দানের কাছে হার মেনে নির্দ্বিধায় বললেন: 'আমি কখনোই আপনাকে ছাড়িয়ে যেতে পারব না!' (তিরমিযী ৩৬৭৫)।\n\nআবার খাইবারের উত্তম জমি পাওয়ার পর নবীজির ﷺ পরামর্শে উমর (রা.) তা দরিদ্র ও মুসাফিরদের জন্য ওয়াকফ (স্থায়ী দান) করে দেন—যা ইসলামের ইতিহাসে অন্যতম প্রধান সদকায়ে জারিয়ার বিধান প্রতিষ্ঠা করে (সহিহ বুখারি ২৭৩৭, ২৭৭২)।",
+          "contentEn": "Competition in goodness never bred jealousy between Umar and Abu Bakr (RA); beaten by Abu Bakr at Tabuk, Umar gladly honored his superior rank. And after receiving fertile land at Khaybar, Umar followed the Prophet's counsel to endow it permanently for the poor and travelers—establishing Islam's model for Waqf (Bukhari 2737, 2772)."
+        },
+        {
+          "pageTitleBn": "১১. নবীজির ﷺ সাথে ওফাত-সংকট ও 'খলিফা নির্বাচন'-এ ভূমিকা",
+          "pageTitleEn": "11. From Grief at the Prophet's Passing to Uniting Behind Abu Bakr",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর ১১ হিজরির সংকটময় মুহূর্তে প্রজ্ঞার প্রকাশ",
+          "continuityEn": "Continuing from Page 10: Stepping back to pledge allegiance first",
+          "contentBn": "নবীজির ﷺ ওফাতের খবরে প্রথমে শোকে দিশেহারা হলেও আবু বকর (রা.)-এর মুখে সূরা ৩:১৪৪ শোনার সাথে সাথেই উমর (রা.) সত্য মেনে স্থির হয়ে গেলেন (সহিহ বুখারি ৩৬৬৭)।\n\nঅতঃপর সাকিফা বনি সায়েদাহতে নিজেই সর্বপ্রথম আবু বকর (রা.)-এর হাত ধরে বাই‘আত দিয়ে উম্মাহকে বিভক্তির হাত থেকে রক্ষা করেন এবং আবু বকরের দুই বছরের খিলাফতে প্রধান বিচারপতি ও পরামর্শদাতার দায়িত্ব পালন করেন (বুখারি ৩৬৬৮)।",
+          "contentEn": "Momentarily stunned when the Prophet ﷺ passed away, Umar (RA) accepted reality immediately upon hearing Abu Bakr recite Quran 3:144 (Bukhari 3667). At Saqifah, Umar stepped forward first to clasp Abu Bakr's hand, uniting the Muslims and serving faithfully as his chief judge and advisor."
+        },
+        {
+          "pageTitleBn": "১২. ১৩ হিজরিতে খিলাফত গ্রহণ ও 'আমিরুল মুমিনীন' উপাধি",
+          "pageTitleEn": "12. Becoming Caliph & 'Commander of the Faithful' (13 AH)",
+          "continuityBn": "পৃষ্ঠা ১১-তে আবু বকর (রা.)-এর মনোনয়নের পর খিলাফতের দায়িত্ব গ্রহণ",
+          "continuityEn": "Continuing from Page 11: Praying for gentleness and strength",
+          "contentBn": "১৩ হিজরিতে আবু বকর (রা.)-এর ওফাতের পর উম্মাহর সর্বসম্মতিক্রমে উমর (রা.) খলিফা নিযুক্ত হন এবং ইতিহাসে প্রথম 'আমিরুল মুমিনীন' (মুমিনদের আমির) উপাধি লাভ করেন। মিম্বরে দাঁড়িয়ে তিনি দোয়া করলেন: 'হে আল্লাহ! আমি কঠোর স্বভাবের—আপনি আমাকে নরম করে দিন; আমি দুর্বল—আমাকে শক্তি দিন; আমি কৃপণ—আমাকে দানশীল বানান!'\n\nমানুষদের জানিয়ে দিলেন: 'আরবেরা উটের মতো; আমি তাদের সরল পথে চালিয়ে নিয়ে যাব ইনশাআল্লাহ!'",
+          "contentEn": "Assuming the Caliphate in 13 AH as the first 'Amir al-Mu'minin,' Umar (RA) prayed publicly: 'O Allah, I am harsh, so soften me; I am weak, so strengthen me!'—promising to guide the community steadily upon the Straight Path."
+        },
+        {
+          "pageTitleBn": "১৩. মদিনার রাতের পাহারা ও ক্ষুধার্ত মায়ের জন্য পিঠে আটার বস্তা",
+          "pageTitleEn": "13. Night Patrol: Carrying Flour on His Back for a Starving Mother",
+          "continuityBn": "পৃষ্ঠা ১২-এর দায়িত্ববোধের বাস্তব রূপ: রাতের অন্ধকারে প্রজাদের খোঁজ",
+          "continuityEn": "Continuing from Page 12: Serving a desperate widow personally by night",
+          "contentBn": "খলিফা উমর (রা.) গোলাম আসলামকে নিয়ে রাতে মদিনার অলিগলিতে ঘুরতেন। একদিন শহরের বাইরে এক তাঁবুতে শিশুদের কান্না ও পাতিলে পানি ফুটতে দেখে জানতে পারলেন—ক্ষুধার্ত শিশুদের ভুলিয়ে ঘুম পাড়াতে মা শুধু পানি ও পাথর চুলোয় বসিয়েছেন, আর খলিফা উমরকে দোষারোপ করছেন!\n\nচোখে পানি নিয়ে উমর (রা.) বায়তুল মালে ছুটে গেলেন, নিজ পিঠে আটা ও ঘিয়ের বস্তা তুলে নিলেন! আসলাম বয়ে নিতে চাইলে ধমকে বললেন: 'কিয়ামতের দিন কি তুমি আমার বোঝা বইবে?!' অতঃপর নিজে ফুঁ দিয়ে আগুন জ্বালিয়ে রান্না করে শিশুদের খাইয়ে তবেই ফিরলেন (তাবাকাত ইবনে সা‘দ ও আল-বিদায়াহ)।",
+          "contentEn": "Patrolling Madinah's outskirts by night with his servant Aslam, Umar (RA) discovered a starving mother boiling water and pebbles to lull weeping children to sleep, blaming the Caliph's neglect. Tears streaming, Umar raced to the treasury, hoisted a sack of flour and oil onto his own shoulders—refusing Aslam's help with: 'Will you carry my burden on the Day of Judgment?!'—and personally blew on the fire until the children ate and laughed."
+        },
+        {
+          "pageTitleBn": "১৪. দুর্ভিক্ষের বছর ('আমুর রামাদাহ'): 'মানুষ না খেলে আমিও ঘি-মাংস খাব না'",
+          "pageTitleEn": "14. Year of Famine: Sharing Every Hunger With His People",
+          "continuityBn": "পৃষ্ঠা ১৩-এর মমতার ধারাবাহিকতায় ১৮ হিজরির ভয়াবহ দুর্ভিক্ষ মোকাবেলা",
+          "continuityEn": "Continuing from Page 13: Vowing to eat only plain oil and bread",
+          "contentBn": "১৮ হিজরিতে আরবে ভয়াবহ খরা ও দুর্ভিক্ষ ('আমুর রামাদাহ') দেখা দিলে মরুভূমির অসহায় মানুষ মদিনায় এসে আশ্রয় নিলেন। খলিফা উমর (রা.) প্রতিজ্ঞা করলেন: সাধারণ মানুষ পর্যাপ্ত খাবার না পাওয়া পর্যন্ত তিনি নিজের ঘরে কোনো মাংস, দুধ বা ঘি ঢুকতে দেবেন না—কেবল শুকনো রুটি ও সাধারণ জয়তুনের তেল খেতেন!\n\nতাঁর দেহের গায়ের রং ফ্যাকাশে ও কালচে হয়ে গিয়েছিল; তবুও মিসর, শাম ও ইরাক থেকে খাদ্যবাহী উটের বহর এনে দুর্ভিক্ষপীড়িত মানুষের প্রাণ বাঁচান (সহিহ সনদে ইবনে সা‘দ ও তাবারি)।",
+          "contentEn": "During the severe famine of 18 AH, Umar (RA) vowed never to touch meat, milk, or butter until the poorest citizen ate well—living strictly on dry bread and olive oil until his skin darkened, while organizing emergency grain convoys from Egypt and Syria."
+        },
+        {
+          "pageTitleBn": "১৫. নিজের সন্তানের চেয়েও রাষ্ট্রীয় আমানতের কঠোর হিসাব",
+          "pageTitleEn": "15. Strict Accountability: Separating Private and Public Candles",
+          "continuityBn": "পৃষ্ঠা ১৪-এর দুর্ভিক্ষ সামাল দেওয়ার পেছনে থাকা বায়তুল মালের আমানতদারি",
+          "continuityEn": "Continuing from Page 14: Guarding public funds down to a single coin",
+          "contentBn": "রাষ্ট্রীয় কোষাগারের (বায়তুল মাল) একটি পয়সাও যেন ব্যক্তিগত কাজে খরচ না হয়, সেদিকে উমর (রা.)-এর সতর্কতা ছিল কিংবদন্তিতুল্য। তিনি বলেছিলেন: 'আল্লাহর সম্পদের ব্যাপারে আমার অবস্থান একজন এতিমের অভিভাবকের মতো—সচ্ছল থাকলে কিছুই নেব না, আর অভাবী হলে কেবল ন্যায্য সামান্যটুকু নেব!'\n\nএকবার ঘরের কাজে কেউ দেখা করতে এলে তিনি সরকারি তেলের বাতি নিভিয়ে ব্যক্তিগত বাতি জ্বালান, যেন এক ফোঁটা সরকারি তেলও ব্যক্তিগত আলাপে খরচ না হয় (উয়ুনুল আখবার ও সিরাত-সংকলন)।",
+          "contentEn": "Viewing the public treasury like an orphan's trust, Umar (RA) kept strict separation between state and private expenses—famously extinguishing the state lamp and lighting his personal lamp whenever visitors shifted from public affairs to private conversation."
+        },
+        {
+          "pageTitleBn": "১৬. সুদের ও পশুরও অধিকার: 'ফোরাত নদীর তীরে একটি ছাগলছানা হারিয়ে গেলেও...'",
+          "pageTitleEn": "16. Accountability Even for Animals Along the Euphrates",
+          "continuityBn": "পৃষ্ঠা ১৫-এর আমানতদারির পর খিলাফতজুড়ে শাসকের দায়বদ্ধতার অনুভূতি",
+          "continuityEn": "Continuing from Page 15: Feeling answerable for every creature",
+          "contentBn": "শাম, ইরাক, মিসর ও পারস্য পর্যন্ত ইসলামের সীমানা বিস্তৃত হলেও উমর (রা.) আরামে ঘুমাতে পারতেন না। তিনি কাঁদতে কাঁদতে বলতেন: 'ফোরাত নদীর তীরেও যদি একটি ভেড়া বা উট রাস্তা ভাঙা থাকার কারণে পা পিছলে মারা যায়, তবে আমি ভয় পাই কিয়ামতের দিন আল্লাহ উমরকে জিজ্ঞাসা করবেন—কেন তুমি তাদের জন্য রাস্তা ঠিক করে রাখোনি?' (তাবাকাত ইবনে সা‘দ ও হিলইয়াতুল আউলিয়া)।",
+          "contentEn": "Though Muslim governance spanned from Egypt to Persia, Umar (RA) trembled under accountability: 'If a single mule stumbles on a broken road along the Euphrates, I fear Allah will ask Umar on Judgment Day why he did not pave the path for it!'"
+        },
+        {
+          "pageTitleBn": "১৭. মিশরের গভর্নরের ছেলের বিরুদ্ধে মিসরীয় যুবকের ইনসাফ প্রতিষ্ঠা",
+          "pageTitleEn": "17. Justice Over a Governor's Son: 'When Did You Enslave People Born Free?'",
+          "continuityBn": "পৃষ্ঠা ১৬-এর দায়বদ্ধতার বাস্তব প্রয়োগ: ক্ষমতাবানদের ওপর আইনের শাসন",
+          "continuityEn": "Continuing from Page 16: Holding governors accountable to common citizens",
+          "contentBn": "মিসরের বিখ্যাত গভর্নর আমর ইবনুল আস (রা.)-এর ছেলে ঘোড়দৌড়ে এক সাধারণ কপটিক খ্রিষ্টান মিসরীয় যুবকের কাছে হেরে যাওয়ায় অহংকারে চাবুক মেরে বলল: 'আমি সম্ভ্রান্ত বংশের সন্তান!' মিসরীয় যুবক সরাসরি মদিনায় উমর (রা.)-এর দরবারে এসে নালিশ করল।\n\nউমর (রা.) গভর্নর ও তাঁর ছেলেকে মদিনায় তলব করে সেই মিসরীয় যুবকের হাতে চাবুক দিয়ে ছেলের পিঠে প্রতিশোধ নেওয়ার নির্দেশ দিলেন! অতঃপর আমর (রা.)-এর দিকে তাকিয়ে ইতিহাসের অমর বাণী উচ্চারণ করলেন: 'হে আমর! কবে থেকে তোমরা মানুষকে দাস বানানো শুরু করলে—অথচ তাদের মায়েরা তাদেরকে স্বাধীন হিসেবে জন্ম দিয়েছে?!' (আল-বিদায়াহ ও ফুতুহ মিসর)।",
+          "contentEn": "When the son of Egypt's governor Amr ibn al-As struck a Coptic youth after losing a horse race, the youth traveled to Madinah. Summoning both father and son, Umar (RA) handed the youth the whip to return equal justice and delivered his immortal rebuke: 'Since when have you enslaved people whom their mothers bore free?!'"
+        },
+        {
+          "pageTitleBn": "১৮. খ্রিষ্টান-ইহুদি নাগরিক ও দরিদ্র বৃদ্ধের রাষ্ট্রীয় ভাতা চালু",
+          "pageTitleEn": "18. Social Security for Elderly Non-Muslim Citizens",
+          "continuityBn": "পৃষ্ঠা ১৭-এর ইনসাফের আরেকটি উজ্জ্বল দৃষ্টান্ত: অমুসলিম প্রজার অধিকার",
+          "continuityEn": "Continuing from Page 17: Mercy regardless of religion",
+          "contentBn": "একদিন মদিনার রাস্তায় উমর (রা.) এক অন্ধ বৃদ্ধ ইহুদিকে ভিক্ষা করতে দেখে কারণ জানতে চাইলেন। বৃদ্ধ বলল—বয়স ও অন্ধত্বের কারণে উপার্জন নেই, অথচ জিযিয়া ও পেটের দায়ে ভিক্ষা করতে হচ্ছে।\n\nউমর (রা.) তৎক্ষণাৎ নিজের হাতে তাঁকে বাড়ি নিয়ে সাহায্য দিলেন এবং বায়তুল মালের খাজাঞ্চিকে নির্দেশ দিলেন: 'এ ব্যক্তির মতো অসহায় বৃদ্ধদের প্রতি ইনসাফ হলো না—যৌবনে আমরা তাদের কাছ থেকে কর নিয়েছি, আর বার্ধক্যে তাকে একা ফেলে দেব?! আজ থেকে তার ও তার মতো সবার জন্য বায়তুল মাল থেকে স্থায়ী ভাতা চালু করো ও তাদের কর মওকুফ করো!' (কিতাবুল খারাজ, আবু ইউসুফ)।",
+          "contentEn": "Spotting an elderly blind Jewish man begging due to old age and taxes, Umar (RA) led him kindly to feed him and ordered the treasury: 'We have not done him justice if we collected taxes in his youth and abandon him in old age!'—instituting regular state pensions and tax exemptions for needy non-Muslim elders."
+        },
+        {
+          "pageTitleBn": "১৯. কাদিসিয়া ও ইয়ারমুকের বিজয়ে পারস্য-রোমান সাম্রাজ্যের পতন",
+          "pageTitleEn": "19. Triumph at Yarmouk & Qadisiyyah Without Personal Pride",
+          "continuityBn": "পৃষ্ঠা ১৮-এর অভ্যন্তরীণ ন্যায়বিচারের ফলে বাহ্যিক বিজয়ের জোয়ার",
+          "continuityEn": "Continuing from Page 18: Disciplined armies and modest leadership",
+          "contentBn": "ইনসাফ ও তাকওয়ার শক্তিতে উমর (রা.)-এর খিলাফতে শামে রোমান (ইয়ারমুক) এবং ইরাকে পারস্য (কাদিসিয়া ও মাদায়েন) সাম্রাজ্যের পতন ঘটে। পারস্যের প্রাসাদ থেকে যখন মহামূল্যবান কিসরার মুকুট, গালিচা ও সোনার রত্ন মদিনায় এলো, তখন সাধারণ মানুষ দেখে বিস্মিত হলো—একজন বিজয়ী সৈনিকও সামান্য জিনিস আত্মসাৎ করেননি!\n\nতা দেখে উমর (রা.) বললেন: 'যে জাতি এই আমানত ফিরিয়ে দিয়েছে, তারা অবশ্যই সৎ ও বিশ্বস্ত!' এবং আলী (রা.) বললেন: 'আপনি পবিত্র থাকলে প্রজারাও পবিত্র থাকে!' (আল-বিদায়াহ ও তাবারি)।",
+          "contentEn": "Under Umar's justice-rooted rule, Yarmouk and Qadisiyyah opened Syria and Persia. When priceless Persian royal treasures arrived untouched in Madinah without a single soldier pilfering an ornament, Umar marveled at their honesty—and Ali (RA) remarked: 'Because you remained chaste with public wealth, your citizens remained chaste too!'"
+        },
+        {
+          "pageTitleBn": "২০. বাইতুল মাকদিস (জেরুজালেম) বিজয় ও তালিযুক্ত জামায় ঐতিহাসিক প্রবেশ",
+          "pageTitleEn": "20. Entering Jerusalem in Patched Garments: 'Allah Honored Us With Islam'",
+          "continuityBn": "পৃষ্ঠা ১৯-এর বিজয় ধারাবাহিকতায় জেরুজালেমের খ্রিষ্টান প্যাট্রিয়ার্কের শর্ত",
+          "continuityEn": "Continuing from Page 19: Refusing royal attire for simple humility",
+          "contentBn": "১৫/১৬ হিজরিতে জেরুজালেমের প্রধান পাদ্রি সাফ্রোনিয়াস শর্ত দিলেন: স্বয়ং খলিফা উমর এলে তবেই চাবি হস্তান্তর করব। উমর (রা.) একজন চাকর ও একটি উট নিয়ে পালাক্রমে চড়ে রওনা হলেন। জেরুজালেমের গেটে যখন পৌঁছালেন, তখন উটের পিঠে চড়ার পালা ছিল চাকরের, আর উমর (রা.) কাদায় হেঁটে রশি ধরে ছিলেন—পরনে ছিল তালি দেওয়া সাধারণ জামা!\n\nতা দেখে আবু উবাইদা (রা.) একটু ভালো পোশাক পরতে অনুরোধ করলে উমর (রা.) বললেন: 'আমরা তো ছিলাম অবহেলিত জাতি—আল্লাহ আমাদেরকে ইসলামের মাধ্যমে সম্মানিত করেছেন! ইসলাম ছাড়া অন্য কিছুতে সম্মান খুঁজলে আল্লাহ আমাদের অপমানিত করবেন!' (হাকিম ২০৭, সহিহ; ইবনে কাসীর)।",
+          "contentEn": "Invited personally to accept Jerusalem's keys, Umar (RA) rode sharing one camel in turns with his servant—entering the city on foot in a patched tunic while his servant rode! When Abu Ubaydah worried how rulers would view his simple dress, Umar gave his immortal reply: 'We were the most humiliated people, and Allah honored us through Islam; if we ever seek honor elsewhere, Allah will humiliate us!' (Al-Hakim 207)."
+        },
+        {
+          "pageTitleBn": "২১. 'উমরিয়া সনদ' ও পবিত্র চার্চের বাইরে নামাজ",
+          "pageTitleEn": "21. The Covenant of Umar & Respecting Houses of Worship",
+          "continuityBn": "পৃষ্ঠা ২০-এ জেরুজালেমে প্রবেশের পর খ্রিষ্টানদের সাথে শান্তিচুক্তি",
+          "continuityEn": "Continuing from Page 20: Declining to pray inside the Church of Holy Sepulchre",
+          "contentBn": "জেরুজালেমে প্রবেশ করে উমর (রা.) রক্তপাতহীন নিরাপত্তা চুক্তি ('আল-উহদাতুল উমারিয়্যাহ') স্বাক্ষর করে বাসিন্দাদের জীবন, সম্পদ ও উপাসনালয়ের সুরক্ষা নিশ্চিত করলেন। চার্চ অব দ্য হোলি সেপালকার পরিদর্শনকালে নামাজের ওয়াক্ত হলে পাদ্রি চার্চের ভেতরে নামাজ পড়ার আহ্বান জানান।\n\nকিন্তু দূরদর্শী উমর (রা.) বাইরে সিঁড়িতে নামাজ পড়ে বললেন: 'আমি ভেতরে নামাজ পড়লে ভবিষ্যতে মুসলিমরা বলতে পারে—এখানে উমর নামাজ পড়েছেন, তাই এটি মসজিদ বানিয়ে নাও!' এভাবে শতাব্দীর পর শতাব্দী আন্তঃধর্মীয় সহাবস্থানের নজির গড়লেন (ইবনে কাসীর ও তাবারি)।",
+          "contentEn": "Granting Jerusalem's residents full safety of life, property, and churches through the Covenant of Umar, he declined an invitation to pray inside the Church of the Holy Sepulchre and prayed outside instead—explaining wisely: 'Lest future Muslims claim: Umar prayed here, and seize your church!'"
+        },
+        {
+          "pageTitleBn": "২২. 'হিজরি সন', বিচার বিভাগ, ডাক-ব্যবস্থা ও দিওয়ান (রাষ্ট্রীয় নথি) প্রতিষ্ঠা",
+          "pageTitleEn": "22. Establishing the Hijri Calendar, Courts & Public Registry",
+          "continuityBn": "পৃষ্ঠা ২১-এর পাশাপাশি মুসলিম সভ্যতার প্রশাসনিক কাঠামো নির্মাণ",
+          "continuityEn": "Continuing from Page 21: Institutions that organized the Islamic world",
+          "contentBn": "প্রশাসনিক শৃঙ্খলা আনতে উমর (রা.) অভূতপূর্ব সব প্রতিষ্ঠান গড়ে তোলেন: নবীজির ﷺ হিজরতকে ভিত্তি করে ইসলামী 'হিজরি সন' প্রবর্তন করেন, বিচার বিভাগকে শাসন বিভাগ থেকে স্বাধীন করেন, নিয়মিত সেনাভাতা ও পেনশন রেজিস্টার ('দিওয়ান') চালু করেন, কুফা-বসরা-ফুসতাত (কায়রো) শহর পত্তন করেন এবং নীল-ফোরাত খাল খনন করে বাণিজ্য সহজ করেন।\n\nতাঁর শাসনের এক একটি সিদ্ধান্ত আজকের আধুনিক রাষ্ট্রবিজ্ঞানেরও বিস্ময়!",
+          "contentEn": "To organize a growing civilization, Umar (RA) instituted the Hijri calendar (dating from the Prophet's migration), separated judicial courts from governors, established public stipends and registries (Diwan), founded Kufah, Basrah, and Fustat, and repaired canals for trade and relief."
+        },
+        {
+          "pageTitleBn": "২৩. রাতের এক মায়ের দুধে পানি না মেশানোর ঘটনা ও বংশের আশীর্বাদ",
+          "pageTitleEn": "23. 'Even If Umar Doesn't See, Umar's Lord Sees!'",
+          "continuityBn": "পৃষ্ঠা ২২-এর প্রশাসনিক শাসনের মাঝে মদিনার এক সাধারণ ঘরের তাকওয়া",
+          "continuityEn": "Continuing from Page 22: Discovering integrity in the dark of night",
+          "contentBn": "রাতে ঘোরার সময় উমর (রা.) একটি ঘরের ভেতর মা-মেয়ের কথোপকথন শুনলেন। মা বললেন: 'দুধে একটু পানি মিশিয়ে দাও, ভোর হতে যাচ্ছে।' মেয়ে জবাব দিল: 'আমিরুল মুমিনীন তো দুধে পানি মেশাতে নিষেধ করেছেন!' মা বললেন: 'উমর তো এখন দেখছেন না!' তখন মেয়েটির ঐতিহাসিক জবাব এলো: 'উমর না দেখলেও উমরের রব তো দেখছেন!'\n\nখলিফা উমর (রা.) সে মেয়ের তাকওয়ায় মুগ্ধ হয়ে নিজের ছেলে আসিমের সাথে তাঁর বিবাহ দেন—আর তাঁদেরই বংশধর ছিলেন ন্যায়পরায়ণ খলিফা উমর ইবনে আবদুল আজিজ (রহ.)! (হিলইয়াতুল আউলিয়া ও ইবনুল জাওযি)।",
+          "contentEn": "On another night patrol, Umar (RA) overheard a mother urging her daughter to dilute milk with water before dawn, only for the daughter to refuse: 'Umar forbade adulterating milk!' 'Umar cannot see us now,' her mother whispered. 'If Umar does not see us, Umar's Lord sees us!' Deeply moved, Umar married the pious young woman to his son Asim—becoming great-grandfather to righteous Caliph Umar ibn Abd al-Aziz."
+        },
+        {
+          "pageTitleBn": "২৪. খালিদের (রা.) অপসারণ ও আল্লাহর ওপর ভরসার পাঠ",
+          "pageTitleEn": "24. Relieving Khalid (RA) to Protect People's Tawakkul",
+          "continuityBn": "পৃষ্ঠা ২৩-এর পাশাপাশি সেনাপতি পরিবর্তনের প্রজ্ঞাপূর্ণ কারণ",
+          "continuityEn": "Continuing from Page 23: Ensuring victory is attributed to Allah alone",
+          "contentBn": "অপরাজেয় সেনাপতি খালিদ ইবনে ওয়ালিদ (রা.) যে যুদ্ধেই নামতেন বিজয় ছিনিয়ে আনতেন। সাধারণ মানুষের মনে যেন ভুল ধারণা না জন্মায় যে 'খালিদ থাকলে পরাজয় নেই'—তাই মানুষকে কেবল আল্লাহর ওপর ভরসা শেখাতে উমর (রা.) তাঁকে সেনাপতির পদ থেকে অব্যাহতি দিয়ে আবু উবাইদা (রা.)-কে দায়িত্ব দেন।\n\nআর জনগণকে পরিষ্কার করে জানিয়ে দিলেন: 'আমি খালিদের ওপর রাগ করে বা অবিশ্বাস করে সরাইনি; বরং আমি ভয় পেয়েছিলাম মানুষ যেন খালিদের ওপর অতিরিক্ত নির্ভরশীল হয়ে না পড়ে—বিজয় আসে একমাত্র আল্লাহর কাছ থেকে!' (তাবারি ও ইবনে কাসীর)।",
+          "contentEn": "When triumphant general Khalid ibn al-Walid (RA) appeared invincible, people risked thinking victory came from Khalid rather than Allah. Umar (RA) calmly transferred command to Abu Ubaydah (RA), assuring everyone: 'I did not remove Khalid out of anger or distrust, but lest people fall into dependence upon him instead of relying on Allah alone!'"
+        },
+        {
+          "pageTitleBn": "২৫. হুদাইবিয়ার পর খিলাফতে আত্মসমালোচনা: এক নারীর সংশোধনী",
+          "pageTitleEn": "25. Accepting Correction From an Ordinary Woman in the Mosque",
+          "continuityBn": "পৃষ্ঠা ২৪-এর পর মিম্বরের ওপরে দাঁড়িয়ে নিজের ভুল স্বীকারের বিনয়",
+          "continuityEn": "Continuing from Page 24: 'A woman was right, and Umar erred!'",
+          "contentBn": "একবার জুমার মিম্বরে দাঁড়িয়ে উমর (রা.) বিয়ে সহজ করতে দেনমোহরের পরিমাণ সীমিত করার প্রস্তাব দিলেন। পেছন থেকে এক সাধারণ নারী দাঁড়িয়ে সূরা আন-নিসার ২০ নম্বর আয়াত তিলাওয়াত করে বললেন: 'হে উমর! আল্লাহ যখন বলেছেন তোমরা স্ত্রীর জন্য অঢেল সম্পদ ('কিনতার') দিলেও ফেরত নিতে পারবে না, তখন আপনি কীভাবে তা সীমিত করবেন?'\n\nদোর্দণ্ড প্রতাপশালী খলিফা সাথে সাথে নিজের মত প্রত্যাহার করে মিম্বরে দাঁড়িয়ে বললেন: 'আসাবাতিমরাআতুন ওয়া আখতা'আ উমার—এই নারী সঠিক বলেছেন আর উমর ভুল করেছে!' (বায়হাকি ও তাফসিরে ইবনে কাসীর)।",
+          "contentEn": "Proposing from the pulpit to cap wedding dowries to ease marriage, Umar (RA) was halted by an ordinary woman quoting Quran 4:20 ('Even if you had given one of them a vast treasure...'). Instead of taking offense, the Caliph bowed instantly to scripture: 'A woman spoke right, and Umar erred!'"
+        },
+        {
+          "pageTitleBn": "২৬. 'আল্লাহর পথে শাহাদাতের দোয়া'—যে দোয়া মদিনায় কবুল হলো",
+          "pageTitleEn": "26. Praying for Martyrdom in the Prophet's City",
+          "continuityBn": "পৃষ্ঠা ২৫-এর শাসনামলের শেষ দিকে উমর (রা.)-এর অদ্ভুত এক প্রার্থনা",
+          "continuityEn": "Continuing from Page 25: How Allah answered a seemingly impossible Dua",
+          "contentBn": "২৩ হিজরির হজে যাওয়ার পর উমর (রা.) আরাফার ময়দানে বয়স ও ক্লান্তির কথা উল্লেখ করে অদ্ভুত এক দোয়া করেছিলেন—যা সহিহ বুখারিতে (১৮৯২) বর্ণিত হয়েছে:\n\n'আল্লাহুম্মার-যুকনি শাহাদাতান ফী সাবীলিকা, ওয়াজ‘আল মাওতি ফী বালাদি রাসূলিকা—হে আল্লাহ! আমাকে আপনার পথে শাহাদাত দান করুন এবং আপনার রাসূলের শহরে (মদিনায়) আমার মৃত্যু ঘটান!' কন্যা হাফসা (রা.) অবাক হয়ে ভাবলেন—নিরাপদ মদিনায় বসে কীভাবে যুদ্ধের শাহাদাত সম্ভব? কিন্তু আল্লাহ তাঁর দোয়া কবুল করলেন!",
+          "contentEn": "Returning from Hajj in 23 AH, Umar (RA) made a remarkable supplication recorded in Sahih al-Bukhari (1892): 'O Allah, grant me martyrdom in Your cause, and make my death in the city of Your Messenger!' His daughter Hafsah (RA) wondered silently how martyrdom could occur peacefully inside Madinah."
+        },
+        {
+          "pageTitleBn": "২৭. ফজরের ইমামতিতে ছুরিকাঘাত ও প্রচণ্ড রক্তপাত",
+          "pageTitleEn": "27. Struck Down While Leading Fajr Prayer (23 AH)",
+          "continuityBn": "পৃষ্ঠা ২৬-এর দোয়ার পর ২৩ হিজরির জিলহজ মাসের সেই রক্তাক্ত ভোর",
+          "continuityEn": "Continuing from Page 26: Assassination by Abu Lu'lu'ah in the Mihrab",
+          "contentBn": "২৩ হিজরির ২৬ জিলহজ বুধবার ফজরের নামাজ পড়াতে দাঁড়ালেন উমর (রা.)। 'সাজা করো কাতার, সোজা হও' বলে তাকবির বলার পরই মুগীরা ইবনে শু‘বার পারসিক অগ্নি-উপাসক দাস আবু লু‘লু ফিরোজ বিষমাখা দুইমুখো ছুরি দিয়ে তাঁর পেটে ও কাঁধে পরপর ছয়বার আঘাত করল!\n\nতবুও জ্ঞান হারানোর আগে তিনি আবদুর রহমান ইবনে আউফ (রা.)-এর হাত টেনে ইমামতি করতে দিলেন যাতে ফজরের নামাজ সম্পন্ন হয়! অতঃপর জিজ্ঞেস করলেন: 'আমাকে কে আঘাত করল?' মুসলিম কেউ নয় শুনে তিনি আলহামদুলিল্লাহ বলে শোকর আদায় করলেন—যেন তাঁর খুনি এমন কেউ না হয় যে আল্লাহর সামনে একটি সিজদা করেছে (সহিহ বুখারি ৩৭০০)!",
+          "contentEn": "Just after straightening rows and starting Fajr prayer on 26 Dhu al-Hijjah 23 AH, Persian Magian assassin Abu Lu'lu'ah stabbed Umar (RA) repeatedly with a poisoned double-edged dagger. Pulling Abdur-Rahman ibn Awf forward to complete the prayer before collapsing, Umar's first question upon waking was who struck him—thanking Allah aloud that his killer had never bowed a single prostration to Islam (Bukhari 3700)."
+        },
+        {
+          "pageTitleBn": "২৮. মৃত্যুপথযাত্রায় শূরা কমিটি গঠন ও নিজের ছেলেকে বাদ দেওয়া",
+          "pageTitleEn": "28. Appointing a Six-Man Shura & Excluding His Own Son",
+          "continuityBn": "পৃষ্ঠা ২৭-এর মারাত্মক আঘাতের পর তিন দিন বেঁচে থাকা অবস্থায় খিলাফতের সমাধান",
+          "continuityEn": "Continuing from Page 27: Refusing family succession",
+          "contentBn": "প্রচণ্ড যন্ত্রণা ও পেটের ক্ষত থেকে দুধ-পানি বেরিয়ে যাওয়ার পরও মৃত্যুশয্যায় বসে উমর (রা.) উম্মাহর ভবিষ্যতের কথা ভুললেন না। পরবর্তী খলিফা নির্বাচনের জন্য তিনি ছয়জন শ্রেষ্ঠ আশারায়ে মুবাশশারাহ সাহাবী—উসমান, আলী, আবদুর রহমান ইবনে আউফ, সা‘দ ইবনে আবি ওয়াক্কাস, তালহা ও যুবাইর (রা.)-কে নিয়ে একটি শূরা পরিষদ গঠন করে দিলেন।\n\nআর নিজের জ্ঞানী ও পরহেজগার ছেলে আবদুল্লাহ ইবনে উমর (রা.)-কে কেবল পরামর্শদাতা রেখে বললেন: 'খাত্তাবের পরিবার থেকে একজনের জবাবদিহিই যথেষ্ট—আবদুল্লাহ খলিফা হবে না!' (সহিহ বুখারি ৩৭০০, ৭২০৭)।",
+          "contentEn": "Dying over three painful days, Umar (RA) formed a six-member Shura council of Islam's foremost Companions—Uthman, Ali, Abdur-Rahman ibn Awf, Sa'd, Talhah, and Az-Zubayr (RA)—to elect his successor within three days, barring his pious son Abdullah from candidacy: 'One accountable from Khattab's house is enough!' (Bukhari 3700)."
+        },
+        {
+          "pageTitleBn": "২৯. আয়েশা (রা.)-এর কাছে বিনীত প্রার্থনা ও দুই বন্ধুর পাশে দাফন",
+          "pageTitleEn": "29. One Last Wish: Resting Next to His Two Beloved Friends",
+          "continuityBn": "পৃষ্ঠা ২৮-এর রাষ্ট্রীয় দায়িত্ব শেষ করে শেষ মুহূর্তের কোমল আবদার",
+          "continuityEn": "Continuing from Page 28: Aisha (RA) gives up her own resting place",
+          "contentBn": "মৃত্যুর পূর্বে তিনি ছেলে আবদুল্লাহকে পাঠালেন আয়েশা (রা.)-এর কাছে অনুমতি চাইতে—নবীজি ﷺ ও আবু বকর (রা.)-এর পাশে খালি জায়গায় তাঁকে দাফন করা যাবে কি না? বললেন: 'আমিরুল মুমিনীন বলো না, শুধু বলো উমর অনুমতি চাচ্ছে—তিনি অনুমতি না দিলে সাধারণ মুসলিম কবরস্থানে দাফন কোরো!'\n\nআয়েশা (রা.) কেঁদে বললেন: 'জায়গাটি আমি নিজের জন্য রেখেছিলাম, কিন্তু আজ আমি তাঁকে আমার ওপর অগ্রাধিকার দিচ্ছি!' ২৩ হিজরির ১লা মহররম ৬৩ বছর বয়সে তিনি শহিদ হয়ে নবীজি ﷺ ও আবু বকর (রা.)-এর পাশেই চিরনিদ্রায় শায়িত হন (সহিহ বুখারি ১৩৯২, ৩৭০০)।",
+          "contentEn": "Sending his son to ask Aisha (RA) politely—'Say Umar seeks permission, not Amir al-Mu'minin!'—for a grave beside his two closest friends, Aisha (RA) wept and surrendered the spot she had saved for herself. Martyrdom completed on 1st Muharram 24 AH at age sixty-three, he was laid beside the Prophet ﷺ and Abu Bakr (RA) (Bukhari 1392, 3700)."
+        },
+        {
+          "pageTitleBn": "৩০. সমাপনী শিক্ষা: 'আল-ফারুক'-এর চিরন্তন ইনসাফ ও আল্লাহভীতি",
+          "pageTitleEn": "30. Conclusion: Al-Faruq's Eternal Legacy of Justice",
+          "continuityBn": "পৃষ্ঠা ২৯-এর বিদায়ের পর হযরত উমর (রা.)-এর জীবন থেকে আমাদের অর্জন",
+          "continuityEn": "Continuing from Page 29: Why his justice still inspires humanity",
+          "contentBn": "আবদুল্লাহ ইবনে মাসউদ (রা.) তাঁর বিদায়ে বলেছিলেন: 'উমরের মৃত্যুতে ইসলামের নয়-দশমাংশ জ্ঞান যেন বিদায় নিল!' (হিলইয়া)। আর ইবনে আব্বাস (রা.) তাঁর দেহের পাশে দাঁড়িয়ে বলেছিলেন: 'হে উমর! আপনি দুনিয়াতে ছিলেন মুমিনের সম্মান ও বাতিলের বিরুদ্ধে ঢাল!'\n\nউমর (রা.) শিখিয়েছেন: প্রকৃত নেতৃত্ব প্রাসাদে নয়, মানুষের কষ্টে পাশে দাঁড়ানোয়; আর শাসকের আসল শক্তি প্রহরী বা সৈন্যে নয়, বরং রাতের অন্ধকারে আল্লাহর সামনে ভয় ও দিনে নিখুঁত ন্যায়বিচারে নিহিত।",
+          "contentEn": "Ibn Mas'ud (RA) wept that Umar's passing felt like nine-tenths of knowledge departing, while Ibn Abbas testified beside his shroud to his fearless justice. Umar ibn al-Khattab (RA) proves forever that real authority shines not in palaces, but in sleepless care for the weak and incorruptible accountability before Allah."
+        }
+      ]
+    }
+  ]
+}

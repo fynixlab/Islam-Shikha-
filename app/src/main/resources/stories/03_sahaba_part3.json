@@ -1,0 +1,278 @@
+{
+  "packId": "03_sahaba_part3",
+  "pageOverrides": [
+    {
+      "storyId": "sahaba_salman",
+      "lengthType": "long",
+      "pages": [
+        {
+          "pageTitleBn": "১. পারস্যের ইসফাহানে অগ্নি-উপাসক সম্ভ্রান্ত পরিবারে জন্ম",
+          "pageTitleEn": "1. Wealthy Zoroastrian Childhood in Isfahan, Persia",
+          "continuityBn": "সূচনা: মুসনাদ আহমদে বর্ণিত সালমান আল-ফারসির (রা.) নিজের জবানিতে আত্মকথা",
+          "continuityEn": "Opening: Salman's own authentic account preserved in Musnad Ahmad (23737)",
+          "contentBn": "সালমান আল-ফারসি (রা.) নিজের জীবনকাহিনী ইবনে আব্বাস (রা.)-কে শুনিয়েছেন (মুসনাদ আহমদ ২৩৭৩৭, হাসান সনদে)। তাঁর আদি নাম ছিল 'মাবা ইবনে বুদখশান'—পারস্যের ইসফাহানের 'জাই' গ্রামের জমিদার বা 'দিহকান'-এর আদরের একমাত্র ছেলে।\n\nতাঁর পিতা তাঁকে এত ভালোবাসতেন যে ঘর থেকে বের হতে দিতেন না; বরং অগ্নি-উপাসনার (মাজুসি ধর্ম) আগুন যেন কখনো নিভে না যায়, সেজন্য ঘরের আগুন প্রজ্বলিত রাখার দায়িত্ব তাঁকেই দিয়েছিলেন।",
+          "contentEn": "Salman al-Farsi (RA) narrated his remarkable journey to Ibn Abbas (RA) (Musnad Ahmad 23737, Hasan). Born into a wealthy landowner's estate in Jayy near Isfahan, Persia, he was so cherished by his father that he rarely left home and was appointed keeper of the family's sacred Zoroastrian fire."
+        },
+        {
+          "pageTitleBn": "২. গির্জার প্রার্থনা শুনে অস্থির হৃদয় ও খ্রিষ্টধর্মের সন্ধান",
+          "pageTitleEn": "2. Passing a Church & Questioning Ancestral Fire-Worship",
+          "continuityBn": "পৃষ্ঠা ১-এর পর প্রথমবার বাবার জমির খোঁজ নিতে বাইরে বের হওয়ার দিন",
+          "continuityEn": "Continuing from Page 1: Sent to inspect the family estate, truth awakens his heart",
+          "contentBn": "একদিন পিতা জরুরি কাজে ব্যস্ত থাকায় সালমানকে জমির তদারকিতে পাঠালেন। পথে এক খ্রিষ্টান গির্জার (চার্চ) পাশ দিয়ে যাওয়ার সময় ভেতর থেকে সমবেত প্রার্থনার ধ্বনি শুনে তিনি থেমে গেলেন এবং ভেতরে ঢুকে তাঁদের নামাজ ও ইবাদত দেখে মুগ্ধ হলেন।\n\nসন্ধ্যা অবধি তিনি সেখানে বসে রইলেন—আর মন বলে উঠল: 'আমাদের অগ্নিপূজার চেয়ে তো এঁদের ধর্মই উত্তম!' তাঁদের মূল কেন্দ্র কোথায় জানতে চাইলে তাঁরা বললেন—'শামে (সিরিয়ায়)!'",
+          "contentEn": "Sent to check the estate while his father was busy, young Salman heard rhythmic prayers rising from a small Christian church. Stepping inside to watch them pray until sunset, his heart declared: 'This is far better than our religion!' Asking where its heartland lay, he was told: 'In Syria (Al-Sham)!'"
+        },
+        {
+          "pageTitleBn": "৩. পিতার শিকল ভেঙে সত্যের খোঁজে শাম (সিরিয়া) গমন",
+          "pageTitleEn": "3. Breaking Free From Chains to Travel to Syria",
+          "continuityBn": "পৃষ্ঠা ২-এ গির্জা থেকে বাড়ি ফিরে পিতার কাছে সত্য বলার পরের পরিণতি",
+          "continuityEn": "Continuing from Page 2: Imprisoned by his father until a caravan passes",
+          "contentBn": "বাড়ি ফিরে বাবাকে সত্য বলতেই পিতা ক্ষুব্ধ হয়ে তাঁর পায়ে লোহার শিকল পরিয়ে ঘরে বন্দি করে রাখলেন। সালমান গোপনে গির্জায় খবর পাঠালেন—শামগামী কোনো বাণিজ্য কাফেলা এলে যেন তাঁকে জানায়।\n\nকাফেলা আসতেই তিনি পায়ের শিকল খুলে পালিয়ে সেই কাফেলার সাথে জন্মভূমি, পিতামাতা ও অঢেল সম্পদ ছেড়ে শামের পথে পাড়ি জমালেন—তাঁর একটাই চাওয়া ছিল: 'প্রকৃত সত্য ধর্মটি কী?'",
+          "contentEn": "Shocked by his son's words, Salman's father chained his feet inside a locked room. Secretly alerting the church to notify him of any caravan bound for Syria, Salman slipped out of his shackles one night and abandoned estate, inheritance, and homeland purely to find truth."
+        },
+        {
+          "pageTitleBn": "৪. শামের অসৎ বিশপ ও পরের সাধু পণ্ডিতদের সান্নিধ্য",
+          "pageTitleEn": "4. Exposing a Corrupt Priest & Serving True Devotees",
+          "continuityBn": "পৃষ্ঠা ৩-এর পর শামে পৌঁছে গির্জার প্রধান পাদ্রির সেবা শুরু",
+          "continuityEn": "Continuing from Page 3: Moving from Al-Sham to Mosul, Nisibis, and Ammuriyah",
+          "contentBn": "শামে পৌঁছে এক গির্জার বিশপের সেবায় নিযুক্ত হলেন—কিন্তু দেখলেন সেই বিশপ গরিবদের জন্য আসা সাদকার সাত কলসি সোনা-রুপা গোপনে নিজের ঘরে লুকিয়ে রাখে! বিশপ মারা গেলে সালমান মানুষের কাছে প্রমাণসহ তা দেখিয়ে দিলে লোকেরা তাকে দাফন না করে ক্রুশে ঝুলিয়ে রাখে।\n\nতাঁর জায়গায় আসা পরের বিশপ ছিলেন অত্যন্ত পরহেজগার। তাঁর মৃত্যুর আগে সালমান শেষ উপদেশ চাইলে তিনি বললেন: 'মসুলে এক সৎ ব্যক্তির কাছে যাও।' এরপর মসুল, নাসিবীন এবং রোমের আম্মুরিয়ার একেকজন সাধু পাদ্রির মৃত্যুর আগে আরেকজনের কাছে ঘুরে সত্যিকারের তাওহীদপন্থী (ইবরাহিমী ধর্মের অনুসারী) খ্রিষ্টানদের সাথে কাটালেন বছরের পর বছর!",
+          "contentEn": "Serving a bishop in Syria who secretly hoarded charity gold in seven jars, Salman exposed the fraud upon the bishop's death, then served his deeply pious successor—who sent Salman onward before dying to true remaining monotheists in Mosul, Nisibis, and Ammuriyah in Anatolia."
+        },
+        {
+          "pageTitleBn": "৫. আম্মুরিয়ার পাদ্রির শেষ ভবিষ্যদ্বাণী: 'আরবে শেষ নবীর সময় ঘনিয়েছে!'",
+          "pageTitleEn": "5. The Final Monk's Prophecy of the Coming Arabian Prophet",
+          "continuityBn": "পৃষ্ঠা ৪-এর শেষ পণ্ডিতের মৃত্যুশয্যায় সালমানের ব্যাকুল প্রশ্ন",
+          "continuityEn": "Continuing from Page 4: Three unmistakable signs of the Final Messenger",
+          "contentBn": "আম্মুরিয়ার পাদ্রির মৃত্যু ঘনিয়ে এলে সালমান ব্যাকুল হয়ে জিজ্ঞেস করলেন: 'এখন আমি কার কাছে যাব?' পাদ্রি বললেন: 'বৎস! আমার জানা মতে পৃথিবীতে আর কোনো সৎ অনুসারী অবশিষ্ট নেই—তবে একজন নবীর আগমনের সময় একদম ঘনিয়ে এসেছে, যিনি ইবরাহিম (আ.)-এর দ্বীন নিয়ে আরব ভূমিতে প্রেরিত হবেন এবং দুই কালো প্রস্তরময় পাহাড়ের মাঝখানে খেজুর বাগানসমৃদ্ধ ভূমিতে (মদিনায়) হিজরত করবেন!'\n\nঅতঃপর তিনি তিনটি অকাট্য নিদর্শন বলে দিলেন: ১. তিনি সাদকা (দান) গ্রহণ করবেন না; ২. তিনি হাদিয়া (উপহার) গ্রহণ করবেন; ৩. তাঁর দুই কাঁধের মাঝখানে 'খাতামুন নুবুওয়াত' (নবুওয়াতের মোহর) থাকবে!",
+          "contentEn": "At Ammuriyah, the dying hermit sighed: 'I know no one left on earth holding true faith—yet the hour has arrived for a Prophet sent upon Ibrahim's religion in Arabia, migrating to a date-palm oasis between two black lava fields!' He gave Salman three unmistakable signs: he refuses charity (Sadaqah), accepts gifts (Hadiyah), and bears the Seal of Prophethood between his shoulders."
+        },
+        {
+          "pageTitleBn": "৬. বণিকদের বিশ্বাসঘাতকতা ও মদিনায় দাস হিসেবে বিক্রি!",
+          "pageTitleEn": "6. Betrayed Into Slavery—Yet Delivered Right to Madinah",
+          "continuityBn": "পৃষ্ঠা ৫-এর নিদর্শন জানার পর আরবের পথিক বণিকদের সাথে চুক্তি",
+          "continuityEn": "Continuing from Page 5: Sold in Wadi al-Qura and brought to Yathrib",
+          "contentBn": "সালমান (রা.) তাঁর অর্জিত গরু-ভেড়া আরব দেশের কালব গোত্রের এক কাফেলাকে দিয়ে আরবে পৌঁছে দেওয়ার চুক্তি করলেন। কিন্তু 'ওয়াদিউল কুরা'য় পৌঁছে বণিকরা বিশ্বাসঘাতকতা করে তাঁকে এক ইহুদির কাছে দাস হিসেবে বিক্রি করে দিল! সেখান থেকে আরেক ইহুদি—বনি কুরাইজা গোত্রের এক ব্যক্তি—তাঁকে কিনে মদিনায় নিয়ে এলো!\n\nমদিনার কালো পাথুরে প্রান্তর আর খেজুর বাগান দেখামাত্রই সালমান (রা.) চিনে ফেললেন: 'আল্লাহর কসম! এ তো আমার আম্মুরিয়ার পাদ্রির বর্ণিত সেই শহর!'",
+          "contentEn": "Paying an Arab caravan with all his livestock to escort him to Arabia, the traders treacherously sold free Salman into slavery! Resold again to a Jewish master from Banu Qurayzah, he was carried straight into Yathrib—instantly recognizing the two black lava tracts and endless date palms from his mentor's prophecy!"
+        },
+        {
+          "pageTitleBn": "৭. খেজুর গাছের ওপর থেকে সুসংবাদ ও কুবায় প্রথম সাক্ষাৎ",
+          "pageTitleEn": "7. Hearing News From the Treetop & Testing the Three Signs",
+          "continuityBn": "পৃষ্ঠা ৬-এ মদিনায় দাসত্বের মাঝে খেজুর গাছে কাজের সময় হঠাৎ এক খবর",
+          "continuityEn": "Continuing from Page 6: Testing charity vs. gift at Quba",
+          "contentBn": "একদিন সালমান (রা.) মনিবের খেজুর গাছের মাথায় উঠে কাজ করছিলেন; নিচে বসে মনিবের চাচাতো ভাই রাগে বলল: 'বনি কাইলা (আউস-খাজরাজ) ধ্বংস হোক! তারা কুবায় জড়ো হয়েছে মক্কা থেকে আসা এক লোকের চারপাশে, যে নিজেকে নবী দাবি করে!'\n\nখবর শুনে সালমান (রা.) আনন্দে এতটা কাঁপছিলেন যে মনে হলো গাছ থেকে মনিবের ওপর পড়ে যাবেন! সন্ধ্যায় তিনি কিছু খেজুর নিয়ে কুবায় নবীজির ﷺ কাছে গিয়ে বললেন: 'শুনলাম আপনারা গরিব মুসাফির—এগুলো আমার সাদকা!' নবীজি ﷺ নিজে খেলেন না, সাহাবীদের বললেন: 'তোমরা খাও!' সালমান মনে মনে বললেন—'একটি নিদর্শন মিলে গেল!'",
+          "contentEn": "Working atop a date palm, Salman nearly fell trembling with joy when he heard his master's cousin complain that Madinah's tribes were gathering in Quba around a claimant to Prophethood from Makkah! Slipping out that evening with dates, Salman offered them as Sadaqah—watching in awe as the Prophet ﷺ passed every date to his Companions without eating one himself: 'One sign confirmed!'"
+        },
+        {
+          "pageTitleBn": "৮. হাদিয়া গ্রহণ ও 'খাতামুন নুবুওয়াত' দর্শন: অশ্রুসিক্ত ঈমান!",
+          "pageTitleEn": "8. Accepting the Gift & Kissing the Seal of Prophethood",
+          "continuityBn": "পৃষ্ঠা ৭-এ প্রথম নিদর্শন মিলার পর মদিনায় গিয়ে বাকি দুই নিদর্শন পরীক্ষা",
+          "continuityEn": "Continuing from Page 7: Fulfilling the lifelong quest at Baqi al-Gharqad",
+          "contentBn": "নবীজি ﷺ মদিনায় চলে এলে সালমান (রা.) আবার কিছু খেজুর নিয়ে বললেন: 'এটি সাদকা নয়, আপনার জন্য আমার হাদিয়া!' এবার নবীজি ﷺ নিজেও খেলেন এবং সাহাবীদেরও দিলেন—'দ্বিতীয় নিদর্শনও মিলে গেল!'\n\nতৃতীয় নিদর্শন দেখার জন্য তিনি বাকীউল গারকাদে এক জানাজায় নবীজির ﷺ পেছনে ঘুরতে লাগলেন। উদ্দেশ্য বুঝতে পেরে নবীজি ﷺ নীরবে কাঁধের ওপর থেকে চাদর সরিয়ে দিলেন! সালমান (রা.) খাতামুন নুবুওয়াত দেখেই ফুঁপিয়ে কেঁদে উঠলেন এবং নবীজিকে ﷺ জড়িয়ে ধরে চুম্বন করে ইসলাম গ্রহণ করলেন (মুসনাদ আহমদ ২৩৭৩৭; সহিহ বুখারি ৩৯৪৮)!",
+          "contentEn": "Later in Madinah, Salman brought dates calling them a gift (Hadiyah)—and the Prophet ﷺ ate them gladly alongside his Companions: 'Two signs confirmed!' Trailing behind him at a funeral to glimpse his shoulders, the Prophet ﷺ sensed his quest and gently slipped down his cloak. Beholding the Seal of Prophethood, Salman burst into sobs, kissed it, and embraced Islam!"
+        },
+        {
+          "pageTitleBn": "৯. দাসত্ব থেকে মুক্তি: ৩০০ খেজুর গাছ রোপণ ও এক টুকরো সোনা",
+          "pageTitleEn": "9. Buying His Freedom: Three Hundred Date Palms & Gold",
+          "continuityBn": "পৃষ্ঠা ৮-এ ঈমান আনার পর বদর-ওহুদে দাসত্বের কারণে অংশ নিতে না পারার ব্যথা",
+          "continuityEn": "Continuing from Page 8: Prophet ﷺ and Companions plant trees to free Salman",
+          "contentBn": "দাস থাকার কারণে সালমান (রা.) বদর ও ওহুদে অংশ নিতে পারেননি—এ কষ্ট দেখে নবীজি ﷺ বললেন: 'মনিবের সাথে মুকাতাবা (মুক্তির চুক্তি) করো।' মনিব ৩০০টি খেজুর চারা রোপণ করে তা বড় করা ও ৪০ উকিয়া সোনার শর্ত দিল!\n\nসাহাবীদের সাহায্যে ৩০০ চারা জোগাড় হলো এবং নবীজি ﷺ নিজের পবিত্র হাতে প্রতিটি চারা লাগিয়ে দিলে একটি চারাও মরেনি—বরং সে বছরেই ফল ধরে! আর এক যুদ্ধ থেকে আসা মুরগির ডিমের সমান স্বর্ণখণ্ড নবীজি ﷺ জিহ্বায় স্পর্শ করে দিলে সেই সামান্য সোনা থেকেই ৪০ উকিয়ার পুরো ঋণ পরিশোধ হয়ে যায় এবং সালমান (রা.) মুক্ত হন (মুসনাদ আহমদ ২৩৭৩৭)!",
+          "contentEn": "Pained that slavery kept him from Badr and Uhud, Salman entered a freedom contract requiring 300 planted palm shoots and 40 ounces of gold. Companions supplied the saplings and the Prophet ﷺ planted every shoot with his own hands—every single one thrived! Touching a small nugget of gold from spoils to his blessed tongue, the debt was miraculously weighed out in full, freeing Salman (RA)!"
+        },
+        {
+          "pageTitleBn": "১০. খন্দকের রণকৌশল ও 'সালমান আমাদের আহলে বাইতের অন্তর্ভুক্ত'",
+          "pageTitleEn": "10. The Trench Strategy & 'Salman Is From Our Household'",
+          "continuityBn": "পৃষ্ঠা ৯-এ স্বাধীন মানুষ হয়ে প্রথমবার ৫ম হিজরির খন্দক যুদ্ধে অংশগ্রহণ",
+          "continuityEn": "Continuing from Page 9: Earning the highest honor in Madinah",
+          "contentBn": "স্বাধীন হওয়ার পরই প্রথম অংশ নেন ৫ম হিজরির খন্দক যুদ্ধে। তাঁর পরামর্শেই খন্দক খনন করে মদিনা রক্ষা পায়। খননের সময় আনসাররা বললেন: 'সালমান আমাদের লোক!' মুহাজিররা বললেন: 'না, সালমান আমাদের লোক!'\n\nবিতর্ক শুনে রাসূলুল্লাহ ﷺ ঐতিহাসিক সম্মান দিয়ে ঘোষণা করলেন: 'সালমানু মিন্না আহলাল বাইত—সালমান তো আমাদের নিজ পরিবারেরই (আহলে বাইতের) অন্তর্ভুক্ত!' (হাকিম ও আল-বিদায়াহ; বুখারি ৪১০১-এর প্রেক্ষাপট)।",
+          "contentEn": "Free at last for the Battle of the Trench (5 AH), Salman's defensive ditch saved Madinah. When Ansar and Muhajirun affectionately claimed 'Salman is one of us!' the Prophet ﷺ settled the debate forever: 'Salman belongs to us—the People of my Household (Ahl al-Bayt)!'"
+        },
+        {
+          "pageTitleBn": "১১. আবু দারদা (রা.)-এর সাথে ভ্রাতৃত্ব ও সংসার-ইবাদতে ভারসাম্যের শিক্ষা",
+          "pageTitleEn": "11. Teaching Abu Darda (RA) Balance in Worship & Family Life",
+          "continuityBn": "পৃষ্ঠা ১০-এর পর সহিহ বুখারিতে বর্ণিত সালমান (রা.)-এর প্রজ্ঞাময় উপদেশ",
+          "continuityEn": "Continuing from Page 10: 'Your Lord has a right, your body has a right, and your family has a right'",
+          "contentBn": "মদিনায় নবীজি ﷺ সালমান (রা.)-এর সাথে আবু দারদা (রা.)-এর ভ্রাতৃত্ব গড়ে দিয়েছিলেন। একদিন আবু দারদার বাড়িতে গিয়ে সালমান দেখলেন—আবু দারদা সারাদিন নফল রোজা রাখেন ও সারারাত নফল নামাজ পড়েন, স্ত্রীর প্রতি সামান্যও মনোযোগ দেন না!\n\nসালমান (রা.) তাঁকে নফল রোজা ভাঙতে বললেন এবং রাতের প্রথমাংশে ঘুমাতে বলে বললেন: 'নিশ্চয়ই তোমার ওপর তোমার রবের হক আছে, তোমার নিজের শরীরের হক আছে এবং তোমার স্ত্রীর হক আছে—প্রত্যেককে তার ন্যায্য হক দাও!' নবীজি ﷺ শুনে সমর্থন করে বললেন: 'সাদাকা সালমান—সালমান সত্য বলেছে!' (সহিহ বুখারি ১৯৬৮, ৬১৩৯)।",
+          "contentEn": "Paired in brotherhood with Abu Darda (RA), Salman visited his home and noticed Abu Darda's wife neglected while her husband fasted daily and prayed every hour of the night. Gently instructing him to eat and rest before Tahajjud, Salman taught: 'Your Lord has a right over you, your soul has a right, and your family has a right—give each their due!'—and the Prophet ﷺ affirmed: 'Salman spoke the truth!' (Bukhari 1968, 6139)."
+        },
+        {
+          "pageTitleBn": "১২. কুরআনের প্রথম ফারসি অনুবাদ ও প্রজ্ঞাপূর্ণ ইলম",
+          "pageTitleEn": "12. Pioneering Translation of Surah Al-Fatihah & Deep Wisdom",
+          "continuityBn": "পৃষ্ঠা ১১-এর প্রজ্ঞার পাশাপাশি অনারব মুসলিমদের জন্য অবদান",
+          "continuityEn": "Continuing from Page 11: Helping Persian newcomers understand prayer",
+          "contentBn": "পারস্য থেকে নতুন ইসলাম গ্রহণকারীরা আরবি না জানায় নামাজে সূরা ফাতিহার অর্থ বুঝতে চাইলে সালমান আল-ফারসি (রা.) নবীজির ﷺ জ্ঞাতসারে সূরা আল-ফাতিহার অর্থ ফারসি ভাষায় অনুবাদ করে দেন (হানাফি ফিকহের কিতাবসমূহে ও বায়হাকিতে উল্লেখিত), যাতে তাঁদের হৃদয় কুরআনের মর্ম বুঝতে পারে যতক্ষণ না আরবি শিখে নেয়।\n\nএভাবে তিনি ছিলেন ইসলামে ভাষার সেতুবন্ধনের পথিকৃৎ।",
+          "contentEn": "When new Persian converts struggled to grasp the Arabic meanings of Al-Fatihah, Salman (RA) translated its meaning into Persian to nurture their hearts while they learned Arabic—pioneering cross-cultural understanding inside the Ummah."
+        },
+        {
+          "pageTitleBn": "১৩. মাদায়েনের গভর্নর: প্রাসাদে নয়, মাদুর-খুপরি আর ঝুড়ি বোনার আয়!",
+          "pageTitleEn": "13. Governor of Al-Mada'in Living Off Woven Palm Baskets",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর উমর (রা.)-এর খিলাফতে পারস্যের রাজধানীর গভর্নর হিসেবে নিয়োগ",
+          "continuityEn": "Continuing from Page 12: Returning state salary to the poor",
+          "contentBn": "খলিফা উমর (রা.) সালমান (রা.)-কে পারস্যের প্রাক্তন রাজধানী বিশাল মাদায়েন নগরীর গভর্নর নিযুক্ত করলেন! কিন্তু কোনো প্রাসাদে না উঠে তিনি ছোট এক ছায়াময় ঘরে থাকতেন, নিজ হাতে খেজুর পাতার ঝুড়ি বুনে তা ৩ দিরহামে বিক্রি করে এক দিরহামে কাঁচামাল কিনতেন, এক দিরহামে পরিবারের খাবার কিনতেন এবং এক দিরহাম দান করে দিতেন!\n\nআর রাষ্ট্রীয় ৫,০০০ দিরহাম ভাতার সবটুকু গরিব-মিসকিনদের মাঝে বিলিয়ে দিতেন! একবার এক পথিক তাঁকে সামান্য পোশাকে দেখে কুলি ভেবে বোঝা বইতে দিলে তিনি নীরবে তা মাথায় বয়ে নিয়ে যান (হিলইয়া ও ইবনে সা‘দ)।",
+          "contentEn": "Appointed governor of Al-Mada'in—former imperial capital of Persia—Salman (RA) refused palaces, gave away his entire 5,000-dirham salary to the needy, and lived on woven palm-leaf baskets he crafted by hand! When a newcomer mistook him for a porter and loaded luggage onto him, Salman carried it calmly without pulling rank until horrified bystanders cried: 'That is the Governor!'"
+        },
+        {
+          "pageTitleBn": "১৪. মৃত্যুশয্যায় কান্না ও নবীজির ﷺ সেই ছোট্ট ওসিয়ত স্মরণ",
+          "pageTitleEn": "14. Weeping on His Deathbed Over a Bowl and Basin",
+          "continuityBn": "পৃষ্ঠা ১৩-এর মাদায়েনের সরল জীবনের পর বিদায়ের মুহূর্তে সাদ (রা.)-এর সাক্ষাৎ",
+          "continuityEn": "Continuing from Page 13: 'Did we possess more than a traveler's provisions?'",
+          "contentBn": "৩৫/৩৬ হিজরিতে মৃত্যুশয্যায় সা‘দ ইবনে আবি ওয়াক্কাস (রা.) তাঁকে দেখতে এলে সালমান (রা.) কাঁদতে লাগলেন! সা‘দ (রা.) সান্ত্বনা দিয়ে বললেন: 'আপনি তো নবীজির ﷺ সাথী ছিলেন, কেন কাঁদছেন?'\n\nতিনি ঘর দেখিয়ে বললেন: 'আমি মৃত্যুর ভয়ে কাঁদছি না; নবীজি ﷺ আমাদের ওসিয়ত করেছিলেন যেন আমাদের দুনিয়ার সামগ্রী একজন মুসাফিরের পাথেয়ের বেশি না হয়—অথচ দেখো আমার চারপাশে এই পেয়ালা, পাত্র ও পানির মশক জমে গেছে!' (সহিহ সনদে ইবনে মাজাহ ৪১০৪, তিরমিযী)। অথচ পুরো ঘরে মাত্র কয়েক দিরহামের আসবাবপত্র ছিল!",
+          "contentEn": "Visited on his deathbed around 35 AH by Sa'd (RA), Salman wept—not out of fear, he explained, pointing to a single wooden platter, bowl, and water skin: 'The Prophet ﷺ counseled us to keep no more in this world than a traveler's saddlebag—and look at all these belongings around me!' (Ibn Majah 4104, Sahih)."
+        },
+        {
+          "pageTitleBn": "১৫. শেষ কথা ও সমাপনী শিক্ষা: 'আমি ইসলামের সন্তান সালমান'",
+          "pageTitleEn": "15. Conclusion: 'Son of Islam' & Endless Search for Truth",
+          "continuityBn": "পৃষ্ঠা ১৪-এর বিদায়ের পর তাঁর অমর পরিচয় ও জীবন-দর্শন",
+          "continuityEn": "Continuing from Page 14: Leaving pride of lineage behind forever",
+          "contentBn": "কেউ একবার গর্ব করে নিজের বংশপরিচয় বলছিল এবং সালমান (রা.)-কে জিজ্ঞেস করল: 'আপনার বাবার নাম কী?' তিনি অসাধারণ উত্তর দিলেন: 'আমি ইসলামের সন্তান সালমান; আমি ছিলাম পথভ্রষ্ট, আল্লাহ মুহাম্মাদ ﷺ-এর মাধ্যমে আমাকে পথ দেখিয়েছেন; আমি ছিলাম দরিদ্র, আল্লাহ আমাকে ধন্য করেছেন; আমি ছিলাম ক্রীতদাস, আল্লাহ আমাকে মুক্ত করেছেন!' (মুসান্নাফ ইবনে আবি শাইবা ও হিলইয়া)।\n\nপারস্যের অগ্নিকুণ্ড থেকে শুরু করে সত্যের অন্বেষণে দাসত্ব বরণ করে শেষে 'আহলে বাইত'-এর মর্যাদা লাভ—সালমান আল-ফারসি (রা.)-এর জীবন সত্যসন্ধানী প্রতিটি মানুষের জন্য বাতিঘর।",
+          "contentEn": "Asked once to boast of his Persian lineage, Salman (RA) answered with unforgettable clarity: 'I am Salman, son of Islam! I was lost and Allah guided me through Muhammad ﷺ; poor and Allah enriched me; enslaved and Allah freed me!' From Persia's fire temples to slavery to the Prophet's own household, his life lights the path for every honest seeker of truth."
+        }
+      ]
+    },
+    {
+      "storyId": "sahaba_bilal",
+      "categoryCode": "sahaba",
+      "storyNumber": 7,
+      "titleBn": "বিলাল ইবনে রাবাহ (রা.): মরুভূমির 'আহাদ' ধ্বনি, প্রথম আজান ও জান্নাতে পদধ্বনি",
+      "titleEn": "Bilal ibn Rabah (RA): 'Ahad, Ahad', First Adhan & Footsteps in Paradise",
+      "descriptionBn": "হাবশি ক্রীতদাস থেকে ইসলামের প্রথম মুয়াজ্জিন, মক্কার তপ্ত বালুতে নির্যাতন, কাবার ছাদে আজান এবং জান্নাতে জুতার পদধ্বনির ২০ পাতার প্রামাণ্য বিবরণ।",
+      "descriptionEn": "A verified 20-page biography of Bilal (RA): enduring torture under boulders in Makkah, freedom by Abu Bakr (RA), calling the first Adhan, and footsteps heard in Paradise.",
+      "introBn": "গায়ের রঙ কালো আর সামাজিক পরিচয় ক্রীতদাস—তবুও তাওহীদের অবিচল ঈমান আর নিয়মিত ওযু-নামাজের কারণে যাঁর জুতার পদধ্বনি নবীজি ﷺ জান্নাতে শুনেছিলেন, তিনি হযরত বিলাল (রা.)।",
+      "introEn": "Born into slavery, Bilal ibn Rabah (RA) rose through unwavering Tawhid and constant Wudu to become Islam's first Muadhdhin—whose footsteps the Prophet ﷺ heard in Jannah (Bukhari 1149, Muslim 2458).",
+      "fullStoryBn": "মক্কার প্রথম দিকের মুসলিমদের একজন বিলাল (রা.) ইসলাম প্রকাশ করলে মনিব উমাইয়া ইবনে খালাফ দুপুরের উত্তপ্ত বালুতে বুকে পাথর চাপিয়ে নির্যাতন করত, তবুও তিনি বলতেন 'আহাদ, আহাদ'। আবু বকর (রা.) তাঁকে মুক্ত করেন। মদিনায় তিনি প্রথম আজান দেন, মক্কা বিজয়ে কাবার ছাদে আজান দেন এবং বদরে অত্যাচারী উমাইয়ার পতন দেখেন।",
+      "fullStoryEn": "Tortured on scorching Makkan sand beneath massive rocks while repeating 'Ahad, Ahad!', Bilal (RA) was ransomed by Abu Bakr (RA). In Madinah he became the first Muadhdhin, stood atop the Ka'bah at Makkah's liberation, and earned the Prophet's glad tidings of footsteps heard in Paradise.",
+      "lengthType": "medium",
+      "arabicOriginalText": "بِمَ سَبَقْتَنِي إِلَى الْجَنَّةِ؟ إِنِّي دَخَلْتُ الْجَنَّةَ الْبَارِحَةَ فَسَمِعْتُ خَشْخَشَتَكَ أَمَامِي",
+      "translationBn": "তুমি কীভাবে আমার আগে জান্নাতে পৌঁছে গেলে? গত রাতে আমি জান্নাতে প্রবেশ করে আমার সামনে তোমার পদধ্বনি শুনেছি!",
+      "translationEn": "By what deed did you precede me into Paradise? Last night I entered Paradise and heard your footsteps ahead of me!",
+      "narratorName": "বুরাইদাহ (রা.) ও আবু হুরায়রা (রা.)",
+      "referenceBook": "সহিহ আল-বুখারি, সহিহ মুসলিম ও জামে আত-তিরমিযী",
+      "hadithNumber": "সহিহ বুখারি ১১৪৯, ৩৭৫৪, ৩৭৫৫; সহিহ মুসলিম ২৪৫৮; তিরমিযী ৩৬৮৯",
+      "hadithAuthenticity": "মুত্তাফাকুন আলাইহি (সহিহ বুখারি ও মুসলিম)",
+      "lessonsBn": [
+        "তাওহীদের বিশ্বাস মানুষকে যেকোনো সামাজিক দাসত্ব ও বর্ণবাদের ঊর্ধ্বে তুলে দেয়।",
+        "ওযু করার পর দুই রাকাত 'তাহিয়্যাতুল ওযু' নফল নামাজ জান্নাতে উচ্চ মর্যাদা দান করে।",
+        "ইসলামে সম্মানের একমাত্র মাপকাঠি তাকওয়া, গায়ের রঙ বা বংশপরিচয় নয়।"
+      ],
+      "lessonsEn": [
+        "Faith in One Allah liberates the soul from racial prejudice and oppression.",
+        "Regular Wudu followed by two brief Rak'ats brings immense reward in Jannah.",
+        "Honor in Islam rests solely on piety and devotion."
+      ],
+      "verificationStatus": "VERIFIED",
+      "sourceReference": "Sahih al-Bukhari 1149, 3754, 3755; Sahih Muslim 2458; Tirmidhi 3689",
+      "pages": [
+        {
+          "pageTitleBn": "১. মক্কার এক হাবশি দাসের হৃদয়ে তাওহীদের আলো",
+          "pageTitleEn": "1. Dawn of Tawhid in an Enslaved Heart",
+          "continuityBn": "সূচনা: আবিসিনীয় মা হামামাহ ও মক্কার বনি জুমাহ গোত্রে বিলাল (রা.)-এর শৈশব",
+          "continuityEn": "Opening: Born into bondage in Makkah, yet finding inner freedom in Islam",
+          "contentBn": "হযরত বিলাল ইবনে রাবাহ (রা.) জন্মগ্রহণ করেছিলেন আবিসিনীয় (ইথিওপীয়) দাসী হামামাহর গর্ভে—মক্কার বনি জুমাহ গোত্রের ধনী সর্দার উমাইয়া ইবনে খালাফের ঘরে ক্রীতদাস হিসেবে।\n\nমক্কায় যখন গোপনে ইসলামের দাওয়াত ছড়াতে শুরু করল, তখন সম্ভ্রান্তরা অহংকারে মুখ ফিরিয়ে নিলেও অসহায় ক্রীতদাস বিলালের (রা.) হৃদয়ে কুরআনের বাণী প্রবেশ করল—এবং তিনি ইসলামের প্রথম সাতজন প্রকাশ্য ঘোষণা দানকারী মুমিনের একজন হয়ে ওঠেন (ইবনে মাজাহ ১৫০, হাসান)!",
+          "contentEn": "Born in Makkah to an Abyssinian enslaved mother under harsh Quraysh chief Umayyah ibn Khalaf, Bilal (RA) heard the quiet message of one Creator—and among the very first seven believers to declare faith openly (Ibn Majah 150), his soul became forever free."
+        },
+        {
+          "pageTitleBn": "২. উত্তপ্ত বালুতে ভারী পাথরের নিচে অমর ধ্বনি: 'আহাদ, আহাদ!'",
+          "pageTitleEn": "2. 'Ahad, Ahad!' Beneath Boulders on Scorching Sand",
+          "continuityBn": "পৃষ্ঠা ১-এর প্রকাশ্য ঈমানের পর উমাইয়া ইবনে খালাফের বর্বর নির্যাতন",
+          "continuityEn": "Continuing from Page 1: Refusing to utter a single word of Shirk",
+          "contentBn": "নিজের দাস ইসলাম গ্রহণ করেছে শুনে উমাইয়া ইবনে খালাফ পাগলপ্রায় হয়ে গেল! মক্কার তপ্ত দুপুরে—যখন বালু আর পাথর আগুনের কয়লার মতো গরম থাকত—উমাইয়া বিলাল (রা.)-এর গায়ের পোশাক খুলে উত্তপ্ত বালুতে চিত করে শুইয়ে বুকের ওপর কয়েকজন মিলে তোলা ভারী পাথর চাপিয়ে দিত আর বলত: 'লাত-উজ্জাকে মেনে নে নইলে এভাবেই মরবি!'\n\nতৃষ্ণায় ফাটা ঠোঁট নিয়েও বিলাল (রা.) শুধু দুটি শব্দ উচ্চারণ করতেন: 'আহাদ! আহাদ!—আল্লাহ এক! আল্লাহ এক!' এমনকি রাতে গলায় দড়ি বেঁধে মক্কার দুষ্টু ছেলেদের হাতে ছেড়ে দেওয়া হতো—তবুও তিনি দমেননি (ইবনে মাজাহ ১৫০, ইবনে হিশাম)।",
+          "contentEn": "Enraged, Umayyah dragged Bilal (RA) out at scorching midday when Makkan stones could roast flesh, stripped his shirt, pinned his chest under a massive boulder, and demanded he praise the idols. With parched, cracked lips, Bilal gasped only two words: 'Ahad! Ahad! (Allah is One!)'—never yielding even when dragged by ropes through Makkah's streets."
+        },
+        {
+          "pageTitleBn": "৩. আবু বকর সিদ্দিক (রা.)-এর ক্রয় ও চিরমুক্তি: 'সে আজ আল্লাহর জন্য মুক্ত'",
+          "pageTitleEn": "3. Ransomed & Freed by Abu Bakr (RA)",
+          "continuityBn": "পৃষ্ঠা ২-এর অসহনীয় নির্যাতন চলাকালীন আবু বকর (রা.)-এর আগমন",
+          "continuityEn": "Continuing from Page 2: Bukhari 3755 records Abu Bakr's rescue",
+          "contentBn": "সেই বিভীষিকাময় দৃশ্য দেখে একদিন আবু বকর (রা.) উমাইয়াকে বললেন: 'এই অসহায় মানুষটির ওপর তোমার কি একটুও আল্লাহভীতি হয় না? কবে তাকে এভাবে কষ্ট দেওয়া বন্ধ করবে?' উমাইয়া বিদ্রূপ করে বলল: 'তুমিই তো একে নষ্ট করেছো—সাহস থাকলে কিনে মুক্ত করো!'\n\nআবু বকর (রা.) বিন্দুমাত্র দরকষাকষি না করে উমাইয়ার চাওয়া চড়া দাম (পাঁচ বা নয় উকিয়া সোনা) দিয়ে বিলাল (রা.)-কে কিনে তাৎক্ষণিক আল্লাহর রাস্তায় আজাদ করে দিলেন! উমাইয়া ভেবেছিল সে জিতেছে—কিন্তু আবু বকর (রা.) জানতেন, জান্নাতের এক হীরকখণ্ড তিনি কিনে নিয়েছেন (সহিহ বুখারি ৩৭৫৫)!",
+          "contentEn": "Witnessing the torture, Abu Bakr (RA) rebuked Umayyah for his cruelty. When Umayyah scoffed, 'You ruined him—so buy and free him!' Abu Bakr paid the full steep price without hesitation and emancipated Bilal (RA) instantly for Allah's sake (Bukhari 3755). Umar (RA) later remarked fondly: 'Abu Bakr is our master, and he freed our master Bilal!'"
+        },
+        {
+          "pageTitleBn": "৪. মদিনায় হিজরত, অসুস্থতা ও মদিনার প্রতি ভালোবাসা",
+          "pageTitleEn": "4. Migration to Madinah & Longing for Makkah",
+          "continuityBn": "পৃষ্ঠা ৩-এর মুক্তির পর স্বাধীন মুসলিম হিসেবে মদিনায় গমন",
+          "continuityEn": "Continuing from Page 3: Recovering from Madinah's early fever",
+          "contentBn": "মুক্তির পর বিলাল (রা.) মদিনায় হিজরত করেন। মদিনার প্রাথমিক কঠিন আবহাওয়ায় আবু বকর (রা.) ও বিলাল (রা.) তীব্র জ্বরে আক্রান্ত হয়ে পড়েছিলেন; জ্বরের ঘোরে বিলাল (রা.) মক্কার প্রিয় উপত্যকা ও পাহাড়গুলোর কথা স্মরণ করে শোকের কবিতা আবৃত্তি করতেন আর অত্যাচারী শায়বা-উতবাদের বিচার আল্লাহর হাতে ছেড়ে দিতেন।\n\nতখন রাসূলুল্লাহ ﷺ দোয়া করলেন: 'হে আল্লাহ! মক্কার মতো—বরং তার চেয়েও বেশি—আমাদের কাছে মদিনাকে প্রিয় করে দিন এবং এর আবহাওয়াকে স্বাস্থ্যকর করুন!' (সহিহ বুখারি ১৮৮৯, ৩৯২৬)।",
+          "contentEn": "Migrating freely to Madinah, Bilal (RA) fell severely ill alongside Abu Bakr (RA) during Madinah's early fever, wistfully reciting poetry longing for Makkah's valleys. Hearing his yearning, the Prophet ﷺ prayed: 'O Allah, make Madinah as beloved to us as Makkah, or even more beloved, and bless its climate!' (Bukhari 1889, 3926)."
+        },
+        {
+          "pageTitleBn": "৫. ইসলামের প্রথম আজান ও বিলালের (রা.) সুমধুর কণ্ঠস্বর",
+          "pageTitleEn": "5. First Adhan of Islam: 'Stand Up and Call the Adhan, Bilal!'",
+          "continuityBn": "পৃষ্ঠা ৪-এর সুস্থতার পর মসজিদে নববী নির্মাণ ও নামাজের জন্য আহ্বান খোঁজা",
+          "continuityEn": "Continuing from Page 4: Abdullah ibn Zayd's dream & Bilal's voice",
+          "contentBn": "মসজিদে নববী নির্মিত হওয়ার পর নামাজের সময় কীভাবে মানুষদের ডাকা হবে তা নিয়ে পরামর্শ চলছিল—কেউ ঘণ্টা, কেউ শিঙার কথা বললেন। ঠিক সে রাতে আনসারী সাহাবী আবদুল্লাহ ইবনে যায়দ (রা.) (এবং উমর রা.) স্বপ্নে আজানের পবিত্র বাক্যগুলো শুনতে পেলেন!\n\nস্বপ্ন শুনেই নবীজি ﷺ বললেন: 'নিশ্চয়ই এটি একটি সত্য স্বপ্ন! যাও, বিলালের সাথে দাঁড়িয়ে তাঁকে শব্দগুলো বলে দাও—সে যেন আজান দেয়, কেননা তোমার চেয়ে তাঁর কণ্ঠ অনেক বেশি সুমধুর ও সুউচ্চ!' (আবু দাউদ ৪৯৯, তিরমিযী ১৮৯, সহিহ; বুখারি ৬০৩)। এভাবে বিলাল (রা.) হলেন মানব ইতিহাসের প্রথম মুয়াজ্জিন!",
+          "contentEn": "When Muslims deliberated how to summon worshippers to Masjid an-Nabawi, Abdullah ibn Zayd (RA) saw the exact words of Adhan in a clear dream (matched by Umar's dream!). Affirming it as a true vision, the Prophet ﷺ said: 'Stand with Bilal and dictate them to him, for his voice carries farther and sweeter than yours!' (Abu Dawud 499, Bukhari 603)—making Bilal Islam's first Muadhdhin."
+        },
+        {
+          "pageTitleBn": "৬. 'আস-সালাতু খাইরুম মিনান নাওম' ও ফজরের বিশেষ আহ্বান",
+          "pageTitleEn": "6. 'Arise and Comfort Us With Prayer, O Bilal!'",
+          "continuityBn": "পৃষ্ঠা ৫-এর প্রথম আজানের পর প্রতিদিন পাঁচ ওয়াক্ত ও ফজরে নবীজির ﷺ সাথে বিশেষ সম্পর্ক",
+          "continuityEn": "Continuing from Page 5: Bringing peace to the Prophet's heart at prayer time",
+          "contentBn": "প্রতিদিন ফজরের আগে অন্ধকার থাকতেই বিলাল (রা.) উঁচু ছাদে উঠে দাঁড়িয়ে আজান দিতেন। কখনো নবীজির ﷺ ঘরের দরজার কাছে এসে অত্যন্ত আদবের সাথে বলতেন: 'আস-সালাতু ইয়া রাসূলাল্লাহ!' আর রাসূলুল্লাহ ﷺ নিজে নামাজের সময় হলেই ক্লান্ত হৃদয়ে প্রশান্তির জন্য বলতেন:\n\n'ইয়া বিলাল! আকিমিস সালাহ—আরিহনা বিহা! হে বিলাল, নামাজের ইকামত দাও এবং নামাজের মাধ্যমে আমাদের অন্তরকে প্রশান্ত করো!' (আবু দাউদ ৪৯৮৫, সহিহ)।",
+          "contentEn": "Every dawn before daybreak, Bilal (RA) ascended to call believers to Fajr, and throughout the day the Prophet ﷺ sought solace in his call: 'O Bilal, establish the prayer—and give us comfort by it!' (Abu Dawud 4985, Sahih)."
+        },
+        {
+          "pageTitleBn": "৭. বদরের প্রান্তরে উমাইয়া ইবনে খালাফের পতন: 'আহাদ'-এর জয়!",
+          "pageTitleEn": "7. Battle of Badr: The Oppressor Falls Before the Freed Slave",
+          "continuityBn": "পৃষ্ঠা ৬-এর মদিনার শান্তিময় আজানের পর ২য় হিজরির বদর প্রান্তরের বিচার",
+          "continuityEn": "Continuing from Page 6: Bukhari 2301—Umayyah meets his earthly reckoning",
+          "contentBn": "মক্কায় যে উমাইয়া ইবনে খালাফ পাথরের নিচে বিলালকে পিশে ফেলতে চেয়েছিল, ২য় হিজরিতে বদরের ময়দানে আবদুর রহমান ইবনে আউফ (রা.) তাকে বন্দি করে নিয়ে যাচ্ছিলেন। দূর থেকে বিলাল (রা.) উমাইয়াকে চিনে ফেলে চিৎকার করে আনসারদের ডাকলেন: 'এই যে কুফরের নেতা উমাইয়া ইবনে খালাফ! সে বেঁচে থাকলে আমার আর মুক্তি নেই!'\n\nমুহূর্তের মধ্যে আনসারগণ ঘিরে ফেলে ইসলামের এই নির্মম নির্যাতনকারীকে শেষ করে দিলেন (সহিহ বুখারি ২৩০১, ৩৯৭৬)। যে মুখ দিয়ে 'আহাদ' ধ্বনি বন্ধ করতে চেয়েছিল, সেই আল্লাহর কুদরতেই ময়দানে তাওহীদের জয় হলো!",
+          "contentEn": "At Badr (2 AH), Bilal (RA) spotted his former torturer Umayyah ibn Khalaf walking as a captive beside Abdur-Rahman ibn Awf (RA). Calling out to the Ansar, 'Head of disbelief, Umayyah ibn Khalaf—may I not survive if he survives!' the Ansar surrounded and slew the merciless tyrant (Bukhari 2301, 3976)."
+        },
+        {
+          "pageTitleBn": "৮. খায়বারের উৎকৃষ্ট খেজুর: হালাল বাণিজ্যে নবীজির ﷺ শিক্ষা",
+          "pageTitleEn": "8. Fine Dates of Khaybar: Learning Clean Business Rules",
+          "continuityBn": "পৃষ্ঠা ৭-এর পর ৭ম হিজরিতে খায়বার জয়ের সময় একটি বিখ্যাত ফিকহি ঘটনা",
+          "continuityEn": "Continuing from Page 7: Bukhari 2312—avoiding hidden riba in trade",
+          "contentBn": "খায়বার জয়ের পর বিলাল (রা.) নবীজির ﷺ কাছে উন্নতমানের 'বুরনি' খেজুর নিয়ে এলেন। নবীজি ﷺ অবাক হয়ে জিজ্ঞেস করলেন: 'খায়বারের সব খেজুর কি এমন?' বিলাল (রা.) বললেন: 'না, আমি আমাদের দুই সা‘ সাধারণ খেজুরের বিনিময়ে এক সা‘ উত্তম খেজুর কিনেছি!'\n\nনবীজি ﷺ সাথে সাথে তাঁকে সতর্ক করে ইসলামের অর্থনৈতিক স্বচ্ছতা শেখালেন: 'আহ! এ তো নির্ভেজাল সুদ (রিবা)! এমন কোরো না—প্রথমে তোমার সাধারণ খেজুর টাকা/দিরহামের বিনিময়ে বিক্রি করো, তারপর সে টাকা দিয়ে উত্তম খেজুর কিনে নাও!' (সহিহ বুখারি ২৩১২, ৪২৪৫)।",
+          "contentEn": "Returning from Khaybar with luxury dates, Bilal (RA) explained he traded two measures of ordinary dates for one fine measure. Correcting him gently, the Prophet ﷺ taught fair commerce recorded in Bukhari (2312): 'That is the very essence of Riba! Sell your ordinary dates for money first, then buy the finer ones with that money!'"
+        },
+        {
+          "pageTitleBn": "৯. মক্কা বিজয় ও কাবার ছাদে দাঁড়িয়ে প্রথম আজান!",
+          "pageTitleEn": "9. Standing Atop the Ka'bah at Makkah's Liberation",
+          "continuityBn": "পৃষ্ঠা ৮-এর পর ৮ম হিজরির রমজানে সেই শহর বিজয় যেখানে তিনি নির্যাতিত হতেন",
+          "continuityEn": "Continuing from Page 8: The former slave proclaims Allah's greatness over Makkah",
+          "contentBn": "যে মক্কার গলিতে গলায় দড়ি বেঁধে তাঁকে টানা হয়েছিল, ৮ম হিজরিতে বিজয়ী হয়ে রাসূলুল্লাহ ﷺ সেই কাবাঘরের ৩৬০টি মূর্তি ভেঙে ভেতরে নামাজ পড়লেন—তারপর উসমান ও বিলালকে নিয়ে বেরিয়ে বিলাল (রা.)-কে নির্দেশ দিলেন: 'কাবার ছাদে উঠে আজান দাও!'\n\nসমগ্র মক্কার কাফের সর্দারদের সামনে দাঁড়িয়ে কালো ক্রীতদাস বিলাল কাবার ছাদ থেকে বজ্রকণ্ঠে ঘোষণা দিলেন: 'আল্লাহু আকবার! আশহাদু আল্লা ইলাহা ইল্লাল্লাহ!' তা দেখে আবু সুফিয়ানের মতো কেউ কেউ অহংকার দেখালেও আল্লাহ তাআলা সমগ্র বিশ্বকে দেখিয়ে দিলেন—তাকওয়াই প্রকৃত সম্মান! (ইবনে হিশাম ও প্রামাণ্য সিরাত)।",
+          "contentEn": "On the day Makkah fell (8 AH), inside the very city where boys once dragged him by a rope, the Prophet ﷺ cleared the Ka'bah of idols and ordered Bilal (RA) to climb atop its sacred roof! Before humbled Makkan aristocrats, the freed Abyssinian slave echoed 'Allahu Akbar!' across Makkah's valley—forever shattering racial pride."
+        },
+        {
+          "pageTitleBn": "১০. জান্নাতে জুতার পদধ্বনি: 'হে বিলাল, তোমার সবচেয়ে আশাপ্রদ আমল কী?'",
+          "pageTitleEn": "10. Hearing Bilal's Footsteps Ahead in Paradise",
+          "continuityBn": "পৃষ্ঠা ৯-এর সম্মানের পর সহিহ বুখারি ও মুসলিমের সর্বশ্রেষ্ঠ সুসংবাদ",
+          "continuityEn": "Continuing from Page 9: Two quiet Rak'ats after every Wudu",
+          "contentBn": "একদিন ফজরের সময় রাসূলুল্লাহ ﷺ বিলাল (রা.)-কে ডেকে বললেন: 'হে বিলাল! ইসলাম গ্রহণের পর তোমার করা সবচেয়ে আশাপ্রদ আমলটির কথা আমাকে বলো তো—কেননা গত রাতে আমি জান্নাতে আমার সামনে তোমার জুতার খশখশ (পদধ্বনি) শুনেছি!'\n\nবিলাল (রা.) বিনীতভাবে বললেন: 'হে আল্লাহর রাসূল! আমি এমন কোনো বড় আমল করিনি—তবে আমি দিন বা রাতের যেকোনো সময়ই পবিত্রতা (ওযু) অর্জন করি না কেন, সেই ওযু দিয়ে আল্লাহ আমার তকদিরে যতটুকু নির্ধারণ করেছেন ততটুকু নামাজ অবশ্যই আদায় করি!' (সহিহ বুখারি ১১৪৯, মুসলিম ২৪৫৮; তিরমিযী ৩৬৮৯)।",
+          "contentEn": "One morning at Fajr, the Prophet ﷺ asked gently: 'O Bilal, tell me of the most hopeful deed you have practiced in Islam, for I heard the patter of your sandals ahead of me in Paradise!' Humbly surprised, Bilal replied: 'Whenever I make Wudu at any hour of day or night, I always pray with that Wudu whatever Allah decrees for me!' (Bukhari 1149, Muslim 2458)."
+        },
+        {
+          "pageTitleBn": "১১. নবীজির ﷺ ওফাতের শোক: আজান দিতে গিয়ে কান্নায় ভেঙে পড়া",
+          "pageTitleEn": "11. Unable to Finish Adhan After the Prophet ﷺ Passed Away",
+          "continuityBn": "পৃষ্ঠা ১০-এর সুসংবাদের পর ১১ হিজরিতে প্রিয়তম প্রিয়জনকে হারানোর বেদনা",
+          "continuityEn": "Continuing from Page 10: Choking on the testimony 'Ashhadu anna Muhammadar Rasulullah'",
+          "contentBn": "রাসূলুল্লাহ ﷺ ইন্তেকাল করলে বিলাল (রা.) মদিনার আকাশে-বাতাসে প্রিয় নবীর অনুপস্থিতি আর সহ্য করতে পারছিলেন না। তাঁর পবিত্র মরদেহ দাফনের আগে বিলাল (রা.) একবার আজান দিতে দাঁড়ালেন—'আশহাদু আল্লা ইলাহা ইল্লাল্লাহ' পর্যন্ত বললেন, কিন্তু 'আশহাদু আন্না মুহাম্মাদার রাসূলুল্লাহ' বলামাত্রই কণ্ঠ রুদ্ধ হয়ে গেল আর উপস্থিত সবাই হাউমাউ করে কেঁদে উঠলেন!\n\nতাই তিনি আবু বকর (রা.)-এর কাছে বিনীত অনুমতি চাইলেন মদিনা ছেড়ে শামে জিহাদের পথে চলে যাওয়ার জন্য (তাবাকাত ইবনে সা‘দ ও সিয়ারু আ‘লাম)।",
+          "contentEn": "When the Prophet ﷺ passed away in 11 AH, Bilal (RA) stood to call Adhan before burial—reaching 'Ashhadu anna Muhammadar Rasulullah' only to break into uncontrollable sobs as the whole mosque wept with him. Unable to bear the empty prayer niche in Madinah, he asked Abu Bakr's (RA) permission to depart for the Syrian frontier."
+        },
+        {
+          "pageTitleBn": "১২. 'আমি আবু বকরের আজান দিয়েছি, অন্য কারো নয়' ও শেষ আজান",
+          "pageTitleEn": "12. Returning Briefly to Madinah & The Day Every Eye Wept",
+          "continuityBn": "পৃষ্ঠা ১১-এর পর খলিফা উমর (রা.)-এর শাম সফর ও বিলালের শেষ আজান",
+          "continuityEn": "Continuing from Page 11: Jerusalem & Madinah hear Bilal's voice one final time",
+          "contentBn": "বহু বছর পর শামের জাবিয়া ও জেরুজালেমে খলিফা উমর (রা.) উপস্থিত হলে সাহাবীরা অনুরোধ করলেন বিলাল (রা.)-কে একবার আজান দিতে বলার জন্য! বিলাল (রা.) যখন দীর্ঘদিন পর আজান দিলেন, তখন উমর (রা.)-সহ উপস্থিত বৃদ্ধ সাহাবীরা এমনভাবে কাঁদলেন যে তাঁদের দাড়ি অশ্রুতে ভিজে গেল!\n\nআরেকবার মদিনায় প্রিয় নবীজির ﷺ রওজা জিয়ারতে এসে হাসান-হুসাইন (রা.)-এর আবদারে তিনি ফজরের আজান দিলে গোটা মদিনা ছুটে বেরিয়ে এলো—লোকেরা ভাবছিল রাসূলুল্লাহ ﷺ বুঝি ফিরে এসেছেন (ইবনে আসাকির ও সিয়ার সূত্রে প্রসিদ্ধ)!",
+          "contentEn": "Years later in Syria when Caliph Umar (RA) begged Bilal (RA) to call one Adhan, tears drenched every veteran Companion's beard remembering Madinah. On a final visit to Madinah, when the Prophet's grandsons Hasan and Husayn (RA) pleaded for one last Fajr Adhan, the entire city rushed into the streets weeping as if the Messenger's own era had returned."
+        },
+        {
+          "pageTitleBn": "১৩. মৃত্যুশয্যায় স্ত্রীর হাহাকার ও বিলালের হাসি: 'কাল প্রিয়জনদের সাথে দেখা!'",
+          "pageTitleEn": "13. Joyful Departure: 'Tomorrow We Meet Our Beloveds!'",
+          "continuityBn": "পৃষ্ঠা ১২-এর পর ২০ হিজরিতে দামেস্কে ইন্তেকালের মর্মস্পর্শী মুহূর্ত",
+          "continuityEn": "Continuing from Page 12: Passing peacefully around 20 AH in Damascus",
+          "contentBn": "২০ হিজরিতে দামেস্কে মৃত্যুশয্যায় শায়িত বিলাল (রা.)-কে দেখে তাঁর স্ত্রী দুঃখে বলে উঠলেন: 'হায় কী দুর্ভাগ্য (ওয়া হুযনাহ)!' শুনেই মৃত্যুপথযাত্রী বিলাল (রা.) চোখ খুলে আনন্দের সাথে বললেন:\n\n'দুর্ভাগ্য নয়, বরং বলো কী আনন্দ (ওয়া তারাবাহ)! আগামীকালই তো প্রিয়জনদের সাথে দেখা হবে—মুহাম্মাদ ﷺ ও তাঁর সাথীদের সাথে!' (ইবনে আসাকির ও সিয়ারু আ‘লামিন নুবালা)। ৬০ বছরের কিছু বেশি বয়সে দামেস্কে তাঁর ইন্তেকাল হয়।",
+          "contentEn": "As he lay dying in Damascus around 20 AH, his wife lamented softly: 'Oh, what sorrow!' Opening his eyes with a radiant smile, Bilal (RA) corrected her gently: 'Say rather: What joy! Tomorrow we meet our beloveds—Muhammad ﷺ and his Companions!'"
+        },
+        {
+          "pageTitleBn": "১৪. সমাপনী শিক্ষা: বর্ণবাদহীন ইসলাম ও একনিষ্ঠ ওযু-নামাজ",
+          "pageTitleEn": "14. Conclusion: Dignity Through Taqwa & Tahiyyatul Wudu",
+          "continuityBn": "পৃষ্ঠা ১৩-এর বিদায়ের পর আজও পৃথিবীর প্রতিটি মিনারে তাঁর স্মৃতি",
+          "continuityEn": "Continuing from Page 13: Every Adhan worldwide honors Bilal's legacy",
+          "contentBn": "হযরত বিলাল (রা.) আজও মানবজাতিকে তিনটি অমর শিক্ষা দিয়ে যাচ্ছেন: ১. ইসলামে গায়ের রঙ, ভাষা বা বংশ কোনো মাপকাঠি নয়—একজন হাবশি দাসও ঈমান ও তাকওয়ায় সমগ্র জাতির সম্মানিত ইমাম ও 'সাইয়্যিদুনা' হতে পারেন; ২. সত্যের ওপর অটল থাকলে পাথরের নিচেও হৃদয়ের স্বাধীনতা অক্ষুণ্ণ থাকে; ৩. প্রতিটি ওযুর পর দুই রাকাত নফল নামাজ আমাদের জান্নাতের পথ সুগম করতে পারে।",
+          "contentEn": "Every call to prayer echoing from minarets today keeps Bilal's (RA) legacy alive: in Islam, neither race nor origin defines worth; unwavering Tawhid makes any oppressed heart unconquerable; and a simple habit—two gentle Rak'ats after every Wudu—can make one's footsteps heard in Paradise."
+        }
+      ]
+    }
+  ]
+}
